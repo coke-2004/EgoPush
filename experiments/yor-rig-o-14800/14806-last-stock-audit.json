@@ -1,0 +1,9 @@
+[
+  {
+    "box": 16,
+    "final_displacement_cm": 63.96,
+    "max_displacement_cm": 63.96,
+    "first_five_cm_stage": "place relative to neighbor",
+    "first_five_cm_placed": 9
+  }
+]

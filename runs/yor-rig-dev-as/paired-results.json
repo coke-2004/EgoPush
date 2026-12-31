@@ -1,0 +1,81 @@
+[
+  {
+    "seed": 14809,
+    "passed": true,
+    "failure": "",
+    "distinct": 20,
+    "sim_seconds": 1753.079999972369,
+    "deposits": [
+      7,
+      6,
+      15,
+      18,
+      11,
+      16,
+      10,
+      14,
+      12,
+      8,
+      4,
+      1,
+      17,
+      2,
+      19,
+      13,
+      3,
+      9,
+      0,
+      5
+    ],
+    "confirmations": 0
+  },
+  {
+    "seed": 15601,
+    "passed": false,
+    "failure": "grasp not confirmed after visual reacquisition at 9",
+    "distinct": 9,
+    "sim_seconds": 691.6599999974682,
+    "deposits": [
+      12,
+      3,
+      15,
+      19,
+      2,
+      17,
+      0,
+      5,
+      1
+    ],
+    "confirmations": 1
+  },
+  {
+    "seed": 15607,
+    "passed": true,
+    "failure": "",
+    "distinct": 20,
+    "sim_seconds": 1748.0599999724877,
+    "deposits": [
+      16,
+      14,
+      5,
+      19,
+      18,
+      8,
+      3,
+      0,
+      2,
+      4,
+      13,
+      11,
+      17,
+      15,
+      9,
+      6,
+      10,
+      1,
+      7,
+      12
+    ],
+    "confirmations": 0
+  }
+]

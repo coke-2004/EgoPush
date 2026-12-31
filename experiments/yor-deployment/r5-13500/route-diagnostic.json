@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 13505,
+    "stage": "approach pickup stance",
+    "sample_span_minutes": 321.9,
+    "last_minute_base_xy_span_m": [
+      0.035,
+      0.08
+    ]
+  },
+  {
+    "seed": 13507,
+    "stage": "place relative to neighbor",
+    "sample_span_minutes": 69.5,
+    "last_minute_base_xy_span_m": [
+      0.121,
+      0.1
+    ]
+  },
+  {
+    "seed": 13508,
+    "stage": "place relative to neighbor",
+    "sample_span_minutes": 0.0,
+    "last_minute_base_xy_span_m": [
+      0.0,
+      0.0
+    ]
+  }
+]

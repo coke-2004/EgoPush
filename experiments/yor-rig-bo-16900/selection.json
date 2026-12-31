@@ -1,0 +1,37 @@
+{
+  "selected": "bo",
+  "robot": "YORShorterStalledPickup",
+  "development": {
+    "16709": {
+      "seed": 16709,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1851.8599999700332,
+      "yaw_max_deg": 6.417075134427932,
+      "position_max_cm": 5.459196815340796,
+      "shortened_pivots": 1
+    },
+    "16719": {
+      "seed": 16719,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1694.7399999737486,
+      "yaw_max_deg": 6.4407951669807915,
+      "position_max_cm": 5.6228608421269515,
+      "shortened_pivots": 1
+    },
+    "16704": {
+      "seed": 16704,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1384.579999981083,
+      "yaw_max_deg": 5.66038352476896,
+      "position_max_cm": 5.494061427025878,
+      "shortened_pivots": 0
+    }
+  },
+  "basis": "A shortened pickup turning stance was executed on a formerly failing layout that now passed with all 20 physical boxes; successful control 16704 passed. All paired results excluded."
+}

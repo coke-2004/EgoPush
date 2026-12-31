@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16914,
+    "failure": "no clear approach: approach stock box",
+    "passed": false,
+    "distinct": 17,
+    "sim_seconds": 1590.0099999762251,
+    "yaw_max_deg": 41.497182575609315,
+    "position_max_cm": 163.03707287342436,
+    "early_slot_attempts": 3
+  },
+  {
+    "seed": 16912,
+    "failure": "no clear approach: place relative to neighbor",
+    "passed": false,
+    "distinct": 19,
+    "sim_seconds": 1669.3399999743492,
+    "yaw_max_deg": 6.538072847552769,
+    "position_max_cm": 44.235357878932206,
+    "early_slot_attempts": 6
+  },
+  {
+    "seed": 16902,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1367.489999981487,
+    "yaw_max_deg": 6.564550438554903,
+    "position_max_cm": 5.346741241460321,
+    "early_slot_attempts": 0
+  }
+]

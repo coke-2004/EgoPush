@@ -1,0 +1,29 @@
+{
+  "accepted": [
+    3,
+    10,
+    1,
+    9,
+    2,
+    19,
+    4,
+    11,
+    12
+  ],
+  "raised_over_25cm": [
+    18
+  ],
+  "final_above_25cm": [
+    [
+      18,
+      0.3614326544661321
+    ]
+  ],
+  "stage_order": [
+    "release",
+    "approach stock box",
+    "approach pickup stance",
+    "lift",
+    "place relative to neighbor"
+  ]
+}

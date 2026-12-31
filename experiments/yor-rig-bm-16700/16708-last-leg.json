@@ -1,0 +1,44 @@
+{
+  "deposits": [
+    9,
+    18,
+    1,
+    6,
+    3,
+    2,
+    12,
+    14,
+    10,
+    19,
+    7,
+    5,
+    15,
+    13,
+    4,
+    0,
+    11,
+    17,
+    16
+  ],
+  "remaining": [
+    8
+  ],
+  "raised_above_25cm": [
+    8
+  ],
+  "final_above_25cm": [
+    [
+      8,
+      0.3537422101767245
+    ]
+  ],
+  "stage_order": [
+    "release",
+    "approach pickup stance",
+    "approach stock box",
+    "approach pickup stance",
+    "approach stock box",
+    "lift",
+    "place relative to neighbor"
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "seed": 16219,
+    "failure": "no clear approach through observed pickup rotation",
+    "passed": false,
+    "distinct": 19,
+    "sim_seconds": 1678.7199999741274,
+    "yaw_max_deg": 10.301239093604423,
+    "position_max_cm": 94.20006234324099,
+    "lid_recenter_count": 0
+  },
+  {
+    "seed": 16209,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1433.249999979932,
+    "yaw_max_deg": 5.012396654165023,
+    "position_max_cm": 5.492964327752534,
+    "lid_recenter_count": 0
+  },
+  {
+    "seed": 16201,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1622.9899999754452,
+    "yaw_max_deg": 6.452001688540847,
+    "position_max_cm": 4.926277603157924,
+    "lid_recenter_count": 0
+  },
+  {
+    "seed": 16200,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1582.9799999763914,
+    "yaw_max_deg": 6.169268626408382,
+    "position_max_cm": 5.699676216205972,
+    "lid_recenter_count": 0
+  }
+]

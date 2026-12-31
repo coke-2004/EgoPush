@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 15400,
+    "accepted_transfers": 1,
+    "last_raised_box": 14,
+    "previously_deposited": false,
+    "final_height_m": 0.12989224458158244,
+    "failure": "could not reacquire cube faces in local grasp zone",
+    "guard_triggered": false
+  },
+  {
+    "seed": 15404,
+    "accepted_transfers": 9,
+    "last_raised_box": 0,
+    "previously_deposited": false,
+    "final_height_m": 0.3619595562835047,
+    "failure": "no clear approach: place relative to neighbor",
+    "guard_triggered": true
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "accepted": [
+    10,
+    9,
+    15,
+    18,
+    17,
+    5,
+    3,
+    11,
+    6,
+    4,
+    1,
+    14,
+    19,
+    16,
+    7,
+    0
+  ],
+  "raised_over_25cm": [
+    13
+  ],
+  "final_above_25cm": [],
+  "stage_order": [
+    "release",
+    "approach pickup stance",
+    "lift",
+    "place relative to neighbor",
+    "approach pickup stance"
+  ]
+}

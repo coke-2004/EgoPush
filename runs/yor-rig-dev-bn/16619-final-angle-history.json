@@ -1,0 +1,261 @@
+[
+  {
+    "entity": 2,
+    "deposit": 2,
+    "frame": 499,
+    "angle_at_deposit": 2.269526879519745,
+    "final_angle": 14.512066962546797,
+    "max_shift_cm": 6.079841077452435,
+    "moving_contacts": [
+      [
+        4664,
+        [
+          "box7"
+        ]
+      ]
+    ],
+    "neighbor_box7_deposit_index": 20,
+    "box7_contact_window": [
+      {
+        "frame": 4661,
+        "stage": "place relative to neighbor",
+        "placed": 19,
+        "box7_xyz": [
+          -0.1484593132002138,
+          -1.9204979822416466,
+          0.3607534478368446
+        ],
+        "contacts": [
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box7"
+          ]
+        ]
+      },
+      {
+        "frame": 4662,
+        "stage": "place relative to neighbor",
+        "placed": 19,
+        "box7_xyz": [
+          -0.1944040213295779,
+          -1.8715997674440061,
+          0.360687711291757
+        ],
+        "contacts": [
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box7"
+          ]
+        ]
+      },
+      {
+        "frame": 4663,
+        "stage": "place relative to neighbor",
+        "placed": 19,
+        "box7_xyz": [
+          -0.23744591782789562,
+          -1.8238100021354255,
+          0.3605141739633357
+        ],
+        "contacts": [
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box7"
+          ]
+        ]
+      },
+      {
+        "frame": 4664,
+        "stage": "place relative to neighbor",
+        "placed": 19,
+        "box7_xyz": [
+          -0.2797012316699325,
+          -1.7751817594101935,
+          0.36036977101805195
+        ],
+        "contacts": [
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box7"
+          ],
+          [
+            "box2",
+            "box7"
+          ]
+        ]
+      },
+      {
+        "frame": 4665,
+        "stage": "place relative to neighbor",
+        "placed": 19,
+        "box7_xyz": [
+          -0.32289617901557416,
+          -1.722472538721256,
+          0.3604561280894177
+        ],
+        "contacts": [
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 4666,
+        "stage": "place relative to neighbor",
+        "placed": 19,
+        "box7_xyz": [
+          -0.36610745905402925,
+          -1.6644280975580086,
+          0.36029014531328013
+        ],
+        "contacts": [
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "box7",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box7"
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 16101,
+    "last_pick": "pick 11 13",
+    "distinct": 11,
+    "final_approach_replans": 1,
+    "final_approach_target_stalls": 0,
+    "terminal_reason": "no clear approach: approach stock box"
+  },
+  {
+    "seed": 16105,
+    "last_pick": "pick 8 7",
+    "distinct": 8,
+    "final_approach_replans": 0,
+    "final_approach_target_stalls": 0,
+    "terminal_reason": "no clear approach: approach stock box"
+  },
+  {
+    "seed": 16106,
+    "last_pick": "pick 1 7",
+    "distinct": 1,
+    "final_approach_replans": 35,
+    "final_approach_target_stalls": 0,
+    "terminal_reason": "no clear approach: approach stock box"
+  }
+]

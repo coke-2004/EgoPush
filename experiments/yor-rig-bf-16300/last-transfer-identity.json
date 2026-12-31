@@ -1,0 +1,100 @@
+[
+  {
+    "seed": 16306,
+    "accepted": [
+      9,
+      2,
+      15,
+      5,
+      12,
+      13,
+      1,
+      7,
+      14,
+      4,
+      16,
+      10,
+      0,
+      6,
+      19,
+      17,
+      8,
+      3,
+      18
+    ],
+    "remaining": [
+      11
+    ],
+    "final_transfer_raised_ids": [
+      10
+    ],
+    "final_raised_ids": [
+      10
+    ],
+    "max_height_after_last_accept_m": 0.36795118269998206,
+    "remaining_max_shift_before_final_trip_cm": 0.0,
+    "remaining_to_nearest_deposit_m": 0.5805482370017961
+  },
+  {
+    "seed": 16309,
+    "accepted": [
+      11,
+      3,
+      9,
+      14,
+      19,
+      1,
+      4,
+      0,
+      15,
+      5,
+      8,
+      2,
+      7,
+      17,
+      13,
+      12,
+      10,
+      16,
+      6
+    ],
+    "remaining": [
+      18
+    ],
+    "final_transfer_raised_ids": [],
+    "final_raised_ids": [],
+    "max_height_after_last_accept_m": 0.12989224458173745,
+    "remaining_max_shift_before_final_trip_cm": 0.0,
+    "remaining_to_nearest_deposit_m": 0.7210604772905574
+  },
+  {
+    "seed": 16311,
+    "accepted": [
+      9,
+      4
+    ],
+    "remaining": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "final_transfer_raised_ids": [],
+    "final_raised_ids": [],
+    "max_height_after_last_accept_m": 0.13007097020069475
+  }
+]

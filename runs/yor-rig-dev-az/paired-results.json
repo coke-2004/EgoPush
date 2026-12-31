@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 16002,
+    "passed": false,
+    "distinct": 14,
+    "sim_minutes": 23.69266666633681,
+    "failure": "could not reacquire cube faces in local grasp zone",
+    "matches_baseline_result": false,
+    "positive_events": []
+  },
+  {
+    "seed": 16006,
+    "passed": true,
+    "distinct": 20,
+    "sim_minutes": 23.032166666352428,
+    "failure": "",
+    "matches_baseline_result": true,
+    "positive_events": []
+  },
+  {
+    "seed": 16007,
+    "passed": false,
+    "distinct": 20,
+    "sim_minutes": 27.72999999957467,
+    "failure": "",
+    "matches_baseline_result": false,
+    "positive_events": []
+  }
+]

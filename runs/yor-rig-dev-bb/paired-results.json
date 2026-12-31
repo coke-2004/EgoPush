@@ -1,0 +1,33 @@
+[
+  {
+    "seed": 16000,
+    "passed": false,
+    "distinct": 5,
+    "sim_seconds": 747.6199999961449,
+    "failure": "grasp not confirmed after visual reacquisition at 5",
+    "replan_count": 28,
+    "alternate_stock_count": 1
+  },
+  {
+    "seed": 16001,
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1610.5499999757394,
+    "failure": "",
+    "replan_count": 4,
+    "alternate_stock_count": 3,
+    "original_contact_box": 3,
+    "max_shift_after_accept_cm": 0.0
+  },
+  {
+    "seed": 16003,
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1674.169999974235,
+    "failure": "",
+    "replan_count": 2,
+    "alternate_stock_count": 3,
+    "original_contact_box": 12,
+    "max_shift_after_accept_cm": 0.922381332047628
+  }
+]

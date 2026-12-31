@@ -1,0 +1,184 @@
+[
+  {
+    "seed": 16001,
+    "first_rail_contact_frame": 2580,
+    "samples": [
+      {
+        "frame": 2573,
+        "stage": "approach stock box",
+        "placed": 12
+      },
+      {
+        "frame": 2574,
+        "stage": "approach stock box",
+        "placed": 12,
+        "body_translation_m": [
+          -0.03999789556663553,
+          -0.07558274203178893
+        ],
+        "yaw_change_deg": -0.0254659797950596
+      },
+      {
+        "frame": 2575,
+        "stage": "approach stock box",
+        "placed": 12,
+        "body_translation_m": [
+          -0.02972591864052573,
+          -0.057854135600311586
+        ],
+        "yaw_change_deg": 0.03542572431055257
+      },
+      {
+        "frame": 2576,
+        "stage": "approach stock box",
+        "placed": 12,
+        "body_translation_m": [
+          -0.018315932730575905,
+          -0.03850276968394997
+        ],
+        "yaw_change_deg": 0.057960626147486205
+      },
+      {
+        "frame": 2577,
+        "stage": "approach stock box",
+        "placed": 12,
+        "body_translation_m": [
+          -0.013905579540859695,
+          -0.03913374214512577
+        ],
+        "yaw_change_deg": 0.021142860290794
+      },
+      {
+        "frame": 2578,
+        "stage": "approach stock box",
+        "placed": 12,
+        "body_translation_m": [
+          -0.010672767605218042,
+          -0.04814113779276321
+        ],
+        "yaw_change_deg": -0.06026263447704705
+      },
+      {
+        "frame": 2579,
+        "stage": "approach stock box",
+        "placed": 12,
+        "body_translation_m": [
+          -0.008607385371708878,
+          -0.05286833787559559
+        ],
+        "yaw_change_deg": -0.011538145783626837
+      },
+      {
+        "frame": 2580,
+        "stage": "approach stock box",
+        "placed": 12,
+        "body_translation_m": [
+          -0.003858045266846791,
+          -0.03704024202928434
+        ],
+        "yaw_change_deg": 0.15576304158206583
+      },
+      {
+        "frame": 2581,
+        "stage": "approach stock box",
+        "placed": 12,
+        "body_translation_m": [
+          -0.002010837088458807,
+          -0.041777694759633235
+        ],
+        "yaw_change_deg": 0.24283307618971445
+      }
+    ]
+  },
+  {
+    "seed": 16003,
+    "first_rail_contact_frame": 2646,
+    "samples": [
+      {
+        "frame": 2639,
+        "stage": "approach stock box",
+        "placed": 11
+      },
+      {
+        "frame": 2640,
+        "stage": "approach stock box",
+        "placed": 11,
+        "body_translation_m": [
+          0.0003490014196715876,
+          -0.08534303848507332
+        ],
+        "yaw_change_deg": 0.01936443562230008
+      },
+      {
+        "frame": 2641,
+        "stage": "approach stock box",
+        "placed": 11,
+        "body_translation_m": [
+          0.0003789837310648472,
+          -0.08625425653201277
+        ],
+        "yaw_change_deg": 0.03588353784042548
+      },
+      {
+        "frame": 2642,
+        "stage": "approach stock box",
+        "placed": 11,
+        "body_translation_m": [
+          0.0006945642603844816,
+          -0.08601165516803094
+        ],
+        "yaw_change_deg": 0.06982836666092959
+      },
+      {
+        "frame": 2643,
+        "stage": "approach stock box",
+        "placed": 11,
+        "body_translation_m": [
+          0.000631215064990438,
+          -0.07803847091592529
+        ],
+        "yaw_change_deg": 0.04489280095213168
+      },
+      {
+        "frame": 2644,
+        "stage": "approach stock box",
+        "placed": 11,
+        "body_translation_m": [
+          0.0002025789912672021,
+          -0.052045251701210306
+        ],
+        "yaw_change_deg": -0.030426724430278447
+      },
+      {
+        "frame": 2645,
+        "stage": "approach stock box",
+        "placed": 11,
+        "body_translation_m": [
+          0.0015104839297359542,
+          -0.0316148248131147
+        ],
+        "yaw_change_deg": -0.1308035621285956
+      },
+      {
+        "frame": 2646,
+        "stage": "approach stock box",
+        "placed": 11,
+        "body_translation_m": [
+          0.02965803983823241,
+          -0.010025420906422161
+        ],
+        "yaw_change_deg": -0.034560698379995106
+      },
+      {
+        "frame": 2647,
+        "stage": "approach stock box",
+        "placed": 11,
+        "body_translation_m": [
+          0.05312656869243219,
+          -0.0038810396366265915
+        ],
+        "yaw_change_deg": 0.4243440964095614
+      }
+    ]
+  }
+]

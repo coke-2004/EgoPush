@@ -1,0 +1,48 @@
+[
+  {
+    "seed": 16000,
+    "passed": true,
+    "distinct": 20,
+    "failure": "",
+    "sim_seconds": 1561.7899999768924,
+    "events": {
+      "retained target clearance": 1,
+      "replanned pickup around fitted box": 2,
+      "confirmed target approach exhausted": 0,
+      "stalled at confirmed target": 0,
+      "selected stock": 0
+    }
+  },
+  {
+    "seed": 16001,
+    "passed": false,
+    "distinct": 12,
+    "failure": "approach stock box timeout 12, error=[ 0.04 -0.37]",
+    "sim_seconds": 1086.7199999881263,
+    "events": {
+      "retained target clearance": 1,
+      "replanned pickup around fitted box": 0,
+      "confirmed target approach exhausted": 0,
+      "stalled at confirmed target": 0,
+      "selected stock": 2
+    },
+    "original_contact_box": 3,
+    "max_shift_after_accept_cm": 0.0
+  },
+  {
+    "seed": 16003,
+    "passed": true,
+    "distinct": 20,
+    "failure": "",
+    "sim_seconds": 1674.169999974235,
+    "events": {
+      "retained target clearance": 1,
+      "replanned pickup around fitted box": 2,
+      "confirmed target approach exhausted": 0,
+      "stalled at confirmed target": 0,
+      "selected stock": 3
+    },
+    "original_contact_box": 12,
+    "max_shift_after_accept_cm": 0.922381332047628
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "frame": 2282,
+    "consensus_strength": 0.9867266965450637,
+    "grounded_height_m": 0.12989224458167062,
+    "physical_yaw_relative_to_deposits_deg": -6.857950030186728,
+    "target_local_x_horizontal_norm": 1.0
+  },
+  {
+    "frame": 2349,
+    "consensus_strength": 0.9867266965450637,
+    "grounded_height_m": 0.12989224458156476,
+    "physical_yaw_relative_to_deposits_deg": 6.260387415800054,
+    "target_local_x_horizontal_norm": 1.0
+  },
+  {
+    "frame": 2393,
+    "consensus_strength": 0.9687444215260461,
+    "grounded_height_m": 0.1298922445816912,
+    "physical_yaw_relative_to_deposits_deg": -0.2549914746938384,
+    "target_local_x_horizontal_norm": 1.0000000000000002
+  },
+  {
+    "frame": 2446,
+    "consensus_strength": 0.9375328149618612,
+    "grounded_height_m": 0.12989224458157816,
+    "physical_yaw_relative_to_deposits_deg": -2.2894127628561236,
+    "target_local_x_horizontal_norm": 1.0000000000000002
+  }
+]

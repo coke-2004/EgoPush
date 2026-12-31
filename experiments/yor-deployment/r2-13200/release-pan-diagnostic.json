@@ -1,0 +1,17 @@
+[
+  {
+    "seed": 13207,
+    "sample_count": 1468,
+    "percent_release_samples_abs_pan_gt60": 49.9
+  },
+  {
+    "seed": 13208,
+    "sample_count": 534,
+    "percent_release_samples_abs_pan_gt60": 0.0
+  },
+  {
+    "seed": 13209,
+    "sample_count": 1055,
+    "percent_release_samples_abs_pan_gt60": 72.1
+  }
+]

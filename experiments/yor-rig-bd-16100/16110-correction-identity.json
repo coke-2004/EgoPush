@@ -1,0 +1,18 @@
+{
+  "seed": 16110,
+  "accepted": 13,
+  "raised_last_transfer": [
+    {
+      "frame": 2553,
+      "box": 5,
+      "previously_deposited": false
+    }
+  ],
+  "final_stage": "release",
+  "last_transfer_log": [
+    "pick 13 12",
+    "alternate observed delivery heading 3.12",
+    "FAIL"
+  ],
+  "failure": "could not reacquire cube faces in local grasp zone"
+}

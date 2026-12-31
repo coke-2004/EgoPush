@@ -1,0 +1,125 @@
+[
+  {
+    "seed": 16817,
+    "trace_score_verified": true,
+    "passed": false,
+    "distinct": 2,
+    "placed": 2,
+    "failure": "no clear approach: approach stock box",
+    "sim_minutes": 12.535333333267308,
+    "score_identical_to_baseline": false,
+    "deposits": [
+      1,
+      9
+    ],
+    "common_log_lines": 7,
+    "first_new_line": "rear stock lid limited unloaded navigation",
+    "confirmed_updates": 0,
+    "rear_lid_brake_logged": true
+  },
+  {
+    "seed": 16902,
+    "trace_score_verified": true,
+    "passed": true,
+    "distinct": 20,
+    "placed": 20,
+    "failure": "",
+    "sim_minutes": 22.405666666367242,
+    "score_identical_to_baseline": false,
+    "deposits": [
+      11,
+      19,
+      15,
+      6,
+      7,
+      10,
+      14,
+      13,
+      4,
+      16,
+      8,
+      17,
+      18,
+      1,
+      12,
+      0,
+      2,
+      9,
+      3,
+      5
+    ],
+    "common_log_lines": 13,
+    "first_new_line": "rear stock lid limited unloaded navigation",
+    "confirmed_updates": 0,
+    "rear_lid_brake_logged": true
+  },
+  {
+    "seed": 16903,
+    "trace_score_verified": true,
+    "passed": false,
+    "distinct": 17,
+    "placed": 17,
+    "failure": "crowded pickup target not confirmed by neighboring boxes",
+    "sim_minutes": 33.71366666609984,
+    "score_identical_to_baseline": false,
+    "deposits": [
+      9,
+      7,
+      13,
+      14,
+      3,
+      15,
+      2,
+      1,
+      19,
+      4,
+      0,
+      8,
+      16,
+      5,
+      12,
+      6,
+      18
+    ],
+    "common_log_lines": 34,
+    "first_new_line": "rear stock lid limited unloaded navigation",
+    "confirmed_updates": 0,
+    "rear_lid_brake_logged": true,
+    "yor-rig-dev-bp": [
+      {
+        "entity": 15,
+        "observed_frames": 7802,
+        "first_lift_frame": null,
+        "first_shift_before_lift": 1646,
+        "max_shift_before_lift_m": 0.9735174556035413,
+        "max_shift_entire_run_m": 0.9735174556035413
+      },
+      {
+        "entity": 19,
+        "observed_frames": 7802,
+        "first_lift_frame": null,
+        "first_shift_before_lift": 1867,
+        "max_shift_before_lift_m": 1.7636879610960088,
+        "max_shift_entire_run_m": 1.7636879610960088
+      }
+    ],
+    "yor-rig-dev-bs": [
+      {
+        "entity": 15,
+        "observed_frames": 5052,
+        "first_lift_frame": 1674,
+        "first_shift_before_lift": null,
+        "max_shift_before_lift_m": 0.010059524353138716,
+        "max_shift_entire_run_m": 3.607082583530399
+      },
+      {
+        "entity": 19,
+        "observed_frames": 5052,
+        "first_lift_frame": 2881,
+        "first_shift_before_lift": null,
+        "max_shift_before_lift_m": 0.01798657965810817,
+        "max_shift_entire_run_m": 4.395851729670206
+      }
+    ]
+  }
+]

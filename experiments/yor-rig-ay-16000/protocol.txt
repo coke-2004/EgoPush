@@ -1,0 +1,1 @@
+Frozen YORVerifiedPendingDelivery. Seeds 16000 through 16019 inclusive, all new. Stock AR camera and contact model, unchanged independent physical scoring. All simulated time counts, no time cutoff. Development trials excluded. Report count passed, successful median and range, and passes within 1800 s.

@@ -1,0 +1,142 @@
+[
+  {
+    "placement": 1,
+    "box": 17,
+    "accepted_frame": 363,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 2,
+    "box": 14,
+    "accepted_frame": 569,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 3,
+    "box": 10,
+    "accepted_frame": 707,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 4,
+    "box": 11,
+    "accepted_frame": 940,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 5,
+    "box": 1,
+    "accepted_frame": 1173,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 6,
+    "box": 6,
+    "accepted_frame": 1369,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 7,
+    "box": 5,
+    "accepted_frame": 1487,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 8,
+    "box": 19,
+    "accepted_frame": 1594,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 9,
+    "box": 7,
+    "accepted_frame": 1747,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 10,
+    "box": 15,
+    "accepted_frame": 2017,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 11,
+    "box": 4,
+    "accepted_frame": 2205,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 12,
+    "box": 13,
+    "accepted_frame": 2368,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 13,
+    "box": 12,
+    "accepted_frame": 2525,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 14,
+    "box": 8,
+    "accepted_frame": 2656,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 15,
+    "box": 16,
+    "accepted_frame": 2830,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 16,
+    "box": 9,
+    "accepted_frame": 3088,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 17,
+    "box": 18,
+    "accepted_frame": 3420,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 18,
+    "box": 0,
+    "accepted_frame": 3725,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 19,
+    "box": 3,
+    "accepted_frame": 3983,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 20,
+    "box": 2,
+    "accepted_frame": 4199,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  }
+]

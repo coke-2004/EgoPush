@@ -1,0 +1,346 @@
+[
+  {
+    "seed": 14706,
+    "frame": 252,
+    "body_xy": [
+      0.44,
+      -0.006
+    ],
+    "views": {
+      "rig_front": 5503,
+      "ego": 4971
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 254,
+    "body_xy": [
+      0.44,
+      -0.006
+    ],
+    "views": {
+      "rig_front": 5503,
+      "ego": 2137
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 256,
+    "body_xy": [
+      0.441,
+      -0.007
+    ],
+    "views": {
+      "rig_front": 5528
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 258,
+    "body_xy": [
+      0.481,
+      -0.12
+    ],
+    "views": {
+      "rig_front": 6665
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 260,
+    "body_xy": [
+      0.504,
+      -0.286
+    ],
+    "views": {
+      "rig_front": 7928
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 262,
+    "body_xy": [
+      0.522,
+      -0.447
+    ],
+    "views": {
+      "rig_front": 7821,
+      "rig_right": 5685
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 264,
+    "body_xy": [
+      0.526,
+      -0.511
+    ],
+    "views": {
+      "rig_front": 7402,
+      "rig_right": 8298
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 266,
+    "body_xy": [
+      0.466,
+      -0.49
+    ],
+    "views": {
+      "rig_front": 5837,
+      "rig_right": 8197
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 268,
+    "body_xy": [
+      0.466,
+      -0.49
+    ],
+    "views": {
+      "rig_front": 5821,
+      "rig_right": 8190
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 270,
+    "body_xy": [
+      0.467,
+      -0.49
+    ],
+    "views": {
+      "rig_front": 5842,
+      "rig_right": 8190,
+      "ego": 3175
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 272,
+    "body_xy": [
+      0.382,
+      -0.468
+    ],
+    "views": {
+      "rig_front": 3271,
+      "rig_right": 7423,
+      "ego": 3124
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 274,
+    "body_xy": [
+      0.294,
+      -0.416
+    ],
+    "views": {
+      "rig_front": 10,
+      "rig_right": 4955,
+      "ego": 4769
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 276,
+    "body_xy": [
+      0.238,
+      -0.367
+    ],
+    "views": {
+      "rig_right": 2404,
+      "ego": 6221
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 278,
+    "body_xy": [
+      0.224,
+      -0.362
+    ],
+    "views": {
+      "rig_right": 2049,
+      "ego": 6245
+    }
+  },
+  {
+    "seed": 14706,
+    "frame": 280,
+    "body_xy": [
+      0.219,
+      -0.363
+    ],
+    "views": {
+      "rig_right": 2058,
+      "ego": 6263
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 595,
+    "body_xy": [
+      0.41,
+      -0.003
+    ],
+    "views": {
+      "rig_front": 3476,
+      "ego": 3664
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 597,
+    "body_xy": [
+      0.431,
+      -0.01
+    ],
+    "views": {
+      "rig_front": 5214,
+      "ego": 6304
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 599,
+    "body_xy": [
+      0.434,
+      -0.01
+    ],
+    "views": {
+      "rig_front": 5304,
+      "ego": 5868
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 601,
+    "body_xy": [
+      0.434,
+      -0.01
+    ],
+    "views": {
+      "rig_front": 5296,
+      "ego": 5277
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 603,
+    "body_xy": [
+      0.434,
+      -0.01
+    ],
+    "views": {
+      "rig_front": 5296,
+      "ego": 5051
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 605,
+    "body_xy": [
+      0.434,
+      -0.01
+    ],
+    "views": {
+      "rig_front": 5296
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 607,
+    "body_xy": [
+      0.437,
+      -0.006
+    ],
+    "views": {
+      "rig_front": 5430
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 609,
+    "body_xy": [
+      0.485,
+      0.135
+    ],
+    "views": {
+      "rig_front": 6753
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 611,
+    "body_xy": [
+      0.508,
+      0.295
+    ],
+    "views": {
+      "rig_front": 7986
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 613,
+    "body_xy": [
+      0.514,
+      0.373
+    ],
+    "views": {
+      "rig_front": 7898,
+      "rig_left": 2335
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 615,
+    "body_xy": [
+      0.394,
+      0.384
+    ],
+    "views": {
+      "rig_front": 4409,
+      "rig_left": 3924
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 617,
+    "body_xy": [
+      0.367,
+      0.383
+    ],
+    "views": {
+      "rig_front": 2935,
+      "rig_left": 3535
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 619,
+    "body_xy": [
+      0.33,
+      0.41
+    ],
+    "views": {
+      "rig_front": 1067,
+      "rig_left": 4406
+    }
+  },
+  {
+    "seed": 14709,
+    "frame": 621,
+    "body_xy": [
+      0.268,
+      0.436
+    ],
+    "views": {
+      "rig_front": 13,
+      "rig_left": 5359
+    }
+  }
+]

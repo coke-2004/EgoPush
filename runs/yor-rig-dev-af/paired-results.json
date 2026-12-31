@@ -1,0 +1,23 @@
+[
+  {
+    "seed": 15300,
+    "identical_score": true,
+    "passed": false,
+    "minutes": 26.077499999613746,
+    "guard_triggered": false
+  },
+  {
+    "seed": 15301,
+    "identical_score": true,
+    "passed": false,
+    "minutes": 28.221499999563047,
+    "guard_triggered": false
+  },
+  {
+    "seed": 15303,
+    "identical_score": true,
+    "passed": true,
+    "minutes": 26.142166666278886,
+    "guard_triggered": false
+  }
+]

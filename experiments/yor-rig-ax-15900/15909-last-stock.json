@@ -1,0 +1,15 @@
+{
+  "seed": 15909,
+  "remaining_box": 17,
+  "first_final_search_frame": 3230,
+  "max_displacement_from_initial_m": 0.002587219614318869,
+  "max_displacement_frame": 967,
+  "displacement_at_final_search_start_m": 0.0002551989666413309,
+  "max_center_height_m": 0.13253626549420455,
+  "placed_before_search": 19,
+  "failure": "no clear approach: approach stock box",
+  "sampled_center_range_during_search_m": [
+    2.282023529885567,
+    6.577465522554144
+  ]
+}

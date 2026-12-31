@@ -2,24 +2,26 @@
 import numpy as np
 from scipy.ndimage import label, generate_binary_structure
 from scipy.spatial.distance import cdist
+from .route import route
 
 
 STEP=.16
 
-def plan(sources, design, initial_stand, tip):
+def plan(sources, design, initial_stand, tip, clearance=(.71,.65), landmark_radius=None, transit_clearance=None, assembly_gap=None,verify_segments=False):
+    grid=min(STEP,max(.05,1.8*(tip[0]-clearance[0])))
     count=len(design)
     pts=np.asarray(sources)
     center=np.median(pts,axis=0)
     bounds=np.vstack([pts,initial_stand])
     low=bounds.min(0)-6
     high=bounds.max(0)+6
-    shape=np.ceil((high-low)/STEP).astype(int)
-    X,Y=np.meshgrid(low[0]+STEP*np.arange(shape[0]),low[1]+STEP*np.arange(shape[1]),indexing="ij")
+    shape=np.ceil((high-low)/grid).astype(int)
+    X,Y=np.meshgrid(low[0]+grid*np.arange(shape[0]),low[1]+grid*np.arange(shape[1]),indexing="ij")
     def mask(p,foot,loose):
-        if foot:return (abs(X-p[0])<(.65 if loose else .71))&(abs(Y-p[1])<(.59 if loose else .65))
+        if foot:return (abs(X-p[0])<(clearance[0]-.06 if loose else clearance[0]))&(abs(Y-p[1])<(clearance[1]-.06 if loose else clearance[1]))
         return (abs(X+tip[0]-p[0])<(.37 if loose else .44))&(abs(Y-p[1])<(.37 if loose else .415))
     def idx(p):
-        return tuple(np.round((p-low)/STEP).astype(int))
+        return tuple(np.round((p-low)/grid).astype(int))
     directions=generate_binary_structure(2,1)
     def sequence(slots,refs,loose=False):
         locations=np.vstack([pts,slots])
@@ -63,7 +65,18 @@ def plan(sources, design, initial_stand, tip):
                 # During a turn the lifted box is occluded. Require another
                 # nearby visible landmark at the pickup, including the last one.
                 if np.count_nonzero(support_distance[src,remain]<2.95)<refs:continue
+                # Removing a stock box must leave every future pickup with
+                # an independent landmark in range. A deposit can become
+                # that landmark as soon as it is on the floor.
+                unsupported=[]
+                if landmark_radius is not None:
+                    for future in stock:
+                        if future==src:continue
+                        if not any(i!=future and distances[future,i]<landmark_radius for i in remain):
+                            unsupported.append(future)
                 for dest in allowed:
+                    if any(distances[future,dest]>=landmark_radius for future in unsupported):continue
+                    if landmark_radius is not None and not any(distances[src,i]<landmark_radius for i in remain):continue
                     target=locations[dest]
                     finish=stand_indices[dest]
                     if reachable[finish]!=component:continue
@@ -81,7 +94,21 @@ def plan(sources, design, initial_stand, tip):
                     score=(.29*distance+.55*support-1.35*isolation-.13*target[0] if refs==2 else .35*distance+.60*support-.65*isolation-.15*target[0])
                     good.append((score,src,dest))
             if not good:return
-            _,src,dest=min(good)
+            if transit_clearance is None:
+                _,src,dest=min(good)
+            else:
+                # Test the next loaded leg with the same footprint and landmark
+                # constraint used by live navigation, before committing a pickup.
+                for _,src,dest in sorted(good):
+                    obstacles=locations[[i for i in active if i!=src]]-stands[src]
+                    try:
+                        route(stands[dest]-stands[src],obstacles,True,tip,
+                              transit_clearance,landmark_radius,verify_segments=verify_segments)
+                    except RuntimeError:
+                        continue
+                    break
+                else:
+                    return
             stock.remove(src);done.append(dest);stand=locations[dest]-tip
             pairs.append((src,slots[dest-count]))
         return pairs
@@ -91,6 +118,12 @@ def plan(sources, design, initial_stand, tip):
     for refs in (2,1,0):
         candidates=[]
         gaps=(-.9,-1.35,-.55,-1.8,-.2,.25) if refs==2 else (.30,.65,-.10,-.45)
+        preferred_gap=-.9 if refs==2 else .30
+        if assembly_gap is not None:
+            # Prefer room for the chassis between remaining stock and completed
+            # strokes, subject to the existing reachability and landmark checks.
+            preferred_gap=assembly_gap
+            gaps=(assembly_gap,assembly_gap*.75,assembly_gap*1.25,*gaps)
         for sign in (1,-1):
             offsets=basis*sign
             for gap in gaps:
@@ -98,7 +131,7 @@ def plan(sources, design, initial_stand, tip):
                 for dy in (0,.5,-.5,1.,-1.,1.5,-1.5):
                     slots=offsets+[front,center[1]+dy]
                     support=cdist(slots,pts).min(axis=1)
-                    score=abs(gap-(-.9 if refs==2 else .30))+.25*abs(dy)+np.maximum(0,support-(2.6 if refs==2 else 2.8)).sum()
+                    score=abs(gap-preferred_gap)+.25*abs(dy)+np.maximum(0,support-(2.6 if refs==2 else 2.8)).sum()
                     candidates.append((score,slots))
         for _,slots in sorted(candidates,key=lambda t:t[0]):
             pairs=sequence(slots,refs)

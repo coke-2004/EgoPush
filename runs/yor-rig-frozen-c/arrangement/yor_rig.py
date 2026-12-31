@@ -1,0 +1,125 @@
+"""Fixed four-direction RGB-D rig for YOR's stationary lower mast."""
+from xml.etree import ElementTree as ET
+import numpy as np
+from scipy.spatial.transform import Rotation
+from .scene import xmlvec
+from .yor import YORVerifiedPickupTransit
+from .yor_control import YORStockRefreshController
+from .controller import Controller
+
+DIRECTIONS = ("front", "left", "back", "right")
+CAMERAS = tuple("rig_" + direction for direction in DIRECTIONS)
+
+
+def mount_cameras(base, native_height, chassis_y):
+    # base is pitched in the upstream CAD; these specifications are in level chassis axes.
+    cad = Rotation.from_euler("y", -np.pi/2)
+    for index, name in enumerate(CAMERAS):
+        yaw = index*np.pi/2
+        outward = np.array([np.cos(yaw), np.sin(yaw), 0.])
+        right = np.array([np.sin(yaw), -np.cos(yaw), 0.])
+        up = np.array([0., 0., 1.])
+        pitch = np.deg2rad(20)
+        optical = outward*.115 + [0., chassis_y, .51-native_height]
+        axes = np.r_[cad.apply(right), cad.apply(outward*np.sin(pitch)+up*np.cos(pitch))]
+        housing = ET.SubElement(base, "body", name=name+"_housing",
+                                pos=xmlvec(cad.apply(optical)), xyaxes=xmlvec(axes))
+        # Camera looks down local -Z, with the enclosure behind its optical window.
+        ET.SubElement(housing, "geom", type="box", pos="0 0 .013", size=".039 .014 .012",
+                      mass=".075", rgba=".12 .14 .15 1", contype="2", conaffinity="3")
+        ET.SubElement(housing, "camera", name=name, fovy="70")
+
+
+class FixedRigController(YORStockRefreshController):
+    def see(self, full=False):
+        # The panorama is four co-timed local images. Reading it does not turn the head.
+        return Controller.see(self, full)
+
+
+class YORFixedRig(YORVerifiedPickupTransit):
+    add_survey = "fixed_rgbd"
+    controller_type = FixedRigController
+    discovery_cameras = all_cameras = CAMERAS
+    aliases = {**YORVerifiedPickupTransit.aliases, **{cam:cam for cam in CAMERAS}}
+    replay_cameras = tuple(zip(CAMERAS, ("固定前","固定左","固定后","固定右"))) + YORVerifiedPickupTransit.replay_cameras
+    travel_pitch = 1.1
+
+
+class JointRecoveryController(FixedRigController):
+    def inspect_missing_neighbors(self):
+        """Hold the base and borrow the movable stock head on correspondence loss."""
+        from .yor import SWEEP
+        self.stop()
+        previous = self.all_cameras
+        self.all_cameras = (*CAMERAS, *SWEEP)
+        try:
+            saved = self.eye.d.ctrl[self.eye.head].copy()
+            try:
+                Controller.see(self, True)
+            finally:
+                self.eye.look(*saved)
+        finally:
+            self.all_cameras = previous
+        if self.preferred not in CAMERAS:
+            self.preferred = CAMERAS[0]
+        print("reacquired neighborhood with head and fixed rig", flush=True)
+
+
+class YORJointRecovery(YORFixedRig):
+    controller_type = JointRecoveryController
+
+
+def visible_side_centers(world, camera):
+    """Estimate a 26 cm cube's center from a complete vertical face on a low camera."""
+    from scipy.ndimage import label, find_objects
+    from .perception import projection
+    rgb, depth = world.observation(camera)
+    t, rotation = world.geometry(camera)
+    fx, fy, cx, cy = projection(world, camera, *depth.shape)
+    red, green, blue = rgb.astype(np.float32).transpose(2, 0, 1)
+    orange = (red > 1.55*green) & (green > 1.25*blue) & np.isfinite(depth)
+    v, u = np.nonzero(orange[:-1,:-1] & orange[1:,:-1] & orange[:-1,1:])
+    def lift(v, u):
+        z = depth[v,u]
+        return np.column_stack(((u+.5-cx)*z/fx, (cy-v-.5)*z/fy, -z)) @ rotation.T + t
+    points = lift(v,u)
+    normals = np.cross(lift(v+1,u)-points, lift(v,u+1)-points)
+    normals /= np.maximum(np.linalg.norm(normals, axis=1)[:,None], 1.e-12)
+    normals *= np.where(np.sum(normals*(t-points),axis=1)>0, 1., -1.)[:,None]
+    valid = (np.abs(normals[:,2])<.2) & (points[:,2]>.02) & (points[:,2]<.245)
+    image = np.full(depth.shape,-1,dtype=int)
+    image[v[valid],u[valid]] = np.flatnonzero(valid)
+    groups, _ = label(image>=0)
+    result = []
+    for idx, region in enumerate(find_objects(groups),1):
+        if region is None:continue
+        sel = image[region][groups[region]==idx]
+        if len(sel)<20:continue
+        # Allow two adjacent faces in a connected component. Test each dominant direction.
+        angles = np.arctan2(normals[sel,1],normals[sel,0])
+        counts, edges = np.histogram(angles,bins=36,range=(-np.pi,np.pi))
+        for peak in np.argsort(counts)[::-1][:3]:
+            if not counts[peak]:continue
+            a = (edges[peak]+edges[peak+1])/2
+            face = sel[np.cos(angles-a)>np.cos(np.deg2rad(13))]
+            normal = normals[face,:2].mean(axis=0)
+            normal /= max(np.linalg.norm(normal),1.e-9)
+            tangent = np.array([-normal[1],normal[0]])
+            xyz = points[face]
+            across = xyz[:,:2] @ tangent
+            along = xyz[:,:2] @ normal
+            width = np.ptp(across)
+            if not (.205 < width < .28 and np.ptp(xyz[:,2])>.09 and np.ptp(along)<.022):
+                continue
+            center = tangent*(across.max()+across.min())*.5 + normal*(np.median(along)-.13)
+            if all(np.linalg.norm(center-q)>.16 for q in result):result.append(center)
+    return result
+
+
+class YORFaceRig(YORJointRecovery):
+    def visible(self, cam, raised=False):
+        found = super().visible(cam, raised)
+        if raised or cam not in CAMERAS:return found
+        for center in visible_side_centers(self,cam):
+            if all(np.linalg.norm(center-p)>.18 for p in found):found.append(center)
+        return found

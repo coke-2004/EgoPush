@@ -1,0 +1,86 @@
+[
+  {
+    "seed": 15300,
+    "guard_triggered": true,
+    "ae": {
+      "passed": false,
+      "failure": "",
+      "placed": 20,
+      "distinct": 20,
+      "grounded": 20,
+      "sim_seconds": 1564.6499999768248,
+      "position_max_cm": 35.86705953194495,
+      "yaw_max_deg": 17.999963443177307,
+      "first_box": 15,
+      "postaccept_first_box_final_cm": 43.12
+    },
+    "ag": {
+      "passed": true,
+      "failure": "",
+      "placed": 20,
+      "distinct": 20,
+      "grounded": 20,
+      "sim_seconds": 1633.9899999751851,
+      "position_max_cm": 7.101779849149245,
+      "yaw_max_deg": 6.288749610354557,
+      "first_box": 15,
+      "postaccept_first_box_final_cm": 10.85
+    }
+  },
+  {
+    "seed": 15301,
+    "guard_triggered": true,
+    "ae": {
+      "passed": false,
+      "failure": "",
+      "placed": 20,
+      "distinct": 20,
+      "grounded": 20,
+      "sim_seconds": 1693.2899999737829,
+      "position_max_cm": 14.60805297646729,
+      "yaw_max_deg": 30.370305641908715,
+      "first_box": 7,
+      "postaccept_first_box_final_cm": 17.29
+    },
+    "ag": {
+      "passed": false,
+      "failure": "grasp not confirmed after visual reacquisition at 5",
+      "placed": 5,
+      "distinct": 5,
+      "grounded": 20,
+      "sim_seconds": 517.4000000015889,
+      "position_max_cm": 154.09538677474998,
+      "yaw_max_deg": 44.05567024456667,
+      "first_box": 7,
+      "postaccept_first_box_final_cm": 173.83
+    }
+  },
+  {
+    "seed": 15303,
+    "guard_triggered": true,
+    "ae": {
+      "passed": true,
+      "failure": "",
+      "placed": 20,
+      "distinct": 20,
+      "grounded": 20,
+      "sim_seconds": 1568.529999976733,
+      "position_max_cm": 5.829751857130542,
+      "yaw_max_deg": 7.051403494351817,
+      "first_box": 6,
+      "postaccept_first_box_final_cm": 0.0
+    },
+    "ag": {
+      "passed": true,
+      "failure": "",
+      "placed": 20,
+      "distinct": 20,
+      "grounded": 20,
+      "sim_seconds": 1689.219999973879,
+      "position_max_cm": 6.991450237993954,
+      "yaw_max_deg": 6.108678568785365,
+      "first_box": 6,
+      "postaccept_first_box_final_cm": 0.0
+    }
+  }
+]

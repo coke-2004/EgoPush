@@ -1,0 +1,93 @@
+[
+  {
+    "frame": 273,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [],
+    "travel_cm": 0.0
+  },
+  {
+    "frame": 274,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [],
+    "travel_cm": 0.0
+  },
+  {
+    "frame": 275,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [],
+    "travel_cm": 0.0
+  },
+  {
+    "frame": 276,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [
+      "sophia_chassis"
+    ],
+    "travel_cm": 0.92
+  },
+  {
+    "frame": 277,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [
+      "sophia_chassis"
+    ],
+    "travel_cm": 3.1
+  },
+  {
+    "frame": 278,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [
+      "sophia_chassis"
+    ],
+    "travel_cm": 4.58
+  },
+  {
+    "frame": 279,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [
+      "sophia_chassis"
+    ],
+    "travel_cm": 5.32
+  },
+  {
+    "frame": 280,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [
+      "sophia_chassis"
+    ],
+    "travel_cm": 5.89
+  },
+  {
+    "frame": 281,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [],
+    "travel_cm": 6.06
+  },
+  {
+    "frame": 282,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [
+      "sophia_chassis"
+    ],
+    "travel_cm": 7.1
+  },
+  {
+    "frame": 283,
+    "stage": "approach pickup stance",
+    "placed": 1,
+    "other": [
+      "sophia_chassis"
+    ],
+    "travel_cm": 9.51
+  }
+]

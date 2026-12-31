@@ -1,4 +1,5 @@
 """Control using only body-frame RGB-D observations and robot commands."""
+from contextlib import nullcontext
 import math
 import numpy as np
 from scipy.optimize import linear_sum_assignment
@@ -13,14 +14,19 @@ def wrap(angle):return (angle+np.pi/4)%(np.pi/2)-np.pi/4
 def pivot(policy,p,goal,error):
     rate=float(np.clip(1.15*error,-.20,.20))
     translation=1.1*(p-goal)-rate*np.array([-p[1],p[0]])
+    command = np.clip(translation, -.24, .24)
+    if hasattr(policy, "guard_pickup_pivot") and not policy.carrying:
+        command, rate = policy.guard_pickup_pivot(command, rate, .28)
     policy.eye.turn(rate)
-    policy.drive(np.clip(translation,-.24,.24),.28)
+    policy.drive(command, .28)
 class DroppedBox(RuntimeError):
     pass
 
 class Controller:
     def __init__(self,robot,design):
         self.eye=robot
+        self.discovery_cameras=getattr(robot,"discovery_cameras",CAMERAS)
+        self.all_cameras=getattr(robot,"all_cameras",(*CAMERAS,"ego","left","right","rear","close"))
         self.tip=robot.tip
         self.design=design
         self.count=len(design)
@@ -29,16 +35,22 @@ class Controller:
 
     def scan(self, names):
         points=[];counts={}
-        for name in names:
-            self.sensor=name
-            observed=self.eye.visible(name);counts[name]=len(observed)
-            for p in observed:
-                if self.carrying and np.linalg.norm(p-self.tip)<.40:continue
-                if all(np.linalg.norm(p-q)>.24 for q in points):points.append(p)
+        if hasattr(self.eye,"scan_order"):
+            names=self.eye.scan_order(names)
+        with getattr(self.eye,"scanning",nullcontext)():
+            for name in names:
+                self.sensor=name
+                observed=self.eye.visible(name);counts[name]=len(observed)
+                for p in observed:
+                    if self.carrying and np.linalg.norm(p-self.tip)<.40:continue
+                    if all(np.linalg.norm(p-q)>.24 for q in points):points.append(p)
+                if (len(names)>1 and getattr(self,"matching_local",False)
+                        and hasattr(self,"sweep_sufficient") and self.sweep_sufficient(points)):
+                    break
         if len(names)>1:self.best_camera=max(counts,key=counts.get)
         return np.asarray(points).reshape(-1,2)
     def see(self, full=False):
-        eyes=CAMERAS if self.discovery else (*CAMERAS,"ego","left","right","rear","close")
+        eyes=self.discovery_cameras if self.discovery else self.all_cameras
         pts=self.scan(eyes if full else [self.preferred])
         if not self.nodes:
             if not len(pts):raise RuntimeError("no cube in first scan")
@@ -65,7 +77,19 @@ class Controller:
             cost=np.linalg.norm(delta-shift,axis=-1)
         rr,cc=linear_sum_assignment(cost)
         pairs=[(ids[i],j) for i,j in zip(rr,cc) if cost[i,j]<.26]
-        if len(pairs)<3 and not full:return self.see(True)
+        if len(pairs)<3 and not full:
+            # Two well separated landmarks can constrain a short motion if
+            # both agree on its displacement and each has a unique match.
+            reliable=False
+            if len(pairs)==2 and getattr(self.eye,'track_pairs',False) and not self.discovery:
+                rows=[ids.index(i) for i,j in pairs]
+                cols=[j for i,j in pairs]
+                motion=delta[rows,cols]
+                reliable=(np.linalg.norm(pts[cols[0]]-pts[cols[1]])>.75
+                          and np.linalg.norm(motion[0]-motion[1])<.055
+                          and np.max(np.linalg.norm(motion,axis=1))<.19
+                          and np.all((np.linalg.norm(delta[:,cols],axis=-1)<.29).sum(0)==1))
+            if not reliable:return self.see(True)
         if not pairs:
             # Body-mounted views change when the head turns and the wrists move.
             # Stop and revisit the last measured bearing if all landmarks disappear.
@@ -73,6 +97,13 @@ class Controller:
                 raise RuntimeError(f"lost box neighborhood at {self.stage} ({self.placed})")
             self.searching=True
             try:
+                if hasattr(self, "inspect_missing_neighbors"):
+                    try:
+                        self.inspect_missing_neighbors()
+                        return
+                    except RuntimeError as exc:
+                        if "lost box neighborhood" not in str(exc):
+                            raise
                 v=self.last/max(.001,np.linalg.norm(self.last))
                 self.stop()
                 for pan in (.54,-.54,0):
@@ -123,7 +154,7 @@ class Controller:
     def grip_zone(self,radius):
         # Head, navigation, and lower front camera see different faces of a
         # close cube. At release a neighboring stroke can occlude any one view.
-        for cam in ("ego","close","scan_front"):
+        for cam in getattr(self.eye,"grasp_cameras",("ego","close","scan_front")):
             self.sensor=cam
             near=[p for p in self.eye.visible(cam) if np.linalg.norm(p-self.tip)<radius]
             if near:return min(near,key=lambda p:np.linalg.norm(p-self.tip))
@@ -134,6 +165,7 @@ class Controller:
     def navigate(self, target, stage, exclude=None, tol=.055):
         self.stage=stage
         corners=[]
+        rescanned=False
         previous=np.zeros(2)
         previous_distance=np.inf;stalled=0;replans=0
         for tick in range(420):
@@ -143,8 +175,22 @@ class Controller:
             if not corners:
                 direct=self.relative(target)-self.tip
                 obstacles=[self.relative(q) for q in self.nodes.values()]
-                try:local=route(direct,obstacles,self.carrying,self.tip)
+                if hasattr(self, "observed_route_obstacles"):
+                    obstacles = self.observed_route_obstacles(obstacles)
+                clearance=getattr(self.eye,"route_clearance",(.55,.49))
+                if hasattr(self.eye,"neighbor_clearance") and not self.discovery:
+                    protected = self.deposited_clearance() if hasattr(self, "deposited_clearance") else self.eye.neighbor_clearance
+                    clearance=[clearance if i == exclude or
+                               (getattr(self.eye,"protect_completed_only",False) and i < self.count)
+                               else protected for i in self.nodes]
+                try:local=route(direct,obstacles,self.carrying,self.tip,clearance,getattr(self.eye,"landmark_radius",None) if self.carrying else None, verify_segments=(getattr(self.eye,"verify_loaded_segments",False) if self.carrying else
+                    getattr(self.eye,"verify_empty_segments",False) and self.placed>0 and stage in ("approach stock box","approach pickup stance")),
+                    retry_offset_grid=getattr(self.eye,"retry_offset_grid",False))
                 except RuntimeError as exc:
+                    if hasattr(self,"rescan_route") and not rescanned:
+                        self.rescan_route()
+                        rescanned=True
+                        continue
                     raise RuntimeError("no clear approach: "+stage) from exc
                 corners=[target+rot(-self.angle)@(p-direct) for p in local[:-1]]+[target]
                 previous_distance=np.inf;stalled=0
@@ -165,20 +211,38 @@ class Controller:
                 return
             stalled=stalled+1 if distance>previous_distance-.014 else 0
             previous_distance=distance
+            if stalled>=18 and hasattr(self,"rescan_route"):
+                if rescanned and stage=="approach pickup stance":
+                    raise RuntimeError("no clear approach: "+stage)
+                if not rescanned:
+                    self.rescan_route()
+                    rescanned=True
+                    corners.clear();previous=np.zeros(2);continue
             if stalled>=18 and replans<4:
                 corners.clear();replans+=1;self.stop();previous=np.zeros(2);continue
+            if (stalled >= 18 and replans >= 4 and stage == "approach stock box"
+                    and getattr(self.eye, "retry_stalled_pickup", False)):
+                self.stop()
+                print("stalled stock approach returned to source selection", flush=True)
+                raise RuntimeError("no clear approach: " + stage)
             move=error
-            if self.carrying and tick%5==0 and not self.eye.visible("close",True):
+            if self.carrying and tick%5==0 and not any(self.eye.visible(cam,True) for cam in getattr(self.eye,"load_cameras",("close",))):
                 self.stop();self.eye.look(0,.90)
                 if not (self.eye.visible("ego",True) or self.eye.visible("close",True)):
                     raise DroppedBox("carried box left hands")
-                self.eye.look(0,-.345)
-            self.eye.turn(np.clip(.85*self.angle,-.13,.13))
+                self.eye.look(0,getattr(self.eye,"travel_pitch",-.345))
+            self.eye.turn(np.clip(.85*(self.angle-getattr(self,"transit_heading",0.)),-.13,.13))
             speed=min(.31 if self.carrying else .44,max(.09,.95*np.linalg.norm(move)))
             command=move*speed/max(.001,np.linalg.norm(move))
             command=previous+np.clip(command-previous,-.14,.14)
+            if hasattr(self, "brake_for_deposits"):
+                command = self.brake_for_deposits(command, .30)
             previous=command
             self.drive(command,.30)
+        if stage == "approach stock box" and getattr(self.eye, "retry_stalled_pickup", False):
+            self.stop()
+            print("stock approach exhausted; returning to source selection", flush=True)
+            raise RuntimeError("no clear approach: " + stage)
         raise RuntimeError(f"{stage} timeout {self.placed}, error={error.round(2)}")
     def lift_centered(self):
         self.eye.turn(0)
@@ -203,7 +267,7 @@ class Controller:
         self.carrying=False
         self.release()
         self.see(True)
-        candidates=self.scan(("ego","close",*CAMERAS))
+        candidates=self.scan(self.all_cameras if hasattr(self.eye,"all_cameras") else ("ego","close",*CAMERAS))
         others=np.array([self.relative(q) for q in self.nodes.values()])
         loose=[p for p in candidates if np.min(np.linalg.norm(others-p,axis=1))>.32]
         if not loose:raise RuntimeError("dropped cube not separable from neighbors")
@@ -216,8 +280,18 @@ class Controller:
         self.carrying=True;self.see(True)
         if self.reference==-1:raise RuntimeError("no remaining anchor after regrasp")
         del self.nodes[-1];self.measured.pop(-1,None)
+    def approach_transfer(self,pairs,index,stock):
+        source,_=pairs[index]
+        self.go(self.nodes[source],"approach stock box",source,tol=.17)
+        return source
+
+    def deliver(self, pairs, index):
+        slot = pairs[index][1]
+        self.go(slot + [.020, 0], "place relative to neighbor", tol=.039)
+        return slot
+
     def run(self):
-        self.hits={};self.first_bearing={};self.distinct_views=set();self.nodes={};self.angle=0.;self.preferred=CAMERAS[0];self.discovery=True
+        self.hits={};self.first_bearing={};self.distinct_views=set();self.nodes={};self.angle=0.;self.preferred=self.discovery_cameras[0];self.discovery=True
         self.see(True)
         # Inspect the outer boundary, where the wheels have room to pass.
         # Follow adjacent points around the observed perimeter, starting
@@ -249,7 +323,8 @@ class Controller:
         # All planning coordinates are relative to the first seen cube; the
         # wheel controller continues to look at physical boxes on every leg.
         survey=np.array([self.relative(q) for q in self.nodes.values()])
-        pairs=plan(survey,self.design,np.zeros(2),self.tip)
+        pairs=plan(survey,self.design,np.zeros(2),self.tip,getattr(self.eye,"plan_clearance",(.71,.65)),getattr(self.eye,"landmark_radius",None),
+                   getattr(self.eye,"transit_clearance",None),getattr(self.eye,"assembly_gap",None),getattr(self.eye,"verify_loaded_segments",False))
         # Express each observed-source-to-slot displacement in box axes.
         pairs=[(i,self.nodes[i]+rot(-self.angle)@(slot-survey[i])) for i,slot in pairs]
         if hasattr(self,"log_plan"):
@@ -257,7 +332,8 @@ class Controller:
         print("survey and transfer plan complete",flush=True)
         for k,(src,slot) in enumerate(pairs):
             print("pick",k,src,flush=True)
-            self.go(self.nodes[src],"approach stock box",src,tol=.17)
+            src=self.approach_transfer(pairs,k,stock)
+            slot=pairs[k][1]
             self.secure()
             self.carrying=True
             self.see(True)
@@ -268,7 +344,7 @@ class Controller:
             del self.nodes[src];stock.remove(src);self.measured.pop(src,None)
             for retry in range(4):
                 try:
-                    self.go(slot+[.020,0],"place relative to neighbor",tol=.039)
+                    slot = self.deliver(pairs, k)
                     break
                 except DroppedBox:
                     if retry==3:raise
@@ -281,9 +357,14 @@ class Controller:
             if p is None:
                 self.eye.look(.34,.90);p=self.grip_zone(.38)
             if p is None:raise RuntimeError("release not visible in grasp zone")
+            if hasattr(self, "remember_nominal_slot"):
+                self.remember_nominal_slot(self.count+k, slot)
             self.nodes[self.count+k]=slot+rot(-self.angle)@(p-self.relative(slot))
             self.measured[self.count+k]=p
-            self.placed+=1;self.on_placement()
+            self.placed+=1
+            if hasattr(self, "remember_deposit_neighbors"):
+                self.remember_deposit_neighbors(p)
+            self.on_placement()
             print("released",self.placed,flush=True)
             self.eye.look(0,.44)
         self.stage="finished";self.stop()
@@ -343,6 +424,7 @@ class Controller:
             self.restore()
             drive=self.drive
             def bounded(velocity,seconds):
+                velocity=np.asarray(velocity,dtype=float)
                 speed=np.linalg.norm(velocity)
                 drive(velocity*min(1.,.23/max(.001,speed)),seconds)
             self.drive=bounded

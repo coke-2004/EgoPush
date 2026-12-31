@@ -1,0 +1,90 @@
+{
+  "seed": 16307,
+  "last_raised_id": 11,
+  "last_height_over_28cm_frame": 2031,
+  "last_frame": 2095,
+  "correction_frames": 35,
+  "rows": [
+    {
+      "frame": 1890,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.4232978732798465,
+        -0.003573221258899306
+      ],
+      "height": 0.12989224458161333
+    },
+    {
+      "frame": 1895,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.44264624627706434,
+        -0.00011162448632232036
+      ],
+      "height": 0.12989224458170806
+    },
+    {
+      "frame": 1940,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.42662264614345907,
+        0.030540909578681746
+      ],
+      "height": 0.12989224458172272
+    },
+    {
+      "frame": 1995,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.4662960710266039,
+        0.09471506031625905
+      ],
+      "height": 0.12989224458157636
+    },
+    {
+      "frame": 2000,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.4715485793984752,
+        0.0007236481121989935
+      ],
+      "height": 0.12989224458167045
+    },
+    {
+      "frame": 2005,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.45229643384605295,
+        -0.0008484228094761126
+      ],
+      "height": 0.1298922445816183
+    },
+    {
+      "frame": 2031,
+      "stage": "release",
+      "ground_truth_box_relative_xy": [
+        0.4105659296650956,
+        0.0028760077606938828
+      ],
+      "height": 0.2900576495163628
+    },
+    {
+      "frame": 2047,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.4623215097176512,
+        0.00531958205246158
+      ],
+      "height": 0.12989224458167306
+    },
+    {
+      "frame": 2095,
+      "stage": "lift",
+      "ground_truth_box_relative_xy": [
+        1.033884343755938,
+        -0.056540359555295766
+      ],
+      "height": 0.12989224458163753
+    }
+  ]
+}

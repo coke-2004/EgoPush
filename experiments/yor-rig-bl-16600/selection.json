@@ -1,0 +1,47 @@
+{
+  "selected": "bl",
+  "robot": "YORLastStockCorridor",
+  "development": {
+    "16500": {
+      "seed": 16500,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1446.7499999796128,
+      "yaw_max_deg": 5.316051527426431,
+      "position_max_cm": 4.959642361133695,
+      "verified_corridor_attempts": 1
+    },
+    "16508": {
+      "seed": 16508,
+      "failure": "no clear approach: approach stock box",
+      "passed": false,
+      "distinct": 19,
+      "sim_seconds": 1645.2999999749177,
+      "yaw_max_deg": 22.521283471908248,
+      "position_max_cm": 86.2345461871355,
+      "verified_corridor_attempts": 0
+    },
+    "16510": {
+      "seed": 16510,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1843.4299999702325,
+      "yaw_max_deg": 6.222664780887172,
+      "position_max_cm": 7.089805536902115,
+      "verified_corridor_attempts": 1
+    },
+    "16502": {
+      "seed": 16502,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1392.989999980884,
+      "yaw_max_deg": 6.512984134890758,
+      "position_max_cm": 4.8101627509526095,
+      "verified_corridor_attempts": 0
+    }
+  },
+  "basis": "Last stock approach corridor triggered on a formerly failing layout that now passed with all 20 physical boxes; successful control 16502 passed. All paired results excluded."
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "seed": 15904,
+    "frame": 2266,
+    "body_xy": [
+      -0.338,
+      0.436
+    ],
+    "views": {
+      "rig_left": {
+        "to_lid": 5998,
+        "below_20cm": 236
+      },
+      "rig_back": {
+        "to_lid": 1222,
+        "below_20cm": 0
+      },
+      "clearance_left": {
+        "to_lid": 30116,
+        "below_20cm": 20784
+      }
+    }
+  },
+  {
+    "seed": 15904,
+    "frame": 2268,
+    "body_xy": [
+      -0.401,
+      0.369
+    ],
+    "views": {
+      "rig_left": {
+        "to_lid": 3064,
+        "below_20cm": 19
+      },
+      "rig_back": {
+        "to_lid": 4556,
+        "below_20cm": 75
+      },
+      "clearance_left": {
+        "to_lid": 13407,
+        "below_20cm": 11766
+      }
+    }
+  },
+  {
+    "seed": 15904,
+    "frame": 2270,
+    "body_xy": [
+      -0.415,
+      0.25
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 4904,
+        "below_20cm": 65
+      },
+      "clearance_left": {
+        "to_lid": 696,
+        "below_20cm": 696
+      }
+    }
+  },
+  {
+    "seed": 15904,
+    "frame": 2272,
+    "body_xy": [
+      -0.419,
+      0.237
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 5069,
+        "below_20cm": 69
+      },
+      "clearance_left": {
+        "to_lid": 159,
+        "below_20cm": 159
+      }
+    }
+  },
+  {
+    "seed": 15904,
+    "frame": 2274,
+    "body_xy": [
+      -0.419,
+      0.237
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 5069,
+        "below_20cm": 69
+      },
+      "clearance_left": {
+        "to_lid": 159,
+        "below_20cm": 159
+      }
+    }
+  },
+  {
+    "seed": 15904,
+    "frame": 2276,
+    "body_xy": [
+      -0.392,
+      0.162
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 3854,
+        "below_20cm": 4
+      }
+    }
+  },
+  {
+    "seed": 15904,
+    "frame": 2278,
+    "body_xy": [
+      -0.319,
+      -0.013
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 524,
+        "below_20cm": 0
+      }
+    }
+  }
+]

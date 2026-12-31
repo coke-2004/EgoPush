@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YOR 散箱搬运 · AE 技术简报</title>
+<style>body{max-width:48rem;margin:3rem auto;padding:0 1.2rem;color:#152d33;background:#fafbf8;font:17px/1.7 system-ui,sans-serif}h1,h2{line-height:1.25}h2{margin-top:1.7em;font-size:1.3em}a{color:#07605a}td,th{text-align:left;padding:.45em;border-bottom:1px solid #c4d2ce}table{width:100%;border-collapse:collapse}footer{margin-top:2em;font-size:.9em}</style></head><body>
+<h1>YOR 散箱搬运 · AE 技术简报</h1>
+<p><strong>20 个全新仿真布局中，16 场通过原独立评分（80%）。</strong>任务要求搬运 20 个不同的箱子，最终全部落地，整体字形、箱心位置和朝向同时合格。成功场次全程仿真耗时中位数为 <strong>25.81 分钟</strong>，范围 21.76–30.56 分钟，15/20 场在半小时内通过。O、AE、AR 三版并列最高；本文选 AE，因为它在三者中成功耗时中位数最短。项目验收线为 17/20。<a href="../../experiments/yor-rig-ae-15300/summary.json">正式成绩</a></p>
+<h2>在 YOR 上做了什么</h2>
+<p><strong>把看路和看手边分开。</strong>在固定下立柱的前、后、左、右各装一台 RGB-D，光心离地 73 厘米、距立柱轴线 11.5 厘米，向外下俯 20°。头部双目朝向手边时，四路固定视角仍可看邻箱。腕部保留原装 RGB。控制器用箱间相对位置找箱和找槽位，全程由轮子、手指与箱体接触完成搬运，无需环境标记或全局自定位。</p>
+<p><strong>把取放做成可复查的动作。</strong>拥挤处用邻箱确认待取目标，规划时检查底盘和载箱转身扫过的空间。放下后重新测箱心与箱边；若多个参照对槽位估计有分歧，可用至少四个已放箱与设计槽位的几何关系重新估计。AE 专门改了纠偏时的转身：看到邻箱且扫掠净空足够时，优先尝试 2.5 或 8.5 厘米后撤，尽量让目标留在近手视野内。<a href="../../runs/yor-rig-frozen-ae/arrangement/yor_rig.py">冻结实现</a></p>
+<h2>为什么 RBY1 的通过率略高</h2>
+<p>在<strong>同一组 20 个布局</strong>上，RBY1 通过 17 场，YOR 的对照版本 AO 通过 14 场。两台都通过 12 场，其中 YOR 有 10 场更快。只在 RBY1 上成功的 5 场，YOR 有 3 场进路受阻或进站超时，另 2 场分别在到位后看不到目标、重新观察后仍无法确认抓取。AE 的 16/20 来自另一组布局。<a href="../../runs/rby1-on-ao-15600/paired-results.json">逐布局对照</a></p>
+<p><strong>硬件上，近场视野和抓取距离都影响避碰。</strong>RBY1 将高位巡查与低位近地观察分开；YOR AE 的四台固定镜头等高，贴近底盘的箱沿会被画面下缘裁掉。YOR 的抓取工作点距本体参考点前方 45.0 厘米，RBY1 为 84.2 厘米。YOR 绕箱对正时，导轨也随底盘扫过邻箱。两次 AE 碰撞重放中，先前摆好的首箱分别被移走 43.1 和 17.3 厘米。</p>
+<p><strong>软件上，看到箱面后还要辨认目标，并找到能抓、能退出的路线。</strong>在 AO 的一场末箱失败中，检测箱心距库存记忆仅 3.08 厘米，但它也靠近一个已放箱的记忆位置，控制器为避免重复搬运而排除了它。另有一场找到了合格候选却没有可行进路。两类故障需要分别解决；现有配对只能估计两套整机的差距，无法把三场之差归因于单个部件。<a href="../../runs/yor-rig-ao-search-audit/verified-search-summary.json">搜索重放</a></p>
+<h2>两场正式成功回放</h2>
+<table><thead><tr><th>完整视频（16 倍速）</th><th>仿真耗时</th><th>选取原因</th></tr></thead><tbody>
+<tr><td><a href="videos/YOR-AE-15312.mp4">15312 · 典型耗时</a></td><td>25.48 分钟</td><td>接近批次中位数，20 箱落地，箱心 RMSE 2.64 厘米。</td></tr>
+<tr><td><a href="videos/YOR-AE-15302.mp4">15302 · 多次纠偏</a></td><td>30.56 分钟</td><td>记录到 11 次短后撤转身，20 箱落地，箱心 RMSE 3.69 厘米。</td></tr>
+</tbody></table>
+<footer>以上均为仿真实验。实机仍需测量逐台相机外参，并核验舵轮、支架和载箱的实际扫掠净空。<a href="calibration.md">实机标定与接入</a> · <a href="REPORT.html">完整实验报告</a></footer>
+</body></html>

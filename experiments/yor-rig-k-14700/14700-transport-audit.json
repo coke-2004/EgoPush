@@ -1,0 +1,44 @@
+[
+  {
+    "transfer": 1,
+    "transport_frames": 60,
+    "frames_above_30cm": {
+      "0": 60
+    }
+  },
+  {
+    "transfer": 2,
+    "transport_frames": 24,
+    "frames_above_30cm": {
+      "19": 24
+    }
+  },
+  {
+    "transfer": 3,
+    "transport_frames": 28,
+    "frames_above_30cm": {
+      "7": 28
+    }
+  },
+  {
+    "transfer": 4,
+    "transport_frames": 40,
+    "frames_above_30cm": {
+      "7": 40
+    }
+  },
+  {
+    "transfer": 5,
+    "transport_frames": 72,
+    "frames_above_30cm": {
+      "4": 72
+    }
+  },
+  {
+    "transfer": 6,
+    "transport_frames": 90,
+    "frames_above_30cm": {
+      "11": 90
+    }
+  }
+]

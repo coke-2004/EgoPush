@@ -1,0 +1,68 @@
+[
+  {
+    "seed": 13701,
+    "base_extent_cm": [
+      7.118207177232964,
+      7.320518602320547
+    ],
+    "contact_frames": [
+      [
+        "b0 / left_gripper_base",
+        151
+      ],
+      [
+        "b0 / right_gripper_finger_b",
+        151
+      ],
+      [
+        "b0 / left_gripper_finger_a",
+        151
+      ],
+      [
+        "b0 / right_gripper_finger_a",
+        151
+      ],
+      [
+        "b0 / sophia_chassis",
+        147
+      ],
+      [
+        "b10 / sophia_chassis",
+        90
+      ],
+      [
+        "b1 / sophia_chassis",
+        28
+      ]
+    ]
+  },
+  {
+    "seed": 13706,
+    "base_extent_cm": [
+      0.17635622204092982,
+      1.2286818593060023
+    ],
+    "contact_frames": [
+      [
+        "b9 / right_arm_link5",
+        151
+      ],
+      [
+        "b17 / b9",
+        151
+      ],
+      [
+        "b9 / sophia_chassis",
+        151
+      ],
+      [
+        "b9 / left_gripper_base",
+        151
+      ],
+      [
+        "b17 / sophia_chassis",
+        142
+      ]
+    ]
+  }
+]

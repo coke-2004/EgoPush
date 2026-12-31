@@ -1,0 +1,37 @@
+{
+  "selected": "bj",
+  "robot": "YORStockAccessDelivery",
+  "development": {
+    "16219": {
+      "seed": 16219,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1651.8299999747633,
+      "yaw_max_deg": 5.878689338684524,
+      "position_max_cm": 6.546240391206439,
+      "access_slot_switches": 1
+    },
+    "16307": {
+      "seed": 16307,
+      "failure": "",
+      "passed": false,
+      "distinct": 19,
+      "sim_seconds": 1883.0299999692961,
+      "yaw_max_deg": 21.84798992440733,
+      "position_max_cm": 189.36846470569992,
+      "access_slot_switches": 3
+    },
+    "16300": {
+      "seed": 16300,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1684.6699999739867,
+      "yaw_max_deg": 6.104981107523372,
+      "position_max_cm": 5.270019309708106,
+      "access_slot_switches": 0
+    }
+  },
+  "basis": "Held-box destination switch preserved remaining stock access on at least one formerly failing layout with a strict complete success, and successful control 16300 passed. All paired results excluded."
+}

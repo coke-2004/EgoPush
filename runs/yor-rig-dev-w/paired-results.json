@@ -1,0 +1,51 @@
+[
+  {
+    "seed": 14709,
+    "passed": false,
+    "placed": 3,
+    "distinct": 3,
+    "failure": "no clear approach: approach stock box",
+    "sim_seconds": 541.9700000010079,
+    "position_max_cm": 167.17433598214836,
+    "yaw_max_deg": 44.796207373189134,
+    "adopted_headings": [
+      "alternate observed delivery heading -0.79"
+    ]
+  },
+  {
+    "seed": 14800,
+    "passed": true,
+    "placed": 20,
+    "distinct": 20,
+    "failure": "",
+    "sim_seconds": 1611.7599999757108,
+    "position_max_cm": 5.047359667038645,
+    "yaw_max_deg": 5.855878224466096,
+    "adopted_headings": []
+  },
+  {
+    "seed": 14809,
+    "passed": false,
+    "placed": 6,
+    "distinct": 6,
+    "failure": "no clear approach: place relative to neighbor",
+    "sim_seconds": 588.2199999999142,
+    "position_max_cm": 231.4867729595311,
+    "yaw_max_deg": 41.316616312756146,
+    "adopted_headings": []
+  },
+  {
+    "seed": 14814,
+    "passed": false,
+    "placed": 19,
+    "distinct": 19,
+    "failure": "no clear approach through observed pickup rotation",
+    "sim_seconds": 2217.879999961378,
+    "position_max_cm": 135.1306077440139,
+    "yaw_max_deg": 42.281254689559034,
+    "adopted_headings": [
+      "alternate observed delivery heading 1.58",
+      "alternate observed delivery heading -0.78"
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "seed": 16115,
+    "passed": false,
+    "failure": "no clear approach: approach stock box",
+    "distinct": 5,
+    "sim_seconds": 576.6500000001878,
+    "position_max_cm": 232.07846227118702,
+    "yaw_max_deg": 43.66558035986736
+  },
+  {
+    "seed": 15904,
+    "passed": true,
+    "failure": "",
+    "distinct": 20,
+    "sim_seconds": 1587.0699999762946,
+    "position_max_cm": 6.414777046969415,
+    "yaw_max_deg": 5.639025486224767,
+    "previously_hit_box": 8,
+    "max_postaccept_shift_cm": 0.0
+  },
+  {
+    "seed": 16100,
+    "passed": true,
+    "failure": "",
+    "distinct": 20,
+    "sim_seconds": 1812.499999970964,
+    "position_max_cm": 4.5968049044032515,
+    "yaw_max_deg": 6.3595603673890935
+  }
+]

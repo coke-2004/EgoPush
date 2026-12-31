@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 16911,
+    "trigger_count": 1,
+    "baseline_score_verified": true,
+    "results": {
+      "BM": {
+        "passed": true,
+        "placed": 20,
+        "distinct": 20,
+        "failure": "",
+        "sim_seconds": 1493.129999978516
+      },
+      "BO": {
+        "passed": false,
+        "placed": 11,
+        "distinct": 11,
+        "failure": "no clear approach: approach stock box",
+        "sim_seconds": 1367.2599999814925
+      }
+    }
+  },
+  {
+    "seed": 16918,
+    "trigger_count": 1,
+    "baseline_score_verified": true,
+    "results": {
+      "BM": {
+        "passed": false,
+        "placed": 9,
+        "distinct": 9,
+        "failure": "grasp not confirmed after visual reacquisition at 9",
+        "sim_seconds": 763.5799999957675
+      },
+      "BO": {
+        "passed": true,
+        "placed": 20,
+        "distinct": 20,
+        "failure": "",
+        "sim_seconds": 1711.8699999733435
+      }
+    }
+  }
+]

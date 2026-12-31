@@ -1,0 +1,54 @@
+{
+  "seed": 16116,
+  "last_raised_id": 17,
+  "last_height_over_28cm_frame": 501,
+  "last_frame": 573,
+  "correction_frames": 14,
+  "rows": [
+    {
+      "frame": 501,
+      "stage": "release",
+      "ground_truth_box_relative_xy": [
+        0.41252437854526375,
+        0.003640239643915938
+      ],
+      "height": 0.28965643500497074
+    },
+    {
+      "frame": 516,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.42927395055449,
+        -0.01418966875311889
+      ],
+      "height": 0.12989224458161827
+    },
+    {
+      "frame": 521,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.468113677688052,
+        -0.02798312513268439
+      ],
+      "height": 0.12989224458163598
+    },
+    {
+      "frame": 526,
+      "stage": "regrasp and replace",
+      "ground_truth_box_relative_xy": [
+        0.43352678430254343,
+        -0.0722156703556093
+      ],
+      "height": 0.12989224458168702
+    },
+    {
+      "frame": 573,
+      "stage": "lift",
+      "ground_truth_box_relative_xy": [
+        1.0417243797335018,
+        0.0681353893771911
+      ],
+      "height": 0.1298922445816307
+    }
+  ]
+}

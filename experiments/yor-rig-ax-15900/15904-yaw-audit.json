@@ -1,0 +1,126 @@
+{
+  "seed": 15904,
+  "box": 8,
+  "deposit_number": 6,
+  "acceptance_frame": 1141,
+  "yaw_at_acceptance_deg": 2.719261345646572,
+  "final_yaw_deg": 31.673201909868993,
+  "reference": "final fitted pattern axes",
+  "max_xy_displacement_after_accept_m": 0.1522689039953464,
+  "first_postaccept_change_over_5deg_frame": 2279,
+  "recorded_stage_at_change": "approach stock box",
+  "reconstructed_contacts": [
+    {
+      "frame": 2278,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2278,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2279,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2279,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2280,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2280,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2281,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2281,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2282,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2282,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2283,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2283,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2284,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    },
+    {
+      "frame": 2284,
+      "body": "sophia_chassis",
+      "geoms": [
+        "motor_plate__1__1_collision",
+        "box8"
+      ]
+    }
+  ]
+}

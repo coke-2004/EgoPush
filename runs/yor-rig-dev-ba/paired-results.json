@@ -1,0 +1,35 @@
+[
+  {
+    "seed": 16000,
+    "passed": true,
+    "distinct": 20,
+    "sim_minutes": 27.49449999958024,
+    "failure": "",
+    "matches_baseline_result": false,
+    "positive_events": [
+      "fitted ground box limited chassis corner approach"
+    ]
+  },
+  {
+    "seed": 16001,
+    "passed": false,
+    "distinct": 12,
+    "sim_minutes": 18.111999999802105,
+    "failure": "approach stock box timeout 12, error=[ 0.04 -0.37]",
+    "matches_baseline_result": false,
+    "positive_events": [
+      "fitted ground box limited chassis corner approach"
+    ]
+  },
+  {
+    "seed": 16003,
+    "passed": false,
+    "distinct": 6,
+    "sim_minutes": 10.721666666643529,
+    "failure": "approach stock box timeout 6, error=[ 0.02 -0.93]",
+    "matches_baseline_result": false,
+    "positive_events": [
+      "fitted ground box limited chassis corner approach"
+    ]
+  }
+]

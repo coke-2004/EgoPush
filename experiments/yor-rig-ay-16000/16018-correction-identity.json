@@ -1,0 +1,28 @@
+{
+  "seed": 16018,
+  "accepted_before_last_transfer": 11,
+  "raised_on_last_transfer": [
+    {
+      "frame": 2420,
+      "box": 9,
+      "previously_deposited": false,
+      "stage": "lift"
+    },
+    {
+      "frame": 2553,
+      "box": 9,
+      "previously_deposited": false,
+      "stage": "lift"
+    },
+    {
+      "frame": 2601,
+      "box": 9,
+      "previously_deposited": false,
+      "stage": "lift"
+    }
+  ],
+  "final_box_center_heights_m": {
+    "9": 0.16612204090834898
+  },
+  "failure": "could not reacquire cube faces in local grasp zone"
+}

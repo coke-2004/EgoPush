@@ -1,0 +1,8 @@
+{
+  "seed": 16307,
+  "condition": "Only if the completed BF batch passes fewer than 17/20.",
+  "session": 89057,
+  "output": "runs/yor-rig-correction-grip-audit/16307-gripper.json",
+  "same_frame_output": "runs/yor-rig-correction-grip-audit/16307-same-frame-fits.json",
+  "reason": "The tenth transfer reached four release observations before reacquisition failed. The final ground-truth center of the last lifted entity (11) was 1.034 m forward. The audit tests whether the same lateral fit error seen in BE 16219 is present."
+}

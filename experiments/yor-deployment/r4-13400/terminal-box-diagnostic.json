@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 13402,
+    "worst_slot": 9,
+    "physical_box": 12,
+    "placed_at": 10,
+    "after_acceptance_center_change_cm": 45.4,
+    "final_error_cm": 44.64,
+    "final_yaw_error_deg": 7.56
+  },
+  {
+    "seed": 13405,
+    "worst_slot": 11,
+    "physical_box": 17,
+    "placed_at": 2,
+    "after_acceptance_center_change_cm": 16.31,
+    "final_error_cm": 9.99,
+    "final_yaw_error_deg": 35.9
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 15000,
+    "passed": false,
+    "failure": "no clear approach: approach stock box",
+    "placed": 19,
+    "distinct": 19,
+    "sim_seconds": 1617.1799999755826,
+    "deferrals": 1
+  },
+  {
+    "seed": 15001,
+    "passed": true,
+    "failure": "",
+    "placed": 20,
+    "distinct": 20,
+    "sim_seconds": 1339.6999999821442,
+    "deferrals": 0
+  },
+  {
+    "seed": 15002,
+    "passed": false,
+    "failure": "no clear approach: place relative to neighbor",
+    "placed": 3,
+    "distinct": 3,
+    "sim_seconds": 357.6900000009798,
+    "deferrals": 1
+  },
+  {
+    "seed": 15010,
+    "passed": false,
+    "failure": "no clear approach: approach stock box",
+    "placed": 3,
+    "distinct": 3,
+    "sim_seconds": 541.2700000010244,
+    "deferrals": 0
+  }
+]

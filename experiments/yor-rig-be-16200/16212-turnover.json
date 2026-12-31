@@ -1,0 +1,177 @@
+[
+  {
+    "frame": 2275,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.3597765320847294,
+    "local_x_vertical_component": 0.2825950071308324,
+    "contact": [
+      "left_gripper_housing_0_collision",
+      "right_gripper_housing_0_collision",
+      "upper_rail_y_1_collision"
+    ]
+  },
+  {
+    "frame": 2276,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.35982485775656226,
+    "local_x_vertical_component": 0.28241793396422726,
+    "contact": [
+      "left_gripper_housing_0_collision",
+      "right_gripper_housing_0_collision",
+      "upper_rail_y_1_collision"
+    ]
+  },
+  {
+    "frame": 2277,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.35975628483622546,
+    "local_x_vertical_component": 0.2825165850440136,
+    "contact": [
+      "left_gripper_housing_0_collision",
+      "right_gripper_housing_0_collision",
+      "upper_rail_y_1_collision"
+    ]
+  },
+  {
+    "frame": 2278,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.3598914037871287,
+    "local_x_vertical_component": 0.28193716775406014,
+    "contact": [
+      "left_gripper_housing_0_collision",
+      "right_gripper_housing_0_collision",
+      "upper_rail_y_1_collision"
+    ]
+  },
+  {
+    "frame": 2279,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.34749031768132405,
+    "local_x_vertical_component": 0.34085342500880955,
+    "contact": [
+      "left_gripper_housing_0_collision",
+      "right_gripper_housing_0_collision",
+      "upper_rail_y_1_collision"
+    ]
+  },
+  {
+    "frame": 2280,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.33117915825817396,
+    "local_x_vertical_component": 0.43075398681420746,
+    "contact": [
+      "left_gripper_housing_0_collision",
+      "right_gripper_housing_0_collision",
+      "upper_rail_y_1_collision"
+    ]
+  },
+  {
+    "frame": 2281,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.3204082411397036,
+    "local_x_vertical_component": 0.48925086152698005,
+    "contact": [
+      "left_gripper_housing_0_collision",
+      "right_gripper_housing_0_collision",
+      "upper_rail_y_1_collision"
+    ]
+  },
+  {
+    "frame": 2282,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.31888380327994414,
+    "local_x_vertical_component": 0.49682433301371165,
+    "contact": [
+      "right_finger_b_collision",
+      "upper_rail_y_1_collision"
+    ]
+  },
+  {
+    "frame": 2283,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.14292905835280362,
+    "local_x_vertical_component": 0.9913232517242501,
+    "contact": [
+      "floor"
+    ]
+  },
+  {
+    "frame": 2284,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.1298897372986065,
+    "local_x_vertical_component": 0.9999999999993818,
+    "contact": [
+      "floor"
+    ]
+  },
+  {
+    "frame": 2285,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.1298922445789356,
+    "local_x_vertical_component": 1.0,
+    "contact": [
+      "floor"
+    ]
+  },
+  {
+    "frame": 2286,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.12989224458165655,
+    "local_x_vertical_component": 1.0000000000000002,
+    "contact": [
+      "floor"
+    ]
+  },
+  {
+    "frame": 2287,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.12989224458170845,
+    "local_x_vertical_component": 1.0000000000000002,
+    "contact": [
+      "floor"
+    ]
+  },
+  {
+    "frame": 2288,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.12989224458161538,
+    "local_x_vertical_component": 1.0000000000000002,
+    "contact": [
+      "floor"
+    ]
+  },
+  {
+    "frame": 2289,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.12989224458167412,
+    "local_x_vertical_component": 1.0000000000000002,
+    "contact": [
+      "floor"
+    ]
+  },
+  {
+    "frame": 2290,
+    "placed": 15,
+    "stage": "release",
+    "height": 0.12989224458169013,
+    "local_x_vertical_component": 1.0000000000000002,
+    "contact": [
+      "floor"
+    ]
+  }
+]

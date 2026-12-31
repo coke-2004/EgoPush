@@ -1,0 +1,39 @@
+[
+  {
+    "seed": 15601,
+    "score_reproduced": true,
+    "search_viewpoints": 5,
+    "insufficient_anchors": 0,
+    "excess_anchor_spread": 2,
+    "passed_reference_check": 3,
+    "eligible_candidates_per_scan": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "seed": 15608,
+    "score_reproduced": true,
+    "search_viewpoints": 4,
+    "insufficient_anchors": 4,
+    "excess_anchor_spread": 0,
+    "passed_reference_check": 0,
+    "eligible_candidates_per_scan": []
+  },
+  {
+    "seed": 15619,
+    "score_reproduced": true,
+    "search_viewpoints": 5,
+    "insufficient_anchors": 0,
+    "excess_anchor_spread": 0,
+    "passed_reference_check": 5,
+    "eligible_candidates_per_scan": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  }
+]

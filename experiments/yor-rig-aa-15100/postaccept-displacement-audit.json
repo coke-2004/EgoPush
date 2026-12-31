@@ -1,0 +1,62 @@
+[
+  {
+    "seed": 15102,
+    "events": [
+      {
+        "transfer": 14,
+        "box": 0,
+        "first_frame": 3343,
+        "stage": "lift",
+        "placed_at_motion": 14,
+        "max_displacement_cm": 5.2,
+        "final_displacement_cm": 5.2,
+        "max_height_after_acceptance_m": 0.13,
+        "nearby_frame_contacts": [
+          "sophia_chassis"
+        ]
+      },
+      {
+        "transfer": 15,
+        "box": 5,
+        "first_frame": 3539,
+        "stage": "place relative to neighbor",
+        "placed_at_motion": 15,
+        "max_displacement_cm": 299.3,
+        "final_displacement_cm": 299.3,
+        "max_height_after_acceptance_m": 0.131,
+        "nearby_frame_contacts": [
+          "sophia_chassis"
+        ]
+      },
+      {
+        "transfer": 16,
+        "box": 12,
+        "first_frame": 4291,
+        "stage": "place relative to neighbor",
+        "placed_at_motion": 18,
+        "max_displacement_cm": 11.9,
+        "final_displacement_cm": 11.9,
+        "max_height_after_acceptance_m": 0.13,
+        "nearby_frame_contacts": []
+      }
+    ]
+  },
+  {
+    "seed": 15111,
+    "events": [
+      {
+        "transfer": 16,
+        "box": 18,
+        "first_frame": 3161,
+        "stage": "approach pickup stance",
+        "placed_at_motion": 17,
+        "max_displacement_cm": 22.2,
+        "final_displacement_cm": 21.4,
+        "max_height_after_acceptance_m": 0.179,
+        "nearby_frame_contacts": [
+          "sophia_chassis"
+        ]
+      }
+    ]
+  }
+]

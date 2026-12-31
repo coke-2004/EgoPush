@@ -1,0 +1,98 @@
+[
+  {
+    "seed": 15300,
+    "guard_triggered": false,
+    "af": {
+      "passed": false,
+      "placed": 20,
+      "grounded": 20,
+      "distinct": 20,
+      "failure": "",
+      "sim_seconds": 1564.6499999768248,
+      "position_max_cm": 35.86705953194495,
+      "yaw_max_deg": 17.999963443177307,
+      "repeat_deposits": 0,
+      "first_box": 15,
+      "first_box_final_displacement_cm": 43.118844067894535,
+      "first_box_max_displacement_cm": 43.12144735653232
+    },
+    "ar": {
+      "passed": true,
+      "placed": 20,
+      "grounded": 20,
+      "distinct": 20,
+      "failure": "",
+      "sim_seconds": 1547.8199999772228,
+      "position_max_cm": 7.2850148443597575,
+      "yaw_max_deg": 6.055299271816409,
+      "repeat_deposits": 0,
+      "first_box": 15,
+      "first_box_final_displacement_cm": 0.0,
+      "first_box_max_displacement_cm": 0.0
+    }
+  },
+  {
+    "seed": 15301,
+    "guard_triggered": true,
+    "af": {
+      "passed": false,
+      "placed": 20,
+      "grounded": 20,
+      "distinct": 20,
+      "failure": "",
+      "sim_seconds": 1693.2899999737829,
+      "position_max_cm": 14.60805297646729,
+      "yaw_max_deg": 30.370305641908715,
+      "repeat_deposits": 0,
+      "first_box": 7,
+      "first_box_final_displacement_cm": 17.290178491193835,
+      "first_box_max_displacement_cm": 17.290178491194037
+    },
+    "ar": {
+      "passed": false,
+      "placed": 20,
+      "grounded": 20,
+      "distinct": 20,
+      "failure": "",
+      "sim_seconds": 1622.199999975464,
+      "position_max_cm": 11.046549708162152,
+      "yaw_max_deg": 27.295521294001617,
+      "repeat_deposits": 0,
+      "first_box": 7,
+      "first_box_final_displacement_cm": 13.196250199262046,
+      "first_box_max_displacement_cm": 13.196250199262046
+    }
+  },
+  {
+    "seed": 15303,
+    "guard_triggered": false,
+    "af": {
+      "passed": true,
+      "placed": 20,
+      "grounded": 20,
+      "distinct": 20,
+      "failure": "",
+      "sim_seconds": 1568.529999976733,
+      "position_max_cm": 5.829751857130542,
+      "yaw_max_deg": 7.051403494351817,
+      "repeat_deposits": 0,
+      "first_box": 6,
+      "first_box_final_displacement_cm": 1.3877787807814457e-15,
+      "first_box_max_displacement_cm": 1.3877787807814457e-15
+    },
+    "ar": {
+      "passed": true,
+      "placed": 20,
+      "grounded": 20,
+      "distinct": 20,
+      "failure": "",
+      "sim_seconds": 1646.0499999749,
+      "position_max_cm": 3.6712208633320214,
+      "yaw_max_deg": 5.778040428124854,
+      "repeat_deposits": 0,
+      "first_box": 6,
+      "first_box_final_displacement_cm": 0.0,
+      "first_box_max_displacement_cm": 0.0
+    }
+  }
+]

@@ -1,0 +1,1020 @@
+[
+  {
+    "seed": 16200,
+    "passed": true,
+    "max_tilt_deg": 1.033125009616038,
+    "last_tilt_deg": 0.007038103136772241,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16201,
+    "passed": true,
+    "max_tilt_deg": 11.150585433887025,
+    "last_tilt_deg": 0.006986022467897384,
+    "first_over_10_deg": 1988,
+    "onset": [
+      {
+        "frame": 1973,
+        "tilt_deg": 0.007055634025396494,
+        "contacts": []
+      },
+      {
+        "frame": 1974,
+        "tilt_deg": 0.019561131075555373,
+        "contacts": []
+      },
+      {
+        "frame": 1975,
+        "tilt_deg": 0.016786718134949658,
+        "contacts": []
+      },
+      {
+        "frame": 1976,
+        "tilt_deg": 0.019564511575920842,
+        "contacts": []
+      },
+      {
+        "frame": 1977,
+        "tilt_deg": 0.011791296178297713,
+        "contacts": []
+      },
+      {
+        "frame": 1978,
+        "tilt_deg": 0.010437501354839712,
+        "contacts": []
+      },
+      {
+        "frame": 1979,
+        "tilt_deg": 0.004161650957907833,
+        "contacts": []
+      },
+      {
+        "frame": 1980,
+        "tilt_deg": 0.003305209650857302,
+        "contacts": []
+      },
+      {
+        "frame": 1981,
+        "tilt_deg": 0.002879899624466767,
+        "contacts": []
+      },
+      {
+        "frame": 1982,
+        "tilt_deg": 0.002453819279820704,
+        "contacts": []
+      },
+      {
+        "frame": 1983,
+        "tilt_deg": 0.007423440199290581,
+        "contacts": []
+      },
+      {
+        "frame": 1984,
+        "tilt_deg": 0.007062340467177846,
+        "contacts": []
+      },
+      {
+        "frame": 1985,
+        "tilt_deg": 0.00701198048444856,
+        "contacts": []
+      },
+      {
+        "frame": 1986,
+        "tilt_deg": 0.007629120617500405,
+        "contacts": []
+      },
+      {
+        "frame": 1987,
+        "tilt_deg": 0.2815268766155087,
+        "contacts": [
+          [
+            "box12",
+            "right_finger_a_collision"
+          ],
+          [
+            "box4",
+            "left_finger_a_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 1988,
+        "tilt_deg": 11.150585433887025,
+        "contacts": [
+          [
+            "box12",
+            "right_finger_a_collision"
+          ],
+          [
+            "box4",
+            "left_finger_a_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 1989,
+        "tilt_deg": 8.214648029213917,
+        "contacts": [
+          [
+            "box12",
+            "right_finger_a_collision"
+          ],
+          [
+            "box4",
+            "left_finger_a_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 1990,
+        "tilt_deg": 8.163528937202178,
+        "contacts": [
+          [
+            "box12",
+            "right_finger_a_collision"
+          ],
+          [
+            "box4",
+            "left_finger_a_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 1991,
+        "tilt_deg": 7.314500984415273,
+        "contacts": [
+          [
+            "box12",
+            "right_finger_a_collision"
+          ],
+          [
+            "box4",
+            "left_finger_a_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 1992,
+        "tilt_deg": 0.6563159942054431,
+        "contacts": [
+          [
+            "box12",
+            "right_finger_a_collision"
+          ],
+          [
+            "box4",
+            "left_finger_a_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 1993,
+        "tilt_deg": 0.24884603208420947,
+        "contacts": []
+      }
+    ]
+  },
+  {
+    "seed": 16202,
+    "passed": true,
+    "max_tilt_deg": 0.4364948776954743,
+    "last_tilt_deg": 0.008122251059303127,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16203,
+    "passed": true,
+    "max_tilt_deg": 1.0853009976226893,
+    "last_tilt_deg": 0.0066114936307044,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16204,
+    "passed": true,
+    "max_tilt_deg": 0.9449917566780698,
+    "last_tilt_deg": 0.005746822778246054,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16205,
+    "passed": true,
+    "max_tilt_deg": 0.5092871571222556,
+    "last_tilt_deg": 0.00747112766236504,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16206,
+    "passed": false,
+    "max_tilt_deg": 1.096922315423503,
+    "last_tilt_deg": 0.007576291034845416,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16207,
+    "passed": false,
+    "max_tilt_deg": 85.44582037723154,
+    "last_tilt_deg": 76.44288220796005,
+    "first_over_10_deg": 3879,
+    "onset": [
+      {
+        "frame": 3864,
+        "tilt_deg": 0.00787129009699386,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "motor_plate__1__1_collision",
+            "box2"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3865,
+        "tilt_deg": 0.00675366525113862,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "motor_plate__1__1_collision",
+            "box2"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3866,
+        "tilt_deg": 0.006691602904496875,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "motor_plate__1__1_collision",
+            "box2"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3867,
+        "tilt_deg": 0.004776826852723993,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "motor_plate__1__1_collision",
+            "box2"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3868,
+        "tilt_deg": 0.008663065930333983,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "motor_plate__1__1_collision",
+            "box2"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3869,
+        "tilt_deg": 0.005133175935415412,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "motor_plate__1__1_collision",
+            "box2"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3870,
+        "tilt_deg": 0.010458762377426364,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3871,
+        "tilt_deg": 0.004260156572204343,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3872,
+        "tilt_deg": 0.006667401571226743,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3873,
+        "tilt_deg": 0.0034915258814603367,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3874,
+        "tilt_deg": 0.005869537531318839,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3875,
+        "tilt_deg": 0.0026449389451481194,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3876,
+        "tilt_deg": 0.7261447163983463,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "clearance_back_mount",
+            "box2"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3877,
+        "tilt_deg": 3.8196289429342083,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "clearance_back_mount",
+            "box2"
+          ],
+          [
+            "motor_plate__1__1_collision",
+            "box2"
+          ]
+        ]
+      },
+      {
+        "frame": 3878,
+        "tilt_deg": 8.382574749552413,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 3879,
+        "tilt_deg": 15.635140012635476,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 3880,
+        "tilt_deg": 32.58808854026277,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 3881,
+        "tilt_deg": 49.795997434905736,
+        "contacts": []
+      },
+      {
+        "frame": 3882,
+        "tilt_deg": 73.14128286382959,
+        "contacts": [
+          [
+            "box17",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box17",
+            "right_gripper_housing_0_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 3883,
+        "tilt_deg": 85.44582037723154,
+        "contacts": [
+          [
+            "box17",
+            "right_finger_a_collision"
+          ],
+          [
+            "rig_front_riser",
+            "box17"
+          ]
+        ]
+      },
+      {
+        "frame": 3884,
+        "tilt_deg": 74.97789348811337,
+        "contacts": []
+      }
+    ]
+  },
+  {
+    "seed": 16208,
+    "passed": true,
+    "max_tilt_deg": 0.8163679605255896,
+    "last_tilt_deg": 0.006154610304004318,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16209,
+    "passed": false,
+    "max_tilt_deg": 89.24111491823933,
+    "last_tilt_deg": 76.5783467583864,
+    "first_over_10_deg": 1710,
+    "onset": [
+      {
+        "frame": 1695,
+        "tilt_deg": 0.0040538465599925955,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1696,
+        "tilt_deg": 0.0036782172945642798,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1697,
+        "tilt_deg": 0.006386399170574733,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1698,
+        "tilt_deg": 0.006369335489445801,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1699,
+        "tilt_deg": 0.005698140133171224,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1700,
+        "tilt_deg": 0.005897164452373687,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1701,
+        "tilt_deg": 0.007777408333641849,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1702,
+        "tilt_deg": 0.004254358363678776,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1703,
+        "tilt_deg": 0.006237716246538173,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1704,
+        "tilt_deg": 0.013450294179712259,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1705,
+        "tilt_deg": 0.00787381441219892,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1706,
+        "tilt_deg": 0.006764646499477981,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1707,
+        "tilt_deg": 0.06839911644612061,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "clearance_back_mount",
+            "box2"
+          ],
+          [
+            "upper_rail_y_1_collision",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1708,
+        "tilt_deg": 2.2485026485693003,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "clearance_back_mount",
+            "box2"
+          ],
+          [
+            "motor_plate__1_1_collision",
+            "box2"
+          ]
+        ]
+      },
+      {
+        "frame": 1709,
+        "tilt_deg": 6.3948792401066825,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ],
+          [
+            "clearance_back_mount",
+            "box2"
+          ]
+        ]
+      },
+      {
+        "frame": 1710,
+        "tilt_deg": 11.463351128919125,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 1711,
+        "tilt_deg": 20.162718316224478,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 1712,
+        "tilt_deg": 37.792346505775335,
+        "contacts": [
+          [
+            "box19",
+            "left_gripper_housing_0_collision"
+          ],
+          [
+            "box19",
+            "right_gripper_housing_0_collision"
+          ]
+        ]
+      },
+      {
+        "frame": 1713,
+        "tilt_deg": 58.205591922278906,
+        "contacts": []
+      },
+      {
+        "frame": 1714,
+        "tilt_deg": 79.1200637730622,
+        "contacts": [
+          [
+            "rig_front_riser",
+            "box19"
+          ]
+        ]
+      },
+      {
+        "frame": 1715,
+        "tilt_deg": 89.24111491823933,
+        "contacts": [
+          [
+            "box19",
+            "right_finger_a_collision"
+          ],
+          [
+            "rig_front_riser",
+            "box19"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 16210,
+    "passed": true,
+    "max_tilt_deg": 0.8964998534541448,
+    "last_tilt_deg": 0.002825800147021244,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16211,
+    "passed": true,
+    "max_tilt_deg": 0.6168325749277468,
+    "last_tilt_deg": 0.004770485748349476,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16212,
+    "passed": false,
+    "max_tilt_deg": 1.3249047580974491,
+    "last_tilt_deg": 0.006094854341318161,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16213,
+    "passed": true,
+    "max_tilt_deg": 0.7788074801182331,
+    "last_tilt_deg": 0.005764286649636636,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16214,
+    "passed": true,
+    "max_tilt_deg": 0.5527778613115593,
+    "last_tilt_deg": 0.006366362982631419,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16215,
+    "passed": true,
+    "max_tilt_deg": 1.5280339501612643,
+    "last_tilt_deg": 0.004258658550763954,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16216,
+    "passed": true,
+    "max_tilt_deg": 1.4434633384451694,
+    "last_tilt_deg": 0.005743955786608681,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16217,
+    "passed": true,
+    "max_tilt_deg": 1.3194999212532326,
+    "last_tilt_deg": 0.0034501602581348584,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16218,
+    "passed": true,
+    "max_tilt_deg": 3.700189384155147,
+    "last_tilt_deg": 0.004932550800606092,
+    "first_over_10_deg": null
+  },
+  {
+    "seed": 16219,
+    "passed": false,
+    "max_tilt_deg": 4.345617378846112,
+    "last_tilt_deg": 0.0030541222095469326,
+    "first_over_10_deg": null
+  }
+]

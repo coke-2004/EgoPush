@@ -1,0 +1,12 @@
+{
+  "selected": "be",
+  "robot": "YORRearClearanceRig",
+  "development_passed": [
+    15904,
+    16100
+  ],
+  "development_failed": [
+    16115
+  ],
+  "basis": "Both recorded collision approaches were slowed in matched views. Seed 15904 completed with the previously hit box stationary. The BD success control completed."
+}

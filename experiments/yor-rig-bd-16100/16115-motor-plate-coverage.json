@@ -1,0 +1,156 @@
+[
+  {
+    "seed": 16115,
+    "frame": 2610,
+    "body_xy": [
+      -0.804,
+      0.135
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 8304,
+        "below_20cm": 3660
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2611,
+    "body_xy": [
+      -0.732,
+      0.126
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 9415,
+        "below_20cm": 3559
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2612,
+    "body_xy": [
+      -0.66,
+      0.122
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 9519,
+        "below_20cm": 1937
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2613,
+    "body_xy": [
+      -0.59,
+      0.125
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 9091,
+        "below_20cm": 188
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2614,
+    "body_xy": [
+      -0.521,
+      0.135
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 7820,
+        "below_20cm": 0
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2615,
+    "body_xy": [
+      -0.455,
+      0.151
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 5969,
+        "below_20cm": 0
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2616,
+    "body_xy": [
+      -0.391,
+      0.173
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 3675,
+        "below_20cm": 0
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2617,
+    "body_xy": [
+      -0.33,
+      0.2
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 804,
+        "below_20cm": 0
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2618,
+    "body_xy": [
+      -0.289,
+      0.226
+    ],
+    "views": {
+      "clearance_left": {
+        "to_lid": 7020,
+        "below_20cm": 5400
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2619,
+    "body_xy": [
+      -0.284,
+      0.252
+    ],
+    "views": {
+      "clearance_left": {
+        "to_lid": 14066,
+        "below_20cm": 8000
+      }
+    }
+  },
+  {
+    "seed": 16115,
+    "frame": 2620,
+    "body_xy": [
+      -0.275,
+      0.277
+    ],
+    "views": {
+      "clearance_left": {
+        "to_lid": 21482,
+        "below_20cm": 9853
+      }
+    }
+  }
+]

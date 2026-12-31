@@ -1,0 +1,1 @@
+Frozen YORLevelRearBracket, independent layouts 16300–16319. Original physical scoring. No time limit. All actions and observations count. Report success count, median and range, and passes within 1800 seconds. Development trials excluded.

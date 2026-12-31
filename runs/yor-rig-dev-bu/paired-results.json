@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16903,
+    "failure": "place relative to neighbor timeout 13, error=[-1.46  0.04]",
+    "passed": false,
+    "distinct": 13,
+    "sim_seconds": 1981.739999966962,
+    "yaw_max_deg": 41.88163704824264,
+    "position_max_cm": 214.29958332207616,
+    "loaded_corner_logged": 1
+  },
+  {
+    "seed": 16504,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1563.7799999768454,
+    "yaw_max_deg": 6.266784732933502,
+    "position_max_cm": 4.852964444885897,
+    "loaded_corner_logged": 1
+  },
+  {
+    "seed": 16902,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1344.3399999820344,
+    "yaw_max_deg": 6.76387064929321,
+    "position_max_cm": 4.580702708239539,
+    "loaded_corner_logged": 0
+  }
+]

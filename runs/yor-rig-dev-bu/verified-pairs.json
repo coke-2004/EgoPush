@@ -1,0 +1,285 @@
+[
+  {
+    "seed": 16902,
+    "directory": "yor-rig-dev-bu",
+    "trace_verified": true,
+    "sim_minutes": 22.405666666367242,
+    "contact_entities": [],
+    "passed": true,
+    "distinct": 20,
+    "failure": "",
+    "placed": 20,
+    "deposits": [
+      11,
+      19,
+      15,
+      6,
+      7,
+      10,
+      14,
+      13,
+      4,
+      16,
+      8,
+      17,
+      18,
+      1,
+      12,
+      0,
+      2,
+      9,
+      3,
+      5
+    ],
+    "yaw_max_deg": 6.76387064929321,
+    "position_max_cm": 4.580702708239539,
+    "parent": {
+      "directory": "yor-rig-dev-bt",
+      "trace_verified": true,
+      "sim_minutes": 22.405666666367242,
+      "contact_entities": [],
+      "passed": true,
+      "distinct": 20,
+      "failure": "",
+      "placed": 20,
+      "deposits": [
+        11,
+        19,
+        15,
+        6,
+        7,
+        10,
+        14,
+        13,
+        4,
+        16,
+        8,
+        17,
+        18,
+        1,
+        12,
+        0,
+        2,
+        9,
+        3,
+        5
+      ],
+      "yaw_max_deg": 6.76387064929321,
+      "position_max_cm": 4.580702708239539
+    },
+    "first_diverging_line": [],
+    "common_lines": 92,
+    "loaded_corner_logged": false
+  },
+  {
+    "seed": 16504,
+    "directory": "yor-rig-dev-bu",
+    "trace_verified": true,
+    "sim_minutes": 26.06299999961409,
+    "contact_entities": [
+      {
+        "entity": 18,
+        "accepted_frame": 2563,
+        "following_frames": 1340,
+        "max_xy_cm": 0.0
+      },
+      {
+        "entity": 12,
+        "accepted_frame": 2679,
+        "following_frames": 1224,
+        "max_xy_cm": 0.0
+      }
+    ],
+    "passed": true,
+    "distinct": 20,
+    "failure": "",
+    "placed": 20,
+    "deposits": [
+      0,
+      2,
+      13,
+      1,
+      10,
+      9,
+      19,
+      11,
+      5,
+      8,
+      14,
+      17,
+      15,
+      18,
+      12,
+      3,
+      16,
+      6,
+      4,
+      7
+    ],
+    "yaw_max_deg": 6.266784732933502,
+    "position_max_cm": 4.852964444885897,
+    "parent": {
+      "directory": "yor-rig-bu-16504-ablation",
+      "trace_verified": true,
+      "sim_minutes": 25.332499999631363,
+      "contact_entities": [
+        {
+          "entity": 18,
+          "accepted_frame": 2460,
+          "following_frames": 1333,
+          "max_xy_cm": 0.0
+        },
+        {
+          "entity": 12,
+          "accepted_frame": 2625,
+          "following_frames": 1168,
+          "max_xy_cm": 0.0
+        }
+      ],
+      "passed": true,
+      "distinct": 20,
+      "failure": "",
+      "placed": 20,
+      "deposits": [
+        0,
+        2,
+        13,
+        1,
+        10,
+        9,
+        19,
+        11,
+        5,
+        8,
+        14,
+        17,
+        15,
+        18,
+        12,
+        3,
+        16,
+        6,
+        4,
+        7
+      ],
+      "yaw_max_deg": 4.8310968223636905,
+      "position_max_cm": 5.244677490815836
+    },
+    "first_diverging_line": [
+      "loaded navigation limited by fitted ground box"
+    ],
+    "common_lines": 31,
+    "loaded_corner_logged": true
+  },
+  {
+    "seed": 16903,
+    "directory": "yor-rig-dev-bu",
+    "trace_verified": true,
+    "sim_minutes": 33.02899999944937,
+    "contact_entities": [
+      {
+        "entity": 7,
+        "accepted_frame": 716,
+        "following_frames": 4232,
+        "max_xy_cm": 0.0
+      },
+      {
+        "entity": 13,
+        "accepted_frame": 1191,
+        "following_frames": 3757,
+        "max_xy_cm": 0.0
+      },
+      {
+        "entity": 14,
+        "accepted_frame": 1402,
+        "following_frames": 3546,
+        "max_xy_cm": 0.0
+      }
+    ],
+    "passed": false,
+    "distinct": 13,
+    "failure": "place relative to neighbor timeout 13, error=[-1.46  0.04]",
+    "placed": 13,
+    "deposits": [
+      9,
+      7,
+      13,
+      14,
+      3,
+      15,
+      1,
+      19,
+      2,
+      8,
+      10,
+      0,
+      16
+    ],
+    "yaw_max_deg": 41.88163704824264,
+    "position_max_cm": 214.29958332207616,
+    "parent": {
+      "directory": "yor-rig-dev-bt",
+      "trace_verified": true,
+      "sim_minutes": 38.47633333265389,
+      "contact_entities": [
+        {
+          "entity": 7,
+          "accepted_frame": 716,
+          "following_frames": 5049,
+          "max_xy_cm": 19.15779583914642
+        },
+        {
+          "entity": 6,
+          "accepted_frame": 4687,
+          "following_frames": 1078,
+          "max_xy_cm": 17.79121649801077
+        },
+        {
+          "entity": 13,
+          "accepted_frame": 1085,
+          "following_frames": 4680,
+          "max_xy_cm": 5.605705319085912
+        },
+        {
+          "entity": 14,
+          "accepted_frame": 1274,
+          "following_frames": 4491,
+          "max_xy_cm": 6.1959736215365835
+        }
+      ],
+      "passed": false,
+      "distinct": 20,
+      "failure": "",
+      "placed": 20,
+      "deposits": [
+        9,
+        7,
+        13,
+        14,
+        3,
+        15,
+        2,
+        1,
+        19,
+        4,
+        0,
+        8,
+        16,
+        5,
+        12,
+        6,
+        18,
+        10,
+        11,
+        17
+      ],
+      "yaw_max_deg": 17.321051938178726,
+      "position_max_cm": 14.950068963670669
+    },
+    "first_diverging_line": [
+      "loaded navigation limited by fitted ground box"
+    ],
+    "common_lines": 14,
+    "loaded_corner_logged": true
+  }
+]

@@ -1,0 +1,496 @@
+[
+  {
+    "seed": 14502,
+    "frame": 2412,
+    "nearest_box": 0,
+    "head": [
+      0.09,
+      0.07
+    ],
+    "rig_front": null,
+    "combined": [
+      0.04,
+      0.07
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2541,
+    "nearest_box": 13,
+    "head": [
+      0.31,
+      0.21
+    ],
+    "rig_front": null,
+    "combined": [
+      0.28,
+      0.21
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2544,
+    "nearest_box": 13,
+    "head": [
+      0.48,
+      0.13
+    ],
+    "rig_front": null,
+    "combined": [
+      0.41,
+      0.13
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2608,
+    "nearest_box": 0,
+    "head": [
+      9.68,
+      35.27
+    ],
+    "rig_front": null,
+    "combined": [
+      11.62,
+      36.22
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2611,
+    "nearest_box": 0,
+    "head": [
+      9.71,
+      33.52
+    ],
+    "rig_front": [
+      15.06,
+      43.31
+    ],
+    "combined": [
+      11.55,
+      35.65
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2648,
+    "nearest_box": 0,
+    "head": [
+      15.32,
+      0.92
+    ],
+    "rig_front": [
+      16.29,
+      22.95
+    ],
+    "combined": [
+      15.37,
+      2.22
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2651,
+    "nearest_box": 0,
+    "head": [
+      8.92,
+      31.91
+    ],
+    "rig_front": [
+      16.51,
+      39.98
+    ],
+    "combined": [
+      11.37,
+      28.73
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2654,
+    "nearest_box": 0,
+    "head": [
+      0.11,
+      0.14
+    ],
+    "rig_front": [
+      15.21,
+      41.23
+    ],
+    "combined": [
+      10.58,
+      37.56
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2657,
+    "nearest_box": 0,
+    "head": [
+      7.82,
+      2.15
+    ],
+    "rig_front": [
+      18.35,
+      44.07
+    ],
+    "combined": [
+      11.11,
+      37.93
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2660,
+    "nearest_box": 0,
+    "head": [
+      9.89,
+      43.96
+    ],
+    "rig_front": [
+      21.52,
+      14.79
+    ],
+    "combined": [
+      11.58,
+      43.36
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2663,
+    "nearest_box": 0,
+    "head": [
+      6.96,
+      10.27
+    ],
+    "rig_front": [
+      19.21,
+      27.33
+    ],
+    "combined": [
+      8.44,
+      30.31
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2666,
+    "nearest_box": 0,
+    "head": [
+      7.91,
+      1.81
+    ],
+    "rig_front": [
+      19.45,
+      23.79
+    ],
+    "combined": [
+      8.25,
+      18.62
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2669,
+    "nearest_box": 0,
+    "head": [
+      8.76,
+      1.65
+    ],
+    "rig_front": [
+      18.85,
+      39.2
+    ],
+    "combined": [
+      11.55,
+      43.32
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2672,
+    "nearest_box": 0,
+    "head": [
+      8.1,
+      0.9
+    ],
+    "rig_front": [
+      19.51,
+      17.65
+    ],
+    "combined": [
+      9.38,
+      0.51
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2675,
+    "nearest_box": 0,
+    "head": [
+      6.37,
+      1.56
+    ],
+    "rig_front": [
+      16.03,
+      37.14
+    ],
+    "combined": [
+      6.75,
+      1.65
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2678,
+    "nearest_box": 0,
+    "head": [
+      7.09,
+      15.35
+    ],
+    "rig_front": [
+      15.27,
+      38.85
+    ],
+    "combined": [
+      8.26,
+      26.05
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2681,
+    "nearest_box": 0,
+    "head": [
+      7.6,
+      0.75
+    ],
+    "rig_front": [
+      18.52,
+      15.03
+    ],
+    "combined": [
+      8.11,
+      0.02
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2684,
+    "nearest_box": 0,
+    "head": [
+      6.87,
+      0.39
+    ],
+    "rig_front": [
+      13.91,
+      22.62
+    ],
+    "combined": [
+      6.33,
+      0.26
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2687,
+    "nearest_box": 0,
+    "head": [
+      5.14,
+      0.28
+    ],
+    "rig_front": [
+      11.73,
+      39.04
+    ],
+    "combined": [
+      4.9,
+      0.34
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2690,
+    "nearest_box": 0,
+    "head": [
+      6.58,
+      0.58
+    ],
+    "rig_front": [
+      16.22,
+      32.84
+    ],
+    "combined": [
+      7.11,
+      2.12
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2693,
+    "nearest_box": 0,
+    "head": [
+      8.32,
+      0.58
+    ],
+    "rig_front": [
+      17.04,
+      26.47
+    ],
+    "combined": [
+      8.06,
+      0.18
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2696,
+    "nearest_box": 0,
+    "head": [
+      8.44,
+      0.68
+    ],
+    "rig_front": [
+      18.02,
+      18.73
+    ],
+    "combined": [
+      8.14,
+      0.08
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2699,
+    "nearest_box": 0,
+    "head": [
+      7.86,
+      0.97
+    ],
+    "rig_front": [
+      16.89,
+      36.12
+    ],
+    "combined": [
+      9.19,
+      2.61
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2702,
+    "nearest_box": 0,
+    "head": [
+      7.71,
+      0.96
+    ],
+    "rig_front": [
+      17.27,
+      38.06
+    ],
+    "combined": [
+      9.49,
+      1.78
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2705,
+    "nearest_box": 0,
+    "head": [
+      8.0,
+      0.37
+    ],
+    "rig_front": [
+      17.51,
+      38.81
+    ],
+    "combined": [
+      9.47,
+      1.02
+    ]
+  },
+  {
+    "seed": 14502,
+    "frame": 2709,
+    "nearest_box": 0,
+    "head": [
+      8.45,
+      0.05
+    ],
+    "rig_front": [
+      17.21,
+      32.39
+    ],
+    "combined": [
+      9.56,
+      2.61
+    ]
+  },
+  {
+    "seed": 14506,
+    "frame": 370,
+    "nearest_box": 17,
+    "head": [
+      0.45,
+      0.01
+    ],
+    "rig_front": null,
+    "combined": [
+      0.33,
+      0.01
+    ]
+  },
+  {
+    "seed": 14506,
+    "frame": 372,
+    "nearest_box": 17,
+    "head": null,
+    "rig_front": null,
+    "combined": null
+  },
+  {
+    "seed": 14506,
+    "frame": 473,
+    "nearest_box": 9,
+    "head": [
+      0.92,
+      0.06
+    ],
+    "rig_front": [
+      13.69,
+      38.94
+    ],
+    "combined": [
+      2.94,
+      0.0
+    ]
+  },
+  {
+    "seed": 14506,
+    "frame": 476,
+    "nearest_box": 9,
+    "head": [
+      1.3,
+      0.05
+    ],
+    "rig_front": [
+      12.27,
+      9.07
+    ],
+    "combined": [
+      3.06,
+      0.19
+    ]
+  },
+  {
+    "seed": 14506,
+    "frame": 523,
+    "nearest_box": 9,
+    "head": null,
+    "rig_front": null,
+    "combined": null
+  }
+]

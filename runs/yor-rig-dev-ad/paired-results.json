@@ -1,0 +1,56 @@
+[
+  {
+    "seed": 15202,
+    "ac": {
+      "passed": false,
+      "placed": 8,
+      "distinct": 8,
+      "failure": "could not reacquire cube faces in local grasp zone",
+      "sim_seconds": 668.7999999980087
+    },
+    "ad": {
+      "passed": false,
+      "placed": 8,
+      "distinct": 8,
+      "failure": "could not reacquire cube faces in local grasp zone",
+      "sim_seconds": 668.7999999980087
+    },
+    "corroborated_fits": 0
+  },
+  {
+    "seed": 15209,
+    "ac": {
+      "passed": false,
+      "placed": 13,
+      "distinct": 13,
+      "failure": "could not reacquire cube faces in local grasp zone",
+      "sim_seconds": 1020.8499999896839
+    },
+    "ad": {
+      "passed": false,
+      "placed": 19,
+      "distinct": 19,
+      "failure": "stock box not visible at the observed approach stance",
+      "sim_seconds": 1567.6999999767527
+    },
+    "corroborated_fits": 7
+  },
+  {
+    "seed": 15200,
+    "ac": {
+      "passed": true,
+      "placed": 20,
+      "distinct": 20,
+      "failure": "",
+      "sim_seconds": 1635.4999999751494
+    },
+    "ad": {
+      "passed": true,
+      "placed": 20,
+      "distinct": 20,
+      "failure": "",
+      "sim_seconds": 1635.4999999751494
+    },
+    "corroborated_fits": 0
+  }
+]

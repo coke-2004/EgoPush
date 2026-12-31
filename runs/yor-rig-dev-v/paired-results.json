@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 14806,
+    "failure": "stock box not visible at the observed approach stance",
+    "passed": false,
+    "distinct": 19,
+    "sim_seconds": 1819.2699999708038,
+    "placed": 19,
+    "rejected_distant_events": 4
+  },
+  {
+    "seed": 14902,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1538.7099999774382,
+    "placed": 20,
+    "rejected_distant_events": 0
+  },
+  {
+    "seed": 14911,
+    "failure": "stock box not visible at the observed approach stance",
+    "passed": false,
+    "distinct": 19,
+    "sim_seconds": 1836.8799999703874,
+    "placed": 19,
+    "rejected_distant_events": 0
+  }
+]

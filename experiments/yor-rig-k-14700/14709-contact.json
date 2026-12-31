@@ -1,0 +1,82 @@
+[
+  {
+    "frame": 613,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": []
+  },
+  {
+    "frame": 614,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": []
+  },
+  {
+    "frame": 615,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": []
+  },
+  {
+    "frame": 616,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": [
+      "sophia_chassis"
+    ]
+  },
+  {
+    "frame": 617,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": []
+  },
+  {
+    "frame": 618,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": [
+      "sophia_chassis"
+    ]
+  },
+  {
+    "frame": 619,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": [
+      "sophia_chassis"
+    ]
+  },
+  {
+    "frame": 620,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": []
+  },
+  {
+    "frame": 621,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": [
+      "sophia_chassis"
+    ]
+  },
+  {
+    "frame": 622,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": []
+  },
+  {
+    "frame": 623,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": []
+  },
+  {
+    "frame": 624,
+    "stage": "approach stock box",
+    "placed": 2,
+    "other": []
+  }
+]

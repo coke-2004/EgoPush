@@ -1,0 +1,232 @@
+[
+  {
+    "placement": 1,
+    "box": 11,
+    "accepted_frame": 421,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 2,
+    "box": 18,
+    "accepted_frame": 569,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 3,
+    "box": 14,
+    "accepted_frame": 688,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 4,
+    "box": 8,
+    "accepted_frame": 783,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 5,
+    "box": 3,
+    "accepted_frame": 895,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 6,
+    "box": 10,
+    "accepted_frame": 1154,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 7,
+    "box": 13,
+    "accepted_frame": 1278,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 8,
+    "box": 2,
+    "accepted_frame": 1492,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 9,
+    "box": 16,
+    "accepted_frame": 1602,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 10,
+    "box": 0,
+    "accepted_frame": 1784,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 11,
+    "box": 15,
+    "accepted_frame": 1967,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 12,
+    "box": 19,
+    "accepted_frame": 2133,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 13,
+    "box": 9,
+    "accepted_frame": 2360,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 14,
+    "box": 1,
+    "accepted_frame": 2533,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 15,
+    "box": 6,
+    "accepted_frame": 2737,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 16,
+    "box": 4,
+    "accepted_frame": 2879,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 17,
+    "box": 17,
+    "accepted_frame": 3076,
+    "max_shift_cm": 26.576626995020348,
+    "first_shift_over_2_5cm": [
+      {
+        "frame": 3443,
+        "contacts": []
+      },
+      {
+        "frame": 3444,
+        "contacts": []
+      },
+      {
+        "frame": 3445,
+        "contacts": []
+      },
+      {
+        "frame": 3446,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      },
+      {
+        "frame": 3447,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      },
+      {
+        "frame": 3448,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      },
+      {
+        "frame": 3449,
+        "contacts": []
+      },
+      {
+        "frame": 3450,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      }
+    ]
+  },
+  {
+    "placement": 18,
+    "box": 7,
+    "accepted_frame": 3253,
+    "max_shift_cm": 2.5988500648841355,
+    "first_shift_over_2_5cm": [
+      {
+        "frame": 3474,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      },
+      {
+        "frame": 3475,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      },
+      {
+        "frame": 3476,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      },
+      {
+        "frame": 3477,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      },
+      {
+        "frame": 3478,
+        "contacts": []
+      },
+      {
+        "frame": 3479,
+        "contacts": []
+      },
+      {
+        "frame": 3480,
+        "contacts": []
+      },
+      {
+        "frame": 3481,
+        "contacts": []
+      }
+    ]
+  },
+  {
+    "placement": 19,
+    "box": 5,
+    "accepted_frame": 3542,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 20,
+    "box": 12,
+    "accepted_frame": 3821,
+    "max_shift_cm": 4.85722573273506e-15,
+    "first_shift_over_2_5cm": []
+  }
+]

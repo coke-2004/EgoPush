@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 15601,
+    "entity": 6,
+    "max_motion_cm": 0.0,
+    "closest_base_after_last_deposit_m": 0.551,
+    "final_base_distance_m": 7.297,
+    "final_distance_to_nearest_deposited_center_m": 0.333
+  },
+  {
+    "seed": 15608,
+    "entity": 0,
+    "max_motion_cm": 0.0,
+    "closest_base_after_last_deposit_m": 1.05,
+    "final_base_distance_m": 8.994,
+    "final_distance_to_nearest_deposited_center_m": 2.307
+  },
+  {
+    "seed": 15608,
+    "entity": 4,
+    "max_motion_cm": 0.0,
+    "closest_base_after_last_deposit_m": 2.056,
+    "final_base_distance_m": 8.953,
+    "final_distance_to_nearest_deposited_center_m": 3.736
+  }
+]

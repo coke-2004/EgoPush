@@ -1,0 +1,228 @@
+[
+  {
+    "seed": 16902,
+    "directory": "yor-rig-dev-bv",
+    "trace_verified": true,
+    "sim_minutes": 22.405666666367242,
+    "contact_entities": [],
+    "passed": true,
+    "distinct": 20,
+    "failure": "",
+    "placed": 20,
+    "deposits": [
+      11,
+      19,
+      15,
+      6,
+      7,
+      10,
+      14,
+      13,
+      4,
+      16,
+      8,
+      17,
+      18,
+      1,
+      12,
+      0,
+      2,
+      9,
+      3,
+      5
+    ],
+    "yaw_max_deg": 6.76387064929321,
+    "position_max_cm": 4.580702708239539,
+    "parent": {
+      "directory": "yor-rig-dev-bu",
+      "trace_verified": true,
+      "sim_minutes": 22.405666666367242,
+      "contact_entities": [],
+      "passed": true,
+      "distinct": 20,
+      "failure": "",
+      "placed": 20,
+      "deposits": [
+        11,
+        19,
+        15,
+        6,
+        7,
+        10,
+        14,
+        13,
+        4,
+        16,
+        8,
+        17,
+        18,
+        1,
+        12,
+        0,
+        2,
+        9,
+        3,
+        5
+      ],
+      "yaw_max_deg": 6.76387064929321,
+      "position_max_cm": 4.580702708239539
+    },
+    "first_diverging_line": [],
+    "common_lines": 92,
+    "stall_departure_logged": false
+  },
+  {
+    "seed": 16905,
+    "directory": "yor-rig-dev-bv",
+    "trace_verified": true,
+    "sim_minutes": 22.314166666369406,
+    "contact_entities": [],
+    "passed": false,
+    "distinct": 11,
+    "failure": "grasp not confirmed after visual reacquisition at 11",
+    "placed": 11,
+    "deposits": [
+      16,
+      10,
+      7,
+      8,
+      19,
+      17,
+      9,
+      5,
+      14,
+      6,
+      2
+    ],
+    "yaw_max_deg": 40.25851452624589,
+    "position_max_cm": 143.83709423193122,
+    "parent": {
+      "directory": "yor-rig-bv-16905-ablation",
+      "trace_verified": true,
+      "sim_minutes": 22.314166666369406,
+      "contact_entities": [],
+      "passed": false,
+      "distinct": 11,
+      "failure": "grasp not confirmed after visual reacquisition at 11",
+      "placed": 11,
+      "deposits": [
+        16,
+        10,
+        7,
+        8,
+        19,
+        17,
+        9,
+        5,
+        14,
+        6,
+        2
+      ],
+      "yaw_max_deg": 40.25851452624589,
+      "position_max_cm": 143.83709423193122
+    },
+    "first_diverging_line": [],
+    "common_lines": 91,
+    "stall_departure_logged": false
+  },
+  {
+    "seed": 16903,
+    "directory": "yor-rig-dev-bv",
+    "trace_verified": true,
+    "sim_minutes": 37.54549999934257,
+    "contact_entities": [
+      {
+        "entity": 7,
+        "accepted_frame": 716,
+        "following_frames": 4909,
+        "max_xy_cm": 8.550536320086417
+      },
+      {
+        "entity": 13,
+        "accepted_frame": 1191,
+        "following_frames": 4434,
+        "max_xy_cm": 0.0
+      },
+      {
+        "entity": 14,
+        "accepted_frame": 1402,
+        "following_frames": 4223,
+        "max_xy_cm": 0.0
+      }
+    ],
+    "passed": false,
+    "distinct": 15,
+    "failure": "no clear approach: place relative to neighbor",
+    "placed": 15,
+    "deposits": [
+      9,
+      7,
+      13,
+      14,
+      3,
+      15,
+      1,
+      19,
+      2,
+      8,
+      10,
+      0,
+      16,
+      12,
+      5
+    ],
+    "yaw_max_deg": 35.89472113155601,
+    "position_max_cm": 268.18718584791026,
+    "parent": {
+      "directory": "yor-rig-dev-bu",
+      "trace_verified": true,
+      "sim_minutes": 33.02899999944937,
+      "contact_entities": [
+        {
+          "entity": 7,
+          "accepted_frame": 716,
+          "following_frames": 4232,
+          "max_xy_cm": 0.0
+        },
+        {
+          "entity": 13,
+          "accepted_frame": 1191,
+          "following_frames": 3757,
+          "max_xy_cm": 0.0
+        },
+        {
+          "entity": 14,
+          "accepted_frame": 1402,
+          "following_frames": 3546,
+          "max_xy_cm": 0.0
+        }
+      ],
+      "passed": false,
+      "distinct": 13,
+      "failure": "place relative to neighbor timeout 13, error=[-1.46  0.04]",
+      "placed": 13,
+      "deposits": [
+        9,
+        7,
+        13,
+        14,
+        3,
+        15,
+        1,
+        19,
+        2,
+        8,
+        10,
+        0,
+        16
+      ],
+      "yaw_max_deg": 41.88163704824264,
+      "position_max_cm": 214.29958332207616
+    },
+    "first_diverging_line": [
+      "departing toward alternate slot after loaded braking timeout 15"
+    ],
+    "common_lines": 116,
+    "stall_departure_logged": true
+  }
+]

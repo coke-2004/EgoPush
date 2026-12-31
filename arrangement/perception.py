@@ -2,17 +2,26 @@
 import numpy as np
 from scipy import ndimage
 
+def projection(world, cam, h, w):
+    camera=world.sensors[cam][0]
+    size=world.m.cam_sensorsize[camera]
+    if np.all(size>0):
+        fx,fy,px,py=world.m.cam_intrinsic[camera]
+        return w*fx/size[0],h*fy/size[1],w*(.5-px/size[0]),h*(.5-py/size[1])
+    f=h/(2*np.tan(np.deg2rad(world.m.cam_fovy[camera])/2))
+    return f,f,w/2,h/2
+
 def centers(world, cam):
     rgb,depth=world.observation(cam)
     t,r=world.geometry(cam)
     h,w=depth.shape
-    f=h/(2*np.tan(np.deg2rad(world.m.cam_fovy[world.sensors[cam][0]])/2))
+    fx,fy,cx,cy=projection(world,cam,h,w)
     red,green,blue=rgb.astype(np.float32).transpose(2,0,1)
     mask=(red>1.55*green)&(green>1.25*blue)&np.isfinite(depth)
     yy,xx=np.nonzero(mask)
     if not len(xx):return []
     d=depth[yy,xx]
-    pts=np.column_stack(((xx+.5-w/2)*d/f,(h/2-yy-.5)*d/f,-d))@r.T+t
+    pts=np.column_stack(((xx+.5-cx)*d/fx,(cy-yy-.5)*d/fy,-d))@r.T+t
     # Horizontal patches have locally constant body-relative height, even
     # at oblique incidence. Remove vertical side returns and edge pixels.
     height=np.full((h,w),np.nan,np.float32);height[yy,xx]=pts[:,2]
@@ -41,7 +50,7 @@ def centers(world, cam):
 
 def face(world,center,raised=False):
     """Measure side-plane azimuth from consecutive RGB-D pixels on this cube."""
-    for cam in ('ego','scan_front','close'):
+    for cam in getattr(world,'face_cameras',('ego','scan_front','close')):
         rgb,depth=world.observation(cam)
         red,green,blue=rgb.astype(float).transpose(2,0,1)
         orange=(red>1.55*green)&(green>1.25*blue)&(depth<2.8)
@@ -49,10 +58,10 @@ def face(world,center,raised=False):
         if len(x)<16:continue
         t,r=world.geometry(cam)
         h,w=depth.shape
-        f=h/(2*np.tan(np.deg2rad(world.m.cam_fovy[world.sensors[cam][0]])/2))
+        fx,fy,cx,cy=projection(world,cam,h,w)
         def points(v,u):
             d=depth[v,u]
-            return np.column_stack(((u+.5-w/2)*d/f,(h/2-v-.5)*d/f,-d))@r.T+t
+            return np.column_stack(((u+.5-cx)*d/fx,(cy-v-.5)*d/fy,-d))@r.T+t
         p=points(y,x)
         n=np.cross(points(y,x+1)-p,points(y+1,x)-p)
         n/=np.maximum(np.linalg.norm(n,axis=1)[:,None],1e-10)

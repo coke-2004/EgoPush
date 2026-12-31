@@ -1,0 +1,15 @@
+{
+  "seed": 16905,
+  "placed": 16,
+  "distinct": 16,
+  "highest_entity": 3,
+  "previously_deposited": false,
+  "last_height_m": 0.3524926274137028,
+  "last_60s_base_origin_span_xy_m": [
+    0.01575453149938566,
+    0.014840712489831986
+  ],
+  "late_stages": [
+    "place relative to neighbor"
+  ]
+}

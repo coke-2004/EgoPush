@@ -1,0 +1,38 @@
+{
+  "seed": 16906,
+  "deposits": [
+    6,
+    10,
+    2,
+    3,
+    15,
+    12,
+    16,
+    4,
+    18,
+    11,
+    14,
+    17,
+    19,
+    7,
+    13,
+    0
+  ],
+  "highest_entity": 8,
+  "height_m": 0.42497234083992824,
+  "previously_deposited": false,
+  "nearest_floor_entity": 18,
+  "nearest_floor_center_m": 0.42494629446570237,
+  "nearest_floor_body_xy_m": [
+    -0.10318709424029741,
+    -0.4122278214317605
+  ],
+  "last_stages": [
+    "release",
+    "approach pickup stance",
+    "lift",
+    "place relative to neighbor"
+  ],
+  "last_leg_peak_tilt_deg": 7.683498065079971,
+  "terminal_tilt_deg": 0.008132456837846157
+}

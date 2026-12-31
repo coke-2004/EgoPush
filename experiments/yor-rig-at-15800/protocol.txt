@@ -1,0 +1,1 @@
+Frozen YORPickupHandoffIdentity; 15800–15819, independent initial layouts, no time cutoff; original physical scoring; report all 20 outcomes and elapsed full simulation time.

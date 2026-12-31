@@ -1,0 +1,68 @@
+[
+  {
+    "seed": 15100,
+    "ab": {
+      "passed": true,
+      "placed": 20,
+      "distinct": 20,
+      "position_max_cm": 6.114763167057947,
+      "yaw_max_deg": 5.705324725858873,
+      "sim_seconds": 1630.7099999752627,
+      "failure": ""
+    },
+    "ac": {
+      "passed": true,
+      "placed": 20,
+      "distinct": 20,
+      "position_max_cm": 6.114763167057947,
+      "yaw_max_deg": 5.705324725858873,
+      "sim_seconds": 1630.7099999752627,
+      "failure": ""
+    },
+    "activation_logged": false
+  },
+  {
+    "seed": 15102,
+    "ab": {
+      "passed": false,
+      "placed": 14,
+      "distinct": 13,
+      "position_max_cm": 214.89034164484931,
+      "yaw_max_deg": 40.28629262430135,
+      "sim_seconds": 1574.749999976586,
+      "failure": "no clear approach: place relative to neighbor"
+    },
+    "ac": {
+      "passed": false,
+      "placed": 13,
+      "distinct": 12,
+      "position_max_cm": 231.48681078237118,
+      "yaw_max_deg": 44.51679948787009,
+      "sim_seconds": 1519.1599999779005,
+      "failure": "could not reacquire cube faces in local grasp zone"
+    },
+    "activation_logged": true
+  },
+  {
+    "seed": 15111,
+    "ab": {
+      "passed": false,
+      "placed": 20,
+      "distinct": 20,
+      "position_max_cm": 19.961680058073274,
+      "yaw_max_deg": 9.45551571292976,
+      "sim_seconds": 1598.25999997603,
+      "failure": ""
+    },
+    "ac": {
+      "passed": true,
+      "placed": 20,
+      "distinct": 20,
+      "position_max_cm": 14.42756521813976,
+      "yaw_max_deg": 7.466798141579403,
+      "sim_seconds": 1577.0199999765323,
+      "failure": ""
+    },
+    "activation_logged": true
+  }
+]

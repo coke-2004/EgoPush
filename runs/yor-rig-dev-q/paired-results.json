@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 14517,
+    "passed": false,
+    "placed": 19,
+    "distinct": 19,
+    "failure": "no clear approach: approach stock box",
+    "sim_seconds": 1482.8199999787598
+  },
+  {
+    "seed": 14800,
+    "passed": true,
+    "placed": 20,
+    "distinct": 20,
+    "failure": "",
+    "sim_seconds": 1611.7599999757108
+  },
+  {
+    "seed": 14806,
+    "passed": false,
+    "placed": 19,
+    "distinct": 19,
+    "failure": "stock box not visible at the observed approach stance",
+    "sim_seconds": 1771.3199999719377
+  }
+]

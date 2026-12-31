@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16907,
+    "failure": "could not reacquire cube faces in local grasp zone",
+    "passed": false,
+    "distinct": 17,
+    "sim_seconds": 1959.2099999674947,
+    "yaw_max_deg": 33.24813347012878,
+    "position_max_cm": 340.47550720209097,
+    "refined_routes": 5
+  },
+  {
+    "seed": 16909,
+    "failure": "no clear approach: approach stock box",
+    "passed": false,
+    "distinct": 2,
+    "sim_seconds": 237.02000000040363,
+    "yaw_max_deg": 44.974932488576826,
+    "position_max_cm": 189.98475402979068,
+    "refined_routes": 0
+  },
+  {
+    "seed": 16902,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1367.489999981487,
+    "yaw_max_deg": 6.564550438554903,
+    "position_max_cm": 5.346741241460321,
+    "refined_routes": 0
+  }
+]

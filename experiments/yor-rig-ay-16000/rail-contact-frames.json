@@ -1,0 +1,30 @@
+[
+  {
+    "seed": 16001,
+    "box": 3,
+    "sampled_window": [
+      2541,
+      2585
+    ],
+    "rail_contact_frames": [
+      2580,
+      2581,
+      2582,
+      2583
+    ]
+  },
+  {
+    "seed": 16003,
+    "box": 12,
+    "sampled_window": [
+      2607,
+      2651
+    ],
+    "rail_contact_frames": [
+      2646,
+      2647,
+      2649,
+      2650
+    ]
+  }
+]

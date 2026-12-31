@@ -1,0 +1,37 @@
+{
+  "selected": "bf",
+  "robot": "YORLevelRearBracket",
+  "development": {
+    "16207": {
+      "seed": 16207,
+      "passed": false,
+      "failure": "",
+      "distinct": 20,
+      "sim_seconds": 1717.7899999732035,
+      "position_max_cm": 79.56941654410076,
+      "yaw_max_deg": 27.833093215272868,
+      "max_tilt_deg": 0.6642477641200331
+    },
+    "16209": {
+      "seed": 16209,
+      "passed": true,
+      "failure": "",
+      "distinct": 20,
+      "sim_seconds": 1433.249999979932,
+      "position_max_cm": 5.492964327752534,
+      "yaw_max_deg": 5.012396654165023,
+      "max_tilt_deg": 1.1696222191668364
+    },
+    "16201": {
+      "seed": 16201,
+      "passed": true,
+      "failure": "",
+      "distinct": 20,
+      "sim_seconds": 1622.9899999754452,
+      "position_max_cm": 4.926277603157924,
+      "yaw_max_deg": 6.452001688540847,
+      "max_tilt_deg": 1.3965730937393028
+    }
+  },
+  "basis": "Raised rear bracket attachment with unchanged camera axes. At least one former overturn passes, success control passes, neither prior overturn reaches 45 degrees in the paired development trials."
+}

@@ -1,0 +1,1 @@
+P, frozen at runs/yor-rig-frozen-p, is queued automatically after the last O score via session 99673. See runs/yor-rig-dev-p/protocol.txt. Do not restart. The O formal source is unchanged.

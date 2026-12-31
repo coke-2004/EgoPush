@@ -1,0 +1,32 @@
+{
+  "scored_runs": 20,
+  "events": [
+    {
+      "seed": 14603,
+      "transfer": 2,
+      "carried": 11,
+      "later_raised": 16,
+      "above_threshold_frames": 46,
+      "previous_deposit": true,
+      "passed": false
+    },
+    {
+      "seed": 14609,
+      "transfer": 12,
+      "carried": 9,
+      "later_raised": 18,
+      "above_threshold_frames": 64,
+      "previous_deposit": true,
+      "passed": false
+    },
+    {
+      "seed": 14615,
+      "transfer": 2,
+      "carried": 1,
+      "later_raised": 10,
+      "above_threshold_frames": 52,
+      "previous_deposit": true,
+      "passed": false
+    }
+  ]
+}

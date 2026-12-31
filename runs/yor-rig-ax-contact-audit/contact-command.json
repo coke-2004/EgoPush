@@ -1,0 +1,28 @@
+{
+  "trace_frame": 2278,
+  "step_frame_offset": 7,
+  "score_reproduced": true,
+  "nearest_command": {
+    "n": 456995,
+    "t": 913.9899999922108,
+    "stack": [
+      "advance",
+      "drive",
+      "pivot",
+      "secure",
+      "secure",
+      "secure",
+      "run"
+    ],
+    "command": [
+      -0.08748718398157766,
+      0.1866193914442413
+    ],
+    "yaw": -0.2,
+    "rate_limited_twist": [
+      -0.08748718398157766,
+      0.1866193914442413,
+      -0.2165435240310092
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "shape_pass_trials_verified": 272,
+  "unmatched_seeds": [],
+  "near_vertical_local_x": [
+    {
+      "batch": "yor-rig-be-16200",
+      "seed": 16212,
+      "passed": false,
+      "box": 7,
+      "projected_x_length": 6.329245045284193e-16,
+      "scored_angle_deg": 10.921159807528085,
+      "horizontal_edge_error_deg": 2.328762794973727
+    }
+  ]
+}

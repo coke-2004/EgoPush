@@ -1,0 +1,118 @@
+[
+  {
+    "frame": 2829,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2830,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2831,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2832,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": [
+      "sophia_chassis"
+    ]
+  },
+  {
+    "frame": 2833,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2834,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2835,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": [
+      "sophia_chassis"
+    ]
+  },
+  {
+    "frame": 2836,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": [
+      "sophia_chassis"
+    ]
+  },
+  {
+    "frame": 2837,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": [
+      "sophia_chassis"
+    ]
+  },
+  {
+    "frame": 2838,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2839,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2840,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2841,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2842,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2843,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2844,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2845,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  },
+  {
+    "frame": 2846,
+    "stage": "approach pickup stance",
+    "placed": 15,
+    "other": []
+  }
+]

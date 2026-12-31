@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16906,
+    "placed": 16,
+    "distinct": 16,
+    "highest_entity": 8,
+    "previously_deposited": false,
+    "height_m": 0.42497234083992824,
+    "nearest_ground_entity": 18,
+    "nearest_ground_center_m": 0.42494629446570237
+  },
+  {
+    "seed": 16912,
+    "placed": 19,
+    "distinct": 19,
+    "highest_entity": 15,
+    "previously_deposited": false,
+    "height_m": 0.35423165774346477,
+    "nearest_ground_entity": 0,
+    "nearest_ground_center_m": 0.4392270041002175
+  },
+  {
+    "seed": 16914,
+    "placed": 8,
+    "distinct": 8,
+    "highest_entity": 13,
+    "previously_deposited": false,
+    "height_m": 0.360057518796932,
+    "nearest_ground_entity": 8,
+    "nearest_ground_center_m": 0.3646648604491716
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 15409,
+    "identical_score": true,
+    "pickup_reselections": 0,
+    "passed": false,
+    "distinct": 1,
+    "failure": "grasp not confirmed after visual reacquisition at 1",
+    "minutes": 3.1903333333364317
+  },
+  {
+    "seed": 15410,
+    "identical_score": true,
+    "pickup_reselections": 0,
+    "passed": false,
+    "distinct": 3,
+    "failure": "grasp not confirmed after visual reacquisition at 3",
+    "minutes": 5.290000000013124
+  },
+  {
+    "seed": 15411,
+    "identical_score": true,
+    "pickup_reselections": 0,
+    "passed": false,
+    "distinct": 10,
+    "failure": "grasp not confirmed after visual reacquisition at 10",
+    "minutes": 17.34166666648699
+  },
+  {
+    "seed": 15401,
+    "identical_score": true,
+    "pickup_reselections": 0,
+    "passed": true,
+    "distinct": 20,
+    "failure": "",
+    "minutes": 25.824833332953055
+  }
+]

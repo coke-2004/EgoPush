@@ -1,0 +1,31 @@
+[
+  {
+    "seed": 15900,
+    "passed": true,
+    "failure": "",
+    "distinct": 20,
+    "minutes": 22.73949999969268,
+    "unchanged_result": true,
+    "slot_changes": []
+  },
+  {
+    "seed": 15901,
+    "passed": true,
+    "failure": "",
+    "distinct": 20,
+    "minutes": 23.6604999996709,
+    "unchanged_result": false,
+    "slot_changes": [
+      "delivered via verified pending slot 10"
+    ]
+  },
+  {
+    "seed": 15903,
+    "passed": false,
+    "failure": "no clear approach: place relative to neighbor",
+    "distinct": 7,
+    "minutes": 14.900833333211372,
+    "unchanged_result": false,
+    "slot_changes": []
+  }
+]

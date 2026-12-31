@@ -1,0 +1,46 @@
+[
+  {
+    "seed": 15300,
+    "passed": false,
+    "placed": 2,
+    "distinct": 2,
+    "grounded": 20,
+    "sim_seconds": 339.88000000089477,
+    "failure": "crowded pickup target not confirmed by neighboring boxes",
+    "yaw_max_deg": 43.612168311967025,
+    "position_max_cm": 179.41556018698586
+  },
+  {
+    "seed": 15502,
+    "passed": true,
+    "placed": 20,
+    "distinct": 20,
+    "grounded": 20,
+    "sim_seconds": 1616.2899999756037,
+    "failure": "",
+    "yaw_max_deg": 6.08947235657898,
+    "position_max_cm": 3.91241539313312
+  },
+  {
+    "seed": 15503,
+    "passed": true,
+    "placed": 20,
+    "distinct": 20,
+    "grounded": 20,
+    "sim_seconds": 1659.2499999745878,
+    "failure": "",
+    "yaw_max_deg": 4.653363583544717,
+    "position_max_cm": 5.592167888298166
+  },
+  {
+    "seed": 15506,
+    "passed": true,
+    "placed": 20,
+    "distinct": 20,
+    "grounded": 20,
+    "sim_seconds": 1614.3499999756496,
+    "failure": "",
+    "yaw_max_deg": 6.253559791443934,
+    "position_max_cm": 6.663919655480699
+  }
+]

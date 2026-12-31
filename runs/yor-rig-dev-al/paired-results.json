@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 15500,
+    "passed": false,
+    "placed": 6,
+    "distinct": 6,
+    "sim_seconds": 1016.8199999897791,
+    "failure": "crowded pickup target not confirmed by neighboring boxes",
+    "slot_swaps": 1
+  },
+  {
+    "seed": 15502,
+    "passed": false,
+    "placed": 12,
+    "distinct": 12,
+    "sim_seconds": 3730.209999925616,
+    "failure": "no clear approach: approach stock box",
+    "slot_swaps": 1
+  },
+  {
+    "seed": 15503,
+    "passed": true,
+    "placed": 20,
+    "distinct": 20,
+    "sim_seconds": 1781.9799999716856,
+    "failure": "",
+    "slot_swaps": 0
+  }
+]

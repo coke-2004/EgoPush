@@ -1,0 +1,35 @@
+[
+  {
+    "seed": 14814,
+    "passed": false,
+    "failure": "no clear approach: approach stock box",
+    "placed": 8,
+    "distinct": 8,
+    "sim_seconds": 961.1099999910965,
+    "completed_remote_turns": 0
+  },
+  {
+    "seed": 15702,
+    "passed": true,
+    "failure": "",
+    "placed": 20,
+    "distinct": 20,
+    "sim_seconds": 1468.8199999790909,
+    "completed_remote_turns": 0,
+    "first_log_divergence": null
+  },
+  {
+    "seed": 15719,
+    "passed": true,
+    "failure": "",
+    "placed": 20,
+    "distinct": 20,
+    "sim_seconds": 1564.3699999768314,
+    "completed_remote_turns": 1,
+    "first_log_divergence": [
+      91,
+      "FAIL",
+      "approached accessible pickup face from clear turning stance"
+    ]
+  }
+]

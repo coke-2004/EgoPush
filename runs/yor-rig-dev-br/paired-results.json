@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16912,
+    "failure": "no clear approach: place relative to neighbor",
+    "passed": false,
+    "distinct": 19,
+    "sim_seconds": 1664.609999974461,
+    "yaw_max_deg": 14.503760976940043,
+    "position_max_cm": 12.940672034195883,
+    "offset_loaded_turns": 1
+  },
+  {
+    "seed": 16914,
+    "failure": "no clear approach through an offset loaded turning stance",
+    "passed": false,
+    "distinct": 8,
+    "sim_seconds": 762.1499999958013,
+    "yaw_max_deg": 34.139562136620356,
+    "position_max_cm": 173.16478231626004,
+    "offset_loaded_turns": 0
+  },
+  {
+    "seed": 16902,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1367.489999981487,
+    "yaw_max_deg": 6.564550438554903,
+    "position_max_cm": 5.346741241460321,
+    "offset_loaded_turns": 0
+  }
+]

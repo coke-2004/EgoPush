@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16903,
+    "failure": "no clear approach: place relative to neighbor",
+    "passed": false,
+    "distinct": 15,
+    "sim_seconds": 2252.729999960554,
+    "yaw_max_deg": 35.89472113155601,
+    "position_max_cm": 268.18718584791026,
+    "stall_departures": 1
+  },
+  {
+    "seed": 16905,
+    "failure": "grasp not confirmed after visual reacquisition at 11",
+    "passed": false,
+    "distinct": 11,
+    "sim_seconds": 1338.8499999821643,
+    "yaw_max_deg": 40.25851452624589,
+    "position_max_cm": 143.83709423193122,
+    "stall_departures": 0
+  },
+  {
+    "seed": 16902,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1344.3399999820344,
+    "yaw_max_deg": 6.76387064929321,
+    "position_max_cm": 4.580702708239539,
+    "stall_departures": 0
+  }
+]

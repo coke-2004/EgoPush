@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16701,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1603.6399999759028,
+    "yaw_max_deg": 6.276722449211661,
+    "position_max_cm": 5.436052282236903,
+    "restore_brake_logged": 1
+  },
+  {
+    "seed": 16619,
+    "failure": "",
+    "passed": false,
+    "distinct": 20,
+    "sim_seconds": 1920.5099999684098,
+    "yaw_max_deg": 14.512066962546797,
+    "position_max_cm": 6.5291874838860595,
+    "restore_brake_logged": 1
+  },
+  {
+    "seed": 16704,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1384.579999981083,
+    "yaw_max_deg": 5.66038352476896,
+    "position_max_cm": 5.494061427025878,
+    "restore_brake_logged": 0
+  }
+]

@@ -1,0 +1,686 @@
+{
+  "accepted_ids": [
+    8,
+    3,
+    10,
+    12,
+    6,
+    15,
+    2
+  ],
+  "records": [
+    {
+      "frame": 1645,
+      "stage": "lift",
+      "raised_ids": [
+        19
+      ],
+      "closest_floor_center_m": 1.0036190898085606,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [
+          [
+            -2.101,
+            3.455
+          ],
+          [
+            -0.856,
+            3.226
+          ],
+          [
+            -1.448,
+            2.741
+          ],
+          [
+            -0.217,
+            2.397
+          ],
+          [
+            -1.051,
+            2.311
+          ],
+          [
+            -1.992,
+            2.281
+          ]
+        ],
+        "rig_back": [
+          [
+            -3.772,
+            -0.882
+          ],
+          [
+            -3.455,
+            -2.128
+          ],
+          [
+            -2.957,
+            -0.687
+          ],
+          [
+            -2.555,
+            -2.37
+          ],
+          [
+            -2.447,
+            0.378
+          ],
+          [
+            -2.319,
+            -1.459
+          ],
+          [
+            -1.472,
+            -0.99
+          ],
+          [
+            -0.922,
+            -0.391
+          ]
+        ],
+        "rig_right": [
+          [
+            -2.572,
+            -2.386
+          ]
+        ],
+        "clearance_left": [],
+        "clearance_right": [],
+        "clearance_back": [
+          [
+            -1.43,
+            -0.977
+          ],
+          [
+            -0.922,
+            -0.391
+          ]
+        ],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1655,
+      "stage": "lift",
+      "raised_ids": [
+        19
+      ],
+      "closest_floor_center_m": 1.0355182468471646,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [
+          [
+            0.219,
+            3.309
+          ],
+          [
+            0.921,
+            3.263
+          ],
+          [
+            1.698,
+            3.218
+          ],
+          [
+            0.935,
+            2.698
+          ],
+          [
+            -1.421,
+            2.242
+          ],
+          [
+            1.612,
+            2.197
+          ],
+          [
+            -0.817,
+            0.631
+          ]
+        ],
+        "rig_back": [
+          [
+            -3.361,
+            0.306
+          ],
+          [
+            -3.247,
+            2.238
+          ],
+          [
+            -2.558,
+            0.801
+          ],
+          [
+            -2.508,
+            1.808
+          ],
+          [
+            -1.625,
+            0.568
+          ],
+          [
+            -0.815,
+            0.631
+          ],
+          [
+            -3.872,
+            1.084
+          ]
+        ],
+        "rig_right": [],
+        "clearance_left": [
+          [
+            -1.463,
+            2.211
+          ]
+        ],
+        "clearance_right": [],
+        "clearance_back": [
+          [
+            -1.629,
+            0.563
+          ],
+          [
+            -0.858,
+            0.612
+          ]
+        ],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1665,
+      "stage": "lift",
+      "raised_ids": [
+        19
+      ],
+      "closest_floor_center_m": 1.3132188548126527,
+      "non_hand_detections": {
+        "rig_front": [
+          [
+            3.556,
+            1.521
+          ],
+          [
+            3.01,
+            2.085
+          ],
+          [
+            2.803,
+            0.826
+          ],
+          [
+            2.636,
+            1.654
+          ]
+        ],
+        "rig_left": [
+          [
+            -0.506,
+            3.316
+          ],
+          [
+            0.58,
+            2.903
+          ],
+          [
+            -2.17,
+            2.791
+          ],
+          [
+            -1.232,
+            2.607
+          ],
+          [
+            2.526,
+            2.572
+          ],
+          [
+            -0.693,
+            1.809
+          ],
+          [
+            -0.053,
+            1.308
+          ]
+        ],
+        "rig_back": [],
+        "rig_right": [],
+        "clearance_left": [
+          [
+            -0.694,
+            1.807
+          ],
+          [
+            -0.051,
+            1.309
+          ]
+        ],
+        "clearance_right": [],
+        "clearance_back": [],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1675,
+      "stage": "place relative to neighbor",
+      "raised_ids": [
+        19
+      ],
+      "closest_floor_center_m": 1.4290535158985478,
+      "non_hand_detections": {
+        "rig_front": [
+          [
+            3.029,
+            2.441
+          ],
+          [
+            2.83,
+            2.037
+          ],
+          [
+            2.194,
+            1.223
+          ]
+        ],
+        "rig_left": [
+          [
+            -1.466,
+            3.14
+          ],
+          [
+            -0.314,
+            2.906
+          ],
+          [
+            1.632,
+            2.901
+          ],
+          [
+            2.228,
+            2.493
+          ],
+          [
+            -2.064,
+            2.345
+          ],
+          [
+            1.905,
+            2.016
+          ],
+          [
+            -1.409,
+            1.637
+          ],
+          [
+            -0.694,
+            1.244
+          ]
+        ],
+        "rig_back": [
+          [
+            -3.002,
+            2.359
+          ],
+          [
+            -2.071,
+            2.352
+          ]
+        ],
+        "rig_right": [],
+        "clearance_left": [
+          [
+            -0.696,
+            1.247
+          ]
+        ],
+        "clearance_right": [],
+        "clearance_back": [],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1685,
+      "stage": "place relative to neighbor",
+      "raised_ids": [
+        19
+      ],
+      "closest_floor_center_m": 1.6999007736492469,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [
+          [
+            0.899,
+            2.984
+          ],
+          [
+            -0.554,
+            2.728
+          ],
+          [
+            0.156,
+            2.653
+          ],
+          [
+            0.91,
+            2.536
+          ],
+          [
+            0.109,
+            2.068
+          ],
+          [
+            0.752,
+            1.517
+          ],
+          [
+            0.231,
+            3.63
+          ]
+        ],
+        "rig_back": [
+          [
+            -3.521,
+            0.43
+          ],
+          [
+            -3.36,
+            1.415
+          ],
+          [
+            -2.599,
+            0.131
+          ],
+          [
+            -2.274,
+            1.789
+          ],
+          [
+            -1.79,
+            0.133
+          ]
+        ],
+        "rig_right": [],
+        "clearance_left": [
+          [
+            0.113,
+            1.975
+          ],
+          [
+            0.735,
+            1.505
+          ]
+        ],
+        "clearance_right": [],
+        "clearance_back": [
+          [
+            -1.766,
+            0.156
+          ]
+        ],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1695,
+      "stage": "place relative to neighbor",
+      "raised_ids": [
+        19
+      ],
+      "closest_floor_center_m": 0.8881029363445978,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [
+          [
+            -1.677,
+            2.439
+          ],
+          [
+            -0.801,
+            2.208
+          ],
+          [
+            -0.566,
+            1.832
+          ],
+          [
+            -1.282,
+            1.561
+          ],
+          [
+            -1.041,
+            1.024
+          ],
+          [
+            -0.222,
+            0.858
+          ]
+        ],
+        "rig_back": [
+          [
+            -3.78,
+            -1.254
+          ],
+          [
+            -3.408,
+            -2.153
+          ],
+          [
+            -2.978,
+            -0.376
+          ],
+          [
+            -2.478,
+            -1.977
+          ],
+          [
+            -1.949,
+            1.287
+          ],
+          [
+            -1.768,
+            -1.583
+          ],
+          [
+            -1.043,
+            1.024
+          ]
+        ],
+        "rig_right": [
+          [
+            -1.771,
+            -1.587
+          ]
+        ],
+        "clearance_left": [
+          [
+            -1.215,
+            1.583
+          ],
+          [
+            -0.219,
+            0.853
+          ]
+        ],
+        "clearance_right": [],
+        "clearance_back": [],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1705,
+      "stage": "place relative to neighbor",
+      "raised_ids": [
+        19
+      ],
+      "closest_floor_center_m": 0.3648025270669174,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [
+          [
+            -1.18,
+            1.386
+          ],
+          [
+            -0.861,
+            1.063
+          ]
+        ],
+        "rig_back": [
+          [
+            -2.738,
+            -1.625
+          ],
+          [
+            -2.098,
+            0.233
+          ],
+          [
+            -2.086,
+            1.411
+          ],
+          [
+            -1.5,
+            0.644
+          ],
+          [
+            -1.146,
+            0.173
+          ],
+          [
+            -3.326,
+            -2.644
+          ],
+          [
+            -0.869,
+            1.067
+          ]
+        ],
+        "rig_right": [
+          [
+            -1.86,
+            -3.059
+          ],
+          [
+            -1.281,
+            -2.527
+          ]
+        ],
+        "clearance_left": [],
+        "clearance_right": [],
+        "clearance_back": [
+          [
+            -1.457,
+            0.632
+          ],
+          [
+            -1.129,
+            0.175
+          ],
+          [
+            -0.351,
+            0.13
+          ]
+        ],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1715,
+      "stage": "place relative to neighbor",
+      "raised_ids": [],
+      "closest_floor_center_m": 0.21071119277648276,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [],
+        "rig_back": [],
+        "rig_right": [],
+        "clearance_left": [],
+        "clearance_right": [],
+        "clearance_back": [],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1725,
+      "stage": "place relative to neighbor",
+      "raised_ids": [],
+      "closest_floor_center_m": 0.10429102916073768,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [],
+        "rig_back": [],
+        "rig_right": [],
+        "clearance_left": [],
+        "clearance_right": [],
+        "clearance_back": [],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1735,
+      "stage": "place relative to neighbor",
+      "raised_ids": [],
+      "closest_floor_center_m": 0.10429186100455551,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [],
+        "rig_back": [],
+        "rig_right": [],
+        "clearance_left": [],
+        "clearance_right": [],
+        "clearance_back": [],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1745,
+      "stage": "place relative to neighbor",
+      "raised_ids": [],
+      "closest_floor_center_m": 0.10429485750945543,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [],
+        "rig_back": [],
+        "rig_right": [],
+        "clearance_left": [],
+        "clearance_right": [],
+        "clearance_back": [],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1755,
+      "stage": "place relative to neighbor",
+      "raised_ids": [],
+      "closest_floor_center_m": 0.10435081552485408,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [],
+        "rig_back": [],
+        "rig_right": [],
+        "clearance_left": [],
+        "clearance_right": [],
+        "clearance_back": [],
+        "ego": []
+      }
+    },
+    {
+      "frame": 1765,
+      "stage": "place relative to neighbor",
+      "raised_ids": [],
+      "closest_floor_center_m": 0.10411930922291812,
+      "non_hand_detections": {
+        "rig_front": [],
+        "rig_left": [],
+        "rig_back": [],
+        "rig_right": [],
+        "clearance_left": [],
+        "clearance_right": [],
+        "clearance_back": [],
+        "ego": []
+      }
+    }
+  ]
+}

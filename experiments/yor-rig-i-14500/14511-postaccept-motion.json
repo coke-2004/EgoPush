@@ -1,0 +1,122 @@
+[
+  {
+    "deposit": 1,
+    "box": 6,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 2,
+    "box": 19,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 3,
+    "box": 14,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 4,
+    "box": 9,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 5,
+    "box": 4,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 6,
+    "box": 2,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 7,
+    "box": 11,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 8,
+    "box": 18,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 9,
+    "box": 13,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 10,
+    "box": 17,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 11,
+    "box": 15,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 12,
+    "box": 3,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 13,
+    "box": 10,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 14,
+    "box": 1,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 15,
+    "box": 16,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 16,
+    "box": 0,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 17,
+    "box": 12,
+    "travel_after_accept_cm": 45.26,
+    "max_excursion_cm": 45.26
+  },
+  {
+    "deposit": 18,
+    "box": 5,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 19,
+    "box": 8,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  },
+  {
+    "deposit": 20,
+    "box": 7,
+    "travel_after_accept_cm": 0.0,
+    "max_excursion_cm": 0.0
+  }
+]

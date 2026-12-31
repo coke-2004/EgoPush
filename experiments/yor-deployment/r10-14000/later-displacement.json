@@ -1,0 +1,68 @@
+[
+  {
+    "seed": 14000,
+    "events": [
+      {
+        "box": 6,
+        "accepted": 1,
+        "later": 1,
+        "stage": "approach pickup stance",
+        "cm": 176.4
+      }
+    ]
+  },
+  {
+    "seed": 14001,
+    "events": []
+  },
+  {
+    "seed": 14002,
+    "events": [
+      {
+        "box": 15,
+        "accepted": 10,
+        "later": 10,
+        "stage": "place relative to neighbor",
+        "cm": 9.3
+      }
+    ]
+  },
+  {
+    "seed": 14003,
+    "events": [
+      {
+        "box": 14,
+        "accepted": 1,
+        "later": 2,
+        "stage": "approach pickup stance",
+        "cm": 14.4
+      },
+      {
+        "box": 18,
+        "accepted": 2,
+        "later": 2,
+        "stage": "approach pickup stance",
+        "cm": 43.1
+      },
+      {
+        "box": 6,
+        "accepted": 7,
+        "later": 11,
+        "stage": "approach pickup stance",
+        "cm": 16.8
+      }
+    ]
+  },
+  {
+    "seed": 14004,
+    "events": [
+      {
+        "box": 10,
+        "accepted": 5,
+        "later": 15,
+        "stage": "lift",
+        "cm": 11.3
+      }
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "seed": 16413,
+  "seventh_transfer_height_transitions": [
+    {
+      "frame": 1855,
+      "entities_above_28cm": [
+        3
+      ],
+      "stage": "lift"
+    },
+    {
+      "frame": 1981,
+      "entities_above_28cm": [],
+      "stage": "release"
+    },
+    {
+      "frame": 2020,
+      "entities_above_28cm": [
+        3
+      ],
+      "stage": "lift"
+    },
+    {
+      "frame": 2055,
+      "entities_above_28cm": [],
+      "stage": "release"
+    },
+    {
+      "frame": 2116,
+      "entities_above_28cm": [
+        3
+      ],
+      "stage": "lift"
+    },
+    {
+      "frame": 2134,
+      "entities_above_28cm": [],
+      "stage": "release"
+    },
+    {
+      "frame": 2166,
+      "entities_above_28cm": [
+        3
+      ],
+      "stage": "lift"
+    },
+    {
+      "frame": 2181,
+      "entities_above_28cm": [],
+      "stage": "release"
+    }
+  ],
+  "accepted_entities": [
+    14,
+    6,
+    9,
+    3,
+    15,
+    19,
+    3,
+    5,
+    7,
+    17,
+    12,
+    0,
+    8,
+    1,
+    4,
+    18,
+    16,
+    13,
+    2,
+    10
+  ],
+  "missing": [
+    11
+  ],
+  "box3_max_shift_from_fourth_accept_to_first_seventh_lift_cm": 162.7204679194959
+}

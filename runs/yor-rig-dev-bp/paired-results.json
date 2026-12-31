@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16903,
+    "failure": "stock box not visible at the observed approach stance",
+    "passed": false,
+    "distinct": 18,
+    "sim_seconds": 3123.0199999399742,
+    "yaw_max_deg": 36.45521413107758,
+    "position_max_cm": 363.06286267280757,
+    "verified_updates": 1
+  },
+  {
+    "seed": 16817,
+    "failure": "no clear approach: approach stock box",
+    "passed": false,
+    "distinct": 2,
+    "sim_seconds": 345.8100000009231,
+    "yaw_max_deg": 41.52471397716678,
+    "position_max_cm": 185.46492860675755,
+    "verified_updates": 0
+  },
+  {
+    "seed": 16902,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1367.489999981487,
+    "yaw_max_deg": 6.564550438554903,
+    "position_max_cm": 5.346741241460321,
+    "verified_updates": 0
+  }
+]

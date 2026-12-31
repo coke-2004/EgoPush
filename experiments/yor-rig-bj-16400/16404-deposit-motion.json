@@ -1,0 +1,220 @@
+[
+  {
+    "placement": 1,
+    "box": 7,
+    "accepted_frame": 417,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 2,
+    "box": 4,
+    "accepted_frame": 667,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 3,
+    "box": 9,
+    "accepted_frame": 809,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 4,
+    "box": 3,
+    "accepted_frame": 915,
+    "max_shift_cm": 4.163336342344337e-15,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 5,
+    "box": 13,
+    "accepted_frame": 1019,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 6,
+    "box": 17,
+    "accepted_frame": 1158,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 7,
+    "box": 2,
+    "accepted_frame": 1250,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 8,
+    "box": 5,
+    "accepted_frame": 1371,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 9,
+    "box": 14,
+    "accepted_frame": 1516,
+    "max_shift_cm": 246.26859808561883,
+    "first_shift_over_2_5cm": [
+      {
+        "frame": 3329,
+        "contacts": []
+      },
+      {
+        "frame": 3330,
+        "contacts": []
+      },
+      {
+        "frame": 3331,
+        "contacts": []
+      },
+      {
+        "frame": 3332,
+        "contacts": []
+      },
+      {
+        "frame": 3333,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      },
+      {
+        "frame": 3334,
+        "contacts": []
+      },
+      {
+        "frame": 3335,
+        "contacts": []
+      },
+      {
+        "frame": 3336,
+        "contacts": [
+          "lower_rail_x_1_collision",
+          "upper_rail_x_1_collision"
+        ]
+      }
+    ]
+  },
+  {
+    "placement": 10,
+    "box": 6,
+    "accepted_frame": 1714,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 11,
+    "box": 12,
+    "accepted_frame": 1875,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 12,
+    "box": 11,
+    "accepted_frame": 2171,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 13,
+    "box": 10,
+    "accepted_frame": 2321,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 14,
+    "box": 15,
+    "accepted_frame": 2465,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 15,
+    "box": 8,
+    "accepted_frame": 2599,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 16,
+    "box": 0,
+    "accepted_frame": 2763,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 17,
+    "box": 1,
+    "accepted_frame": 2903,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 18,
+    "box": 19,
+    "accepted_frame": 3175,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  },
+  {
+    "placement": 19,
+    "box": 16,
+    "accepted_frame": 3386,
+    "max_shift_cm": 149.22231455203524,
+    "first_shift_over_2_5cm": [
+      {
+        "frame": 3593,
+        "contacts": []
+      },
+      {
+        "frame": 3594,
+        "contacts": []
+      },
+      {
+        "frame": 3595,
+        "contacts": []
+      },
+      {
+        "frame": 3596,
+        "contacts": []
+      },
+      {
+        "frame": 3597,
+        "contacts": []
+      },
+      {
+        "frame": 3598,
+        "contacts": [
+          "motor_plate__1_1_collision"
+        ]
+      },
+      {
+        "frame": 3599,
+        "contacts": [
+          "motor_plate__1_1_collision"
+        ]
+      },
+      {
+        "frame": 3600,
+        "contacts": [
+          "motor_plate__1_1_collision"
+        ]
+      }
+    ]
+  },
+  {
+    "placement": 20,
+    "box": 18,
+    "accepted_frame": 3772,
+    "max_shift_cm": 0.0,
+    "first_shift_over_2_5cm": []
+  }
+]

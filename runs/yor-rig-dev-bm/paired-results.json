@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16611,
+    "failure": "",
+    "passed": false,
+    "distinct": 20,
+    "sim_seconds": 1931.8299999681421,
+    "yaw_max_deg": 27.034709236690816,
+    "position_max_cm": 18.879166934615792,
+    "fine_heading_turns": 0
+  },
+  {
+    "seed": 16616,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1775.2099999718457,
+    "yaw_max_deg": 5.384860878053388,
+    "position_max_cm": 6.647633751866613,
+    "fine_heading_turns": 1
+  },
+  {
+    "seed": 16602,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1437.009999979843,
+    "yaw_max_deg": 5.945510362052914,
+    "position_max_cm": 6.779276050302798,
+    "fine_heading_turns": 0
+  }
+]

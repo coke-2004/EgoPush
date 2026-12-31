@@ -1,0 +1,142 @@
+[
+  {
+    "transfer": 1,
+    "box": 8,
+    "accept_deg": 1.11,
+    "final_deg": 1.11,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 2,
+    "box": 11,
+    "accept_deg": 4.75,
+    "final_deg": 4.75,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 3,
+    "box": 15,
+    "accept_deg": -0.74,
+    "final_deg": -0.74,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 4,
+    "box": 10,
+    "accept_deg": 4.07,
+    "final_deg": 4.07,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 5,
+    "box": 16,
+    "accept_deg": 0.76,
+    "final_deg": 0.76,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 6,
+    "box": 2,
+    "accept_deg": 3.09,
+    "final_deg": 3.09,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 7,
+    "box": 6,
+    "accept_deg": 1.95,
+    "final_deg": 1.95,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 8,
+    "box": 13,
+    "accept_deg": 4.4,
+    "final_deg": 4.4,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 9,
+    "box": 12,
+    "accept_deg": -0.27,
+    "final_deg": -0.27,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 10,
+    "box": 18,
+    "accept_deg": -2.88,
+    "final_deg": -2.88,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 11,
+    "box": 17,
+    "accept_deg": -3.83,
+    "final_deg": -3.83,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 12,
+    "box": 14,
+    "accept_deg": 5.3,
+    "final_deg": 5.3,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 13,
+    "box": 7,
+    "accept_deg": -0.05,
+    "final_deg": -0.05,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 14,
+    "box": 19,
+    "accept_deg": 1.8,
+    "final_deg": 31.46,
+    "later_cm": 18.06
+  },
+  {
+    "transfer": 15,
+    "box": 1,
+    "accept_deg": -0.92,
+    "final_deg": -0.92,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 16,
+    "box": 9,
+    "accept_deg": 1.29,
+    "final_deg": 1.29,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 17,
+    "box": 5,
+    "accept_deg": 0.83,
+    "final_deg": 0.83,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 18,
+    "box": 4,
+    "accept_deg": 0.12,
+    "final_deg": 0.12,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 19,
+    "box": 0,
+    "accept_deg": 5.85,
+    "final_deg": 5.85,
+    "later_cm": 0.0
+  },
+  {
+    "transfer": 20,
+    "box": 3,
+    "accept_deg": -2.27,
+    "final_deg": -2.27,
+    "later_cm": 0.0
+  }
+]

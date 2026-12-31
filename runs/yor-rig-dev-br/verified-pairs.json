@@ -1,0 +1,41 @@
+[
+  {
+    "seed": 16914,
+    "trace_score_verified": true,
+    "passed": false,
+    "distinct": 8,
+    "placed": 8,
+    "failure": "no clear approach through an offset loaded turning stance",
+    "sim_minutes": 12.702499999930021,
+    "score_identical_to_baseline": false,
+    "common_log_lines": 51,
+    "first_new_line": null,
+    "offset_loaded_turns": 0
+  },
+  {
+    "seed": 16902,
+    "trace_score_verified": true,
+    "passed": true,
+    "distinct": 20,
+    "placed": 20,
+    "failure": "",
+    "sim_minutes": 22.79149999969145,
+    "score_identical_to_baseline": true,
+    "common_log_lines": 95,
+    "first_new_line": null,
+    "offset_loaded_turns": 0
+  },
+  {
+    "seed": 16912,
+    "trace_score_verified": true,
+    "passed": false,
+    "distinct": 19,
+    "placed": 19,
+    "failure": "no clear approach: place relative to neighbor",
+    "sim_minutes": 27.74349999957435,
+    "score_identical_to_baseline": false,
+    "common_log_lines": 100,
+    "first_new_line": "alternate observed delivery heading -1.34",
+    "offset_loaded_turns": 1
+  }
+]

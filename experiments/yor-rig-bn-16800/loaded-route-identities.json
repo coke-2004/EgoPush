@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 16810,
+    "accepted": 18,
+    "raised_during": [
+      18
+    ],
+    "held_at_end": [
+      {
+        "entity": 18,
+        "height_m": 0.3632172932461567,
+        "previously_accepted": false
+      }
+    ]
+  },
+  {
+    "seed": 16811,
+    "accepted": 15,
+    "raised_during": [
+      0
+    ],
+    "held_at_end": [
+      {
+        "entity": 0,
+        "height_m": 0.3628358347770131,
+        "previously_accepted": false
+      }
+    ]
+  },
+  {
+    "seed": 16813,
+    "accepted": 18,
+    "raised_during": [
+      13
+    ],
+    "held_at_end": [
+      {
+        "entity": 13,
+        "height_m": 0.3627142739571727,
+        "previously_accepted": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 15601,
+    "passed": false,
+    "distinct": 19,
+    "minutes": 29.25866666620519,
+    "failure": "stock box not visible: fitted cube at accepted slot",
+    "trigger": 1
+  },
+  {
+    "seed": 15619,
+    "passed": false,
+    "distinct": 19,
+    "minutes": 26.690666666265916,
+    "failure": "no clear approach: approach stock box",
+    "trigger": 0
+  },
+  {
+    "seed": 15607,
+    "passed": true,
+    "distinct": 20,
+    "minutes": 29.134333332874796,
+    "failure": "",
+    "trigger": 0
+  }
+]

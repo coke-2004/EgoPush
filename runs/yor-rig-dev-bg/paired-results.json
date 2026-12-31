@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16219,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1369.1599999814475,
+    "yaw_max_deg": 5.599116309879591,
+    "position_max_cm": 5.144604633269526,
+    "lid_recenter_count": 11
+  },
+  {
+    "seed": 16116,
+    "failure": "grasp not confirmed after visual reacquisition at 6",
+    "passed": false,
+    "distinct": 6,
+    "sim_seconds": 443.92000000139154,
+    "yaw_max_deg": 44.23405228394083,
+    "position_max_cm": 161.79236015627595,
+    "lid_recenter_count": 0
+  },
+  {
+    "seed": 16200,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1541.5399999773713,
+    "yaw_max_deg": 6.260848536554981,
+    "position_max_cm": 7.113629362341565,
+    "lid_recenter_count": 0
+  }
+]

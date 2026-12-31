@@ -1,0 +1,34 @@
+[
+  {
+    "seed": 16500,
+    "remaining": 1,
+    "distinct": 19,
+    "before_last_trip_max_displacement_cm": 0.0,
+    "nearest_deposit_at_start_of_last_trip_m": 0.6041493150389362,
+    "lifted_after_last_accept": []
+  },
+  {
+    "seed": 16508,
+    "remaining": 14,
+    "distinct": 19,
+    "before_last_trip_max_displacement_cm": 0.0,
+    "nearest_deposit_at_start_of_last_trip_m": 0.5486689133794628,
+    "lifted_after_last_accept": []
+  },
+  {
+    "seed": 16510,
+    "remaining": 17,
+    "distinct": 19,
+    "before_last_trip_max_displacement_cm": 0.583994299148097,
+    "nearest_deposit_at_start_of_last_trip_m": 0.7830520572987733,
+    "lifted_after_last_accept": []
+  },
+  {
+    "seed": 16516,
+    "remaining": 16,
+    "distinct": 19,
+    "before_last_trip_max_displacement_cm": 1.3877787807814457e-15,
+    "nearest_deposit_at_start_of_last_trip_m": 0.5319088691781702,
+    "lifted_after_last_accept": []
+  }
+]

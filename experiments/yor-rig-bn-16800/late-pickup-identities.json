@@ -1,0 +1,73 @@
+[
+  {
+    "seed": 16816,
+    "accepted": 18,
+    "last_leg_raised_above_25cm": [],
+    "remaining": [
+      {
+        "entity": 4,
+        "prior_max_displacement_cm": 0.0,
+        "nearest_deposit_m": 3.470197980485938
+      },
+      {
+        "entity": 14,
+        "prior_max_displacement_cm": 0.0,
+        "nearest_deposit_m": 0.5294700698261487
+      }
+    ],
+    "stage_order": [
+      "release",
+      "approach pickup stance",
+      "approach stock box",
+      "inspect stock perimeter",
+      "approach pickup stance",
+      "inspect stock perimeter"
+    ]
+  },
+  {
+    "seed": 16817,
+    "accepted": 13,
+    "last_leg_raised_above_25cm": [],
+    "remaining": [
+      {
+        "entity": 0,
+        "prior_max_displacement_cm": 0.0,
+        "nearest_deposit_m": 1.9667625719402368
+      },
+      {
+        "entity": 3,
+        "prior_max_displacement_cm": 0.0,
+        "nearest_deposit_m": 3.481179421897097
+      },
+      {
+        "entity": 7,
+        "prior_max_displacement_cm": 3.011479954295737e-13,
+        "nearest_deposit_m": 2.3506027698508403
+      },
+      {
+        "entity": 11,
+        "prior_max_displacement_cm": 0.0,
+        "nearest_deposit_m": 3.254373669879959
+      },
+      {
+        "entity": 17,
+        "prior_max_displacement_cm": 0.0,
+        "nearest_deposit_m": 3.307146140786339
+      },
+      {
+        "entity": 18,
+        "prior_max_displacement_cm": 0.0,
+        "nearest_deposit_m": 0.5339560112874044
+      },
+      {
+        "entity": 19,
+        "prior_max_displacement_cm": 26.594403553295116,
+        "nearest_deposit_m": 0.45841214196622065
+      }
+    ],
+    "stage_order": [
+      "release",
+      "approach pickup stance"
+    ]
+  }
+]

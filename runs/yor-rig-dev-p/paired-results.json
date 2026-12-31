@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 14709,
+    "passed": true,
+    "placed": 20,
+    "distinct": 20,
+    "minutes": 27.141,
+    "failure": "",
+    "repeated_deposits": []
+  },
+  {
+    "seed": 14800,
+    "passed": true,
+    "placed": 20,
+    "distinct": 20,
+    "minutes": 26.863,
+    "failure": "",
+    "repeated_deposits": []
+  },
+  {
+    "seed": 14809,
+    "passed": false,
+    "placed": 6,
+    "distinct": 6,
+    "minutes": 9.897,
+    "failure": "no clear approach: place relative to neighbor",
+    "repeated_deposits": []
+  },
+  {
+    "seed": 14814,
+    "passed": false,
+    "placed": 18,
+    "distinct": 17,
+    "minutes": 32.052,
+    "failure": "no clear approach: approach stock box",
+    "repeated_deposits": [
+      [
+        1,
+        17,
+        8
+      ]
+    ]
+  }
+]

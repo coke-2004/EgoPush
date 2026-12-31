@@ -1,0 +1,656 @@
+[
+  {
+    "seed": 15300,
+    "frame": 1340,
+    "body_xy": [
+      0.332,
+      0.473
+    ],
+    "views": {
+      "rig_front": [
+        0,
+        764
+      ],
+      "rig_left": [
+        418,
+        7347
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0792,
+      0.0145
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1341,
+    "body_xy": [
+      0.253,
+      0.458
+    ],
+    "views": {
+      "rig_left": [
+        194,
+        6507
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0513,
+      0.0071
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1342,
+    "body_xy": [
+      0.202,
+      0.45
+    ],
+    "views": {
+      "rig_left": [
+        93,
+        6056
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0349,
+      0.0014
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1343,
+    "body_xy": [
+      0.168,
+      0.448
+    ],
+    "views": {
+      "rig_left": [
+        36,
+        5869
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0065,
+      0.0001
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1344,
+    "body_xy": [
+      0.162,
+      0.448
+    ],
+    "views": {
+      "rig_left": [
+        26,
+        5852
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0003,
+      0.0
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1345,
+    "body_xy": [
+      0.162,
+      0.448
+    ],
+    "views": {
+      "rig_left": [
+        28,
+        5850
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0,
+      0.0
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1346,
+    "body_xy": [
+      0.162,
+      0.448
+    ],
+    "views": {
+      "rig_left": [
+        28,
+        5850
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0,
+      0.0
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1347,
+    "body_xy": [
+      0.162,
+      0.448
+    ],
+    "views": {
+      "rig_left": [
+        28,
+        5850
+      ],
+      "ego": [
+        369,
+        1488
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0028,
+      0.0011
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1348,
+    "body_xy": [
+      0.158,
+      0.448
+    ],
+    "views": {
+      "rig_left": [
+        19,
+        5830
+      ],
+      "ego": [
+        528,
+        2443
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.047,
+      0.0414
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1349,
+    "body_xy": [
+      0.097,
+      0.413
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        4605
+      ],
+      "ego": [
+        160,
+        2252
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0387,
+      0.0474
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15300,
+    "frame": 1350,
+    "body_xy": [
+      0.055,
+      0.391
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        3714
+      ],
+      "ego": [
+        36,
+        1947
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0255,
+      0.0406
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": [
+      [
+        "lower_rail_x_1_collision",
+        "box15"
+      ],
+      [
+        "lower_rail_x_1_collision",
+        "box15"
+      ]
+    ]
+  },
+  {
+    "seed": 15300,
+    "frame": 1351,
+    "body_xy": [
+      0.028,
+      0.385
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        3383
+      ],
+      "ego": [
+        60,
+        1631
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0228,
+      0.044
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": [
+      [
+        "lower_rail_x_1_collision",
+        "box15"
+      ],
+      [
+        "lower_rail_x_1_collision",
+        "box15"
+      ],
+      [
+        "upper_rail_x_1_collision",
+        "box15"
+      ],
+      [
+        "upper_rail_x_1_collision",
+        "box15"
+      ]
+    ]
+  },
+  {
+    "seed": 15300,
+    "frame": 1352,
+    "body_xy": [
+      0.007,
+      0.381
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        3079
+      ],
+      "ego": [
+        110,
+        1382
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0203,
+      0.0459
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": [
+      [
+        "motor_plate__1_1_collision",
+        "box15"
+      ]
+    ]
+  },
+  {
+    "seed": 15300,
+    "frame": 1353,
+    "body_xy": [
+      -0.005,
+      0.385
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        3159
+      ],
+      "ego": [
+        160,
+        1225
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0185,
+      0.0462
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": [
+      [
+        "motor_plate__1_1_collision",
+        "box15"
+      ],
+      [
+        "motor_plate__1_1_collision",
+        "box15"
+      ]
+    ]
+  },
+  {
+    "seed": 15301,
+    "frame": 4021,
+    "body_xy": [
+      -0.046,
+      0.469
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        6314
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0392,
+      0.0003
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4022,
+    "body_xy": [
+      -0.085,
+      0.468
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        6320
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0346,
+      0.0086
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4023,
+    "body_xy": [
+      -0.121,
+      0.459
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        6046
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0276,
+      0.0273
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4024,
+    "body_xy": [
+      -0.148,
+      0.433
+    ],
+    "views": {
+      "rig_left": [
+        2,
+        5285
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0165,
+      0.0201
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4025,
+    "body_xy": [
+      -0.164,
+      0.412
+    ],
+    "views": {
+      "rig_left": [
+        18,
+        4646
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      -0.0013,
+      0.0001
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4026,
+    "body_xy": [
+      -0.163,
+      0.412
+    ],
+    "views": {
+      "rig_left": [
+        9,
+        4642
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0,
+      0.0
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4027,
+    "body_xy": [
+      -0.163,
+      0.412
+    ],
+    "views": {
+      "rig_left": [
+        9,
+        4643
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0,
+      0.0
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4028,
+    "body_xy": [
+      -0.163,
+      0.412
+    ],
+    "views": {
+      "rig_left": [
+        9,
+        4643
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0,
+      0.0
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4029,
+    "body_xy": [
+      -0.163,
+      0.412
+    ],
+    "views": {
+      "rig_left": [
+        9,
+        4643
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0195,
+      0.0168
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4030,
+    "body_xy": [
+      -0.188,
+      0.39
+    ],
+    "views": {
+      "rig_left": [
+        8,
+        3799
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0378,
+      0.0621
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4031,
+    "body_xy": [
+      -0.234,
+      0.331
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        907
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0241,
+      0.0543
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": [
+      [
+        "motor_plate__1_1_collision",
+        "box7"
+      ],
+      [
+        "motor_plate__1_1_collision",
+        "box7"
+      ]
+    ]
+  },
+  {
+    "seed": 15301,
+    "frame": 4032,
+    "body_xy": [
+      -0.262,
+      0.312
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        416
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0203,
+      0.0517
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": [
+      [
+        "motor_plate__1_1_collision",
+        "box7"
+      ],
+      [
+        "motor_plate__1_1_collision",
+        "box7"
+      ]
+    ]
+  },
+  {
+    "seed": 15301,
+    "frame": 4033,
+    "body_xy": [
+      -0.289,
+      0.282
+    ],
+    "views": {
+      "rig_left": [
+        0,
+        73
+      ],
+      "rig_back": [
+        0,
+        139
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0175,
+      0.0461
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  },
+  {
+    "seed": 15301,
+    "frame": 4034,
+    "body_xy": [
+      -0.313,
+      0.246
+    ],
+    "views": {
+      "rig_back": [
+        0,
+        573
+      ]
+    },
+    "base_translation_next_frame_body_m": [
+      0.0167,
+      0.044
+    ],
+    "stage": "approach pickup stance",
+    "chassis_contacts": []
+  }
+]

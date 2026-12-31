@@ -1,0 +1,53 @@
+[
+  {
+    "seed": 13601,
+    "stage": "approach stock box",
+    "placed": 2,
+    "contact": [
+      "sophia_chassis"
+    ],
+    "start_xy": [
+      -0.7341541761292363,
+      -1.62367983131378
+    ],
+    "base_xy": [
+      -0.8202514656836232,
+      -1.853592063249338
+    ]
+  },
+  {
+    "seed": 13608,
+    "stage": "lift",
+    "placed": 8,
+    "contact": [
+      "right_gripper_base",
+      "right_gripper_finger_b"
+    ],
+    "start_xy": [
+      -0.32657475919996665,
+      0.8937383543897222
+    ],
+    "base_xy": [
+      -1.0581482148764008,
+      1.1218081077935664
+    ]
+  },
+  {
+    "seed": 13609,
+    "stage": "lift",
+    "placed": 1,
+    "contact": [
+      "right_gripper_base",
+      "right_gripper_finger_a",
+      "right_gripper_finger_b"
+    ],
+    "start_xy": [
+      3.615101775473148,
+      2.3626115609275677
+    ],
+    "base_xy": [
+      4.284957736211572,
+      2.7217442271117
+    ]
+  }
+]

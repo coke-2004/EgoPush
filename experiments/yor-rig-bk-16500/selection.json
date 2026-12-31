@@ -1,0 +1,37 @@
+{
+  "selected": "bk",
+  "robot": "YORLoadedSideSurfaceNavigation",
+  "development": {
+    "16404": {
+      "seed": 16404,
+      "failure": "no clear approach: place relative to neighbor",
+      "passed": false,
+      "distinct": 19,
+      "sim_seconds": 1538.129999977452,
+      "yaw_max_deg": 34.57945052009282,
+      "position_max_cm": 88.67854825439778,
+      "loaded_lid_brake_logged": 1
+    },
+    "16413": {
+      "seed": 16413,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1772.5099999719096,
+      "yaw_max_deg": 6.201100357478197,
+      "position_max_cm": 5.6678496785084755,
+      "loaded_lid_brake_logged": 1
+    },
+    "16402": {
+      "seed": 16402,
+      "failure": "",
+      "passed": true,
+      "distinct": 20,
+      "sim_seconds": 1432.0499999799604,
+      "yaw_max_deg": 6.031899893280531,
+      "position_max_cm": 6.08320006710914,
+      "loaded_lid_brake_logged": 0
+    }
+  },
+  "basis": "Loaded side-view braking triggered on a formerly failing layout that now passed with all 20 physical boxes; successful control 16402 passed. All paired results excluded."
+}

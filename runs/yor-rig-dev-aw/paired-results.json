@@ -1,0 +1,29 @@
+[
+  {
+    "seed": 14814,
+    "passed": false,
+    "failure": "no clear approach: place relative to neighbor",
+    "placed": 10,
+    "distinct": 10,
+    "sim_seconds": 1134.479999986997,
+    "completed_remote_turns": 1
+  },
+  {
+    "seed": 15702,
+    "passed": false,
+    "failure": "no clear approach: place relative to neighbor",
+    "placed": 8,
+    "distinct": 8,
+    "sim_seconds": 647.8599999985039,
+    "completed_remote_turns": 1
+  },
+  {
+    "seed": 15719,
+    "passed": false,
+    "failure": "no clear approach through observed pickup rotation",
+    "placed": 11,
+    "distinct": 11,
+    "sim_seconds": 1103.8899999877203,
+    "completed_remote_turns": 1
+  }
+]

@@ -28,6 +28,8 @@ CARDS=[
     ('left','左前',24,726,320,288,144,True),('rear','后方',354,726,320,288,144,True),
     ('right','右前',684,726,320,288,144,True),
     ('ego','头部',24,1100,484,304,152,False),('close','底盘近摄',520,1100,484,304,152,False)]
+RGB_ONLY_WRISTS = {'left_wrist', 'right_wrist'}
+
 STAGE={'start':'开始','survey scattered boxes':'巡查散箱','approach stock box':'接近待搬箱',
        'lift':'抓取与抬箱','place relative to neighbor':'持箱前往落点','release':'放下与复查',
        'regrasp and replace':'重新抓放','finished':'完成'}
@@ -35,11 +37,29 @@ STAGE={'start':'开始','survey scattered boxes':'巡查散箱','approach stock 
 def label(draw,xy,msg,n,fill=INK):
     draw.text(xy,msg,font=FONTS[n],fill=fill,anchor='lt')
 
-def template(seed):
+def onboard_cards(cameras):
+    columns = 2 if len(cameras) > 4 else 1
+    rows = math.ceil(len(cameras) / columns)
+    width, height = 984 // columns, 1210 // rows
+    for index, (camera, name) in enumerate(cameras):
+        x = 24 + index % columns * width
+        y = 110 + index // columns * height
+        rgb_width = min(int(width * .65), (height - 50) * 8 // 5)
+        depth_width = min(width - rgb_width - 34, rgb_width)
+        yield camera, name, x, y, width, height, rgb_width, depth_width
+
+
+def template(seed,title="NYU  /  原有双手搬运 20 箱",native=None):
     img=Image.new('RGB',SIZE,BG);d=ImageDraw.Draw(img)
-    label(d,(24,24),'NYU  /  原有双手搬运 20 箱',43)
+    label(d,(24,24),title,43)
     label(d,(1028,37),'机器人运行回放',34)
     label(d,(2180,43),f'种子 {seed}   ·   {SPEED} 倍速',25,MUTED)
+    if native:
+        for cam,name,x,y,width,height,_,_ in onboard_cards(native):
+            d.rounded_rectangle((x,y,x+width-9,y+height-9),radius=9,fill=PANEL)
+            label(d,(x+12,y+8),name + (' · RGB' if cam in RGB_ONLY_WRISTS else ''),29)
+        label(d,(26,1372),'腕部仅显示 RGB。其余机位右侧为仿真深度。',22,MUTED)
+        return img
     for y,name,note in [(107,'机身四向巡查','箱群与参照箱'),(665,'底盘低位','从侧面观察地面箱子'),(1040,'抓取与放置','抓取区与箱边朝向')]:
         d.rectangle((24,y,30,y+32),fill=TEAL)
         label(d,(45,y),name,29);label(d,(281,y+4),note,22,MUTED)
@@ -53,6 +73,19 @@ def template(seed):
     return img
 
 def paint(im,world):
+    native=getattr(world,'replay_cameras',())
+    if native:
+        for cam,_,x,y,_,_,rw,dw in onboard_cards(native):
+            if cam in RGB_ONLY_WRISTS:
+                world.renderer.update_scene(world.d, camera=world.aliases[cam], scene_option=world.opt)
+                rgb = Image.fromarray(world.renderer.render())
+                im.paste(rgb.resize((rw, rw * world.height // world.width), Image.Resampling.BILINEAR), (x+12,y+45))
+                continue
+            rgb,depth=world.observation(cam)
+            for left,width,array in ((x+12,rw,rgb),(x+20+rw,dw,depth_color(depth))):
+                height=width*world.height//world.width
+                im.paste(Image.fromarray(array).resize((width,height),Image.Resampling.BILINEAR),(left,y+45))
+        return
     for cam,_,x,y,_,rw,dw,stack in CARDS:
         rgb,depth=world.observation(cam)
         im.paste(Image.fromarray(rgb).resize((rw,rw*5//8),Image.Resampling.BILINEAR),(x+12,y+38))
@@ -80,7 +113,10 @@ def render(folder, output):
     world.m.vis.global_.offwidth = 960
     world.m.vis.global_.offheight = 752
     observer = mj.Renderer(world.m, 752, 960)
-    base = template(config["seed"])
+    base = template(config["seed"],getattr(world,"replay_title","NYU  /  原有双手搬运 20 箱"),getattr(world,"replay_cameras",None))
+    # Match the original observer lighting while preserving every onboard feed.
+    headlight=world.m.vis.headlight
+    observer_light=tuple(getattr(headlight,k).copy() for k in ("ambient","diffuse","specular"))
     camera = mj.MjvCamera()
     mj.mjv_defaultCamera(camera)
     end = len(q) - 1
@@ -108,12 +144,18 @@ def render(folder, output):
                     camera.elevation = -84
                     camera.distance = max(6.5, 1.18 * np.linalg.norm(np.ptp(centers, axis=0)))
                 else:
-                    yaw = math.degrees(math.atan2(body.xmat[3], body.xmat[0]))
-                    camera.lookat[:] = body.xpos + body.xmat.reshape(3, 3) @ [.48, 0, .48]
+                    rot=body.xmat.reshape(3,3) @ getattr(world,"replay_axes",np.eye(3))
+                    yaw = math.degrees(math.atan2(rot[1,0], rot[0,0]))
+                    camera.lookat[:] = body.xpos + rot @ [.48, getattr(world,"replay_y",0), .48]
                     camera.azimuth = yaw + 130
                     camera.elevation = -34
                     camera.distance = 3.9
+                if getattr(world,"replay_cameras",None):
+                    headlight.ambient[:]=.6
+                    headlight.diffuse[:]=.4
+                    headlight.specular[:]=0
                 observer.update_scene(world.d, camera=camera, scene_option=world.opt)
+                headlight.ambient[:],headlight.diffuse[:],headlight.specular[:]=observer_light
                 for light in observer.scene.lights[:observer.scene.nlight]:
                     light.diffuse[:] *= .68
                     light.specular[:] *= .35

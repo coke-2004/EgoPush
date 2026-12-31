@@ -1,0 +1,18 @@
+{
+  "seed": 15903,
+  "previous_deposits": [
+    19,
+    5,
+    15,
+    7,
+    16,
+    14,
+    17
+  ],
+  "last_raised_box": 3,
+  "final_center_height_m": 0.3659713504435105,
+  "previously_deposited": false,
+  "frames_above_30cm_after_last_deposit": 21,
+  "last_recorded_stage": "place relative to neighbor",
+  "failure": "no clear approach: place relative to neighbor"
+}

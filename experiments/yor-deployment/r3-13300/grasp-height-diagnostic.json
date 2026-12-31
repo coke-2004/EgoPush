@@ -1,0 +1,16 @@
+[
+  {
+    "seed": 13300,
+    "placed": 4,
+    "max_box_center_m": 0.13082413536049267,
+    "samples_any_center_above_28cm": 0,
+    "total_samples": 3467
+  },
+  {
+    "seed": 13304,
+    "placed": 5,
+    "max_box_center_m": 0.36722231722879406,
+    "samples_any_center_above_28cm": 117,
+    "total_samples": 591
+  }
+]

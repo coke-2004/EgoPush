@@ -1,0 +1,68 @@
+[
+  {
+    "seed": 15200,
+    "ad": {
+      "passed": true,
+      "placed": 20,
+      "distinct": 20,
+      "sim_seconds": 1635.4999999751494,
+      "failure": "",
+      "yaw_max_deg": 6.353299081381806,
+      "position_max_cm": 4.991356753472854
+    },
+    "ae": {
+      "passed": true,
+      "placed": 20,
+      "distinct": 20,
+      "sim_seconds": 1686.8899999739342,
+      "failure": "",
+      "yaw_max_deg": 6.371704259813555,
+      "position_max_cm": 6.809508838716215
+    },
+    "short_pivots": 7
+  },
+  {
+    "seed": 15202,
+    "ad": {
+      "passed": false,
+      "placed": 8,
+      "distinct": 8,
+      "sim_seconds": 668.7999999980087,
+      "failure": "could not reacquire cube faces in local grasp zone",
+      "yaw_max_deg": 43.404355580673894,
+      "position_max_cm": 140.79735059353018
+    },
+    "ae": {
+      "passed": true,
+      "placed": 20,
+      "distinct": 20,
+      "sim_seconds": 1379.1499999812113,
+      "failure": "",
+      "yaw_max_deg": 6.194715822781035,
+      "position_max_cm": 5.772254868182249
+    },
+    "short_pivots": 5
+  },
+  {
+    "seed": 15209,
+    "ad": {
+      "passed": false,
+      "placed": 19,
+      "distinct": 19,
+      "sim_seconds": 1567.6999999767527,
+      "failure": "stock box not visible at the observed approach stance",
+      "yaw_max_deg": 43.592840077885114,
+      "position_max_cm": 212.46760999724063
+    },
+    "ae": {
+      "passed": false,
+      "placed": 19,
+      "distinct": 19,
+      "sim_seconds": 1616.86999997559,
+      "failure": "stock box not visible at the observed approach stance",
+      "yaw_max_deg": 39.46089840062828,
+      "position_max_cm": 219.0272169737287
+    },
+    "short_pivots": 4
+  }
+]

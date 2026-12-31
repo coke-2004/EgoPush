@@ -1,0 +1,54 @@
+[
+  {
+    "entity": 9,
+    "deposit": 3,
+    "frame": 488,
+    "angle_at_deposit": 2.6642971876629673,
+    "angle_final": 33.56960183952759,
+    "max_shift_cm": 18.879523904702697,
+    "moving_contacts": [
+      [
+        3824,
+        [
+          "motor_plate__1_1_collision"
+        ]
+      ],
+      [
+        3825,
+        [
+          "motor_plate__1_1_collision"
+        ]
+      ],
+      [
+        3826,
+        [
+          "motor_plate__1_1_collision"
+        ]
+      ],
+      [
+        3827,
+        [
+          "motor_plate__1_1_collision"
+        ]
+      ],
+      [
+        3828,
+        [
+          "motor_plate__1_1_collision"
+        ]
+      ],
+      [
+        3830,
+        [
+          "motor_plate__1_1_collision"
+        ]
+      ],
+      [
+        3831,
+        [
+          "motor_plate__1_1_collision"
+        ]
+      ]
+    ]
+  }
+]

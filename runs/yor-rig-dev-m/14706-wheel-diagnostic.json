@@ -1,0 +1,1015 @@
+[
+  {
+    "time": 104.0,
+    "stage": "release",
+    "point": [
+      0.44,
+      -0.006,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.09,
+        0.004
+      ],
+      "after": [
+        0.09,
+        0.004
+      ]
+    },
+    "twist": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wheel": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "look",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 104.4,
+    "stage": "release",
+    "point": [
+      0.44,
+      -0.006,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.09,
+        0.004
+      ],
+      "after": [
+        0.09,
+        0.004
+      ]
+    },
+    "twist": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wheel": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "look",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 104.8,
+    "stage": "release",
+    "point": [
+      0.44,
+      -0.006,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.09,
+        0.004
+      ],
+      "after": [
+        0.09,
+        0.004
+      ]
+    },
+    "twist": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wheel": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "look",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 105.2,
+    "stage": "approach pickup stance",
+    "point": [
+      0.441,
+      -0.007,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        -0.07,
+        0.14
+      ],
+      "after": [
+        -0.07,
+        0.14
+      ]
+    },
+    "twist": [
+      -0.048,
+      0.066,
+      -0.008
+    ],
+    "wheel": [
+      -1.426,
+      -1.494,
+      -1.407,
+      -1.463
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 105.6,
+    "stage": "approach pickup stance",
+    "point": [
+      0.463,
+      -0.043,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        -0.064,
+        0.28
+      ],
+      "after": [
+        -0.049,
+        0.214
+      ]
+    },
+    "twist": [
+      -0.049,
+      0.214,
+      0.001
+    ],
+    "wheel": [
+      -4.3,
+      -4.31,
+      -4.277,
+      -4.298
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 106.0,
+    "stage": "approach pickup stance",
+    "point": [
+      0.482,
+      -0.119,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        -0.055,
+        0.354
+      ],
+      "after": [
+        -0.034,
+        0.217
+      ]
+    },
+    "twist": [
+      -0.034,
+      0.217,
+      -0.006
+    ],
+    "wheel": [
+      -4.317,
+      -4.342,
+      -4.323,
+      -4.347
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 106.4,
+    "stage": "approach pickup stance",
+    "point": [
+      0.496,
+      -0.202,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        -0.042,
+        0.358
+      ],
+      "after": [
+        -0.026,
+        0.218
+      ]
+    },
+    "twist": [
+      -0.026,
+      0.218,
+      -0.001
+    ],
+    "wheel": [
+      -4.33,
+      -4.334,
+      -4.33,
+      -4.335
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 106.8,
+    "stage": "approach pickup stance",
+    "point": [
+      0.506,
+      -0.286,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        -0.034,
+        0.309
+      ],
+      "after": [
+        -0.024,
+        0.219
+      ]
+    },
+    "twist": [
+      -0.024,
+      0.219,
+      -0.001
+    ],
+    "wheel": [
+      -4.33,
+      -4.336,
+      -4.331,
+      -4.336
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 107.2,
+    "stage": "approach pickup stance",
+    "point": [
+      0.516,
+      -0.371,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        -0.023,
+        0.253
+      ],
+      "after": [
+        -0.02,
+        0.219
+      ]
+    },
+    "twist": [
+      -0.02,
+      0.219,
+      0.002
+    ],
+    "wheel": [
+      -4.337,
+      -4.33,
+      -4.336,
+      -4.33
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 107.6,
+    "stage": "approach pickup stance",
+    "point": [
+      0.523,
+      -0.447,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        -0.013,
+        0.138
+      ],
+      "after": [
+        -0.013,
+        0.138
+      ]
+    },
+    "twist": [
+      -0.013,
+      0.138,
+      0.0
+    ],
+    "wheel": [
+      -2.73,
+      -2.73,
+      -2.73,
+      -2.73
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 108.0,
+    "stage": "approach pickup stance",
+    "point": [
+      0.527,
+      -0.494,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        -0.01,
+        0.092
+      ],
+      "after": [
+        -0.01,
+        0.092
+      ]
+    },
+    "twist": [
+      -0.01,
+      0.092,
+      -0.001
+    ],
+    "wheel": [
+      -1.81,
+      -1.815,
+      -1.811,
+      -1.816
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 108.4,
+    "stage": "approach pickup stance",
+    "point": [
+      0.528,
+      -0.511,
+      0.129
+    ],
+    "cmd": {
+      "before": [
+        0.102,
+        -0.023
+      ],
+      "after": [
+        0.102,
+        -0.023
+      ]
+    },
+    "twist": [
+      0.102,
+      -0.023,
+      -0.006
+    ],
+    "wheel": [
+      2.033,
+      2.026,
+      2.008,
+      1.984
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 108.8,
+    "stage": "approach pickup stance",
+    "point": [
+      0.494,
+      -0.499,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.085,
+      -0.029,
+      0.006
+    ],
+    "wheel": [
+      1.752,
+      1.76,
+      1.784,
+      1.793
+    ],
+    "calls": [
+      "approach_transfer",
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 109.2,
+    "stage": "approach pickup stance",
+    "point": [
+      0.468,
+      -0.489,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.005,
+      0.0,
+      0.0
+    ],
+    "wheel": [
+      0.099,
+      0.099,
+      0.099,
+      0.099
+    ],
+    "calls": [
+      "go",
+      "go",
+      "navigate",
+      "navigate",
+      "stop",
+      "brake",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 109.6,
+    "stage": "approach pickup stance",
+    "point": [
+      0.468,
+      -0.489,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wheel": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "calls": [
+      "run",
+      "approach_transfer",
+      "approach_transfer",
+      "approach_transfer",
+      "go",
+      "go",
+      "look",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 110.0,
+    "stage": "approach pickup stance",
+    "point": [
+      0.468,
+      -0.489,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wheel": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "calls": [
+      "run",
+      "approach_transfer",
+      "approach_transfer",
+      "approach_transfer",
+      "go",
+      "go",
+      "look",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 110.4,
+    "stage": "approach pickup stance",
+    "point": [
+      0.469,
+      -0.489,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wheel": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "calls": [
+      "run",
+      "approach_transfer",
+      "approach_transfer",
+      "approach_transfer",
+      "go",
+      "go",
+      "look",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 110.8,
+    "stage": "approach pickup stance",
+    "point": [
+      0.469,
+      -0.489,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wheel": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "calls": [
+      "run",
+      "approach_transfer",
+      "approach_transfer",
+      "approach_transfer",
+      "go",
+      "go",
+      "look",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 111.2,
+    "stage": "approach pickup stance",
+    "point": [
+      0.448,
+      -0.488,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.063,
+      -0.145,
+      0.224
+    ],
+    "wheel": [
+      2.347,
+      3.265,
+      3.014,
+      3.761
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "secure",
+      "secure",
+      "pivot",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 111.6,
+    "stage": "approach pickup stance",
+    "point": [
+      0.386,
+      -0.468,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.04,
+      -0.142,
+      0.205
+    ],
+    "wheel": [
+      2.353,
+      3.208,
+      2.75,
+      3.508
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "secure",
+      "secure",
+      "pivot",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 112.0,
+    "stage": "approach pickup stance",
+    "point": [
+      0.336,
+      -0.443,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.025,
+      -0.136,
+      0.207
+    ],
+    "wheel": [
+      2.256,
+      3.112,
+      2.516,
+      3.305
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "secure",
+      "secure",
+      "pivot",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 112.4,
+    "stage": "approach pickup stance",
+    "point": [
+      0.296,
+      -0.417,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.009,
+      -0.129,
+      0.2
+    ],
+    "wheel": [
+      2.178,
+      2.993,
+      2.278,
+      3.066
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "secure",
+      "secure",
+      "pivot",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 112.8,
+    "stage": "approach pickup stance",
+    "point": [
+      0.262,
+      -0.389,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.006,
+      -0.127,
+      0.204
+    ],
+    "wheel": [
+      2.146,
+      2.969,
+      2.211,
+      3.017
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "secure",
+      "secure",
+      "pivot",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 113.2,
+    "stage": "approach pickup stance",
+    "point": [
+      0.238,
+      -0.368,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.003,
+      -0.116,
+      0.189
+    ],
+    "wheel": [
+      1.969,
+      2.729,
+      2.006,
+      2.755
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "secure",
+      "secure",
+      "pivot",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  },
+  {
+    "time": 113.6,
+    "stage": "approach pickup stance",
+    "point": [
+      0.229,
+      -0.363,
+      0.13
+    ],
+    "cmd": {
+      "before": [
+        0.085,
+        -0.029
+      ],
+      "after": [
+        0.085,
+        -0.029
+      ]
+    },
+    "twist": [
+      0.003,
+      -0.079,
+      0.141
+    ],
+    "wheel": [
+      1.32,
+      1.887,
+      1.355,
+      1.912
+    ],
+    "calls": [
+      "<module>",
+      "run",
+      "secure",
+      "secure",
+      "pivot",
+      "drive",
+      "advance",
+      "step",
+      "hook"
+    ]
+  }
+]

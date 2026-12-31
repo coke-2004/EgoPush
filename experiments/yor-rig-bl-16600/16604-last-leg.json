@@ -1,0 +1,43 @@
+{
+  "accepted": [
+    15,
+    6,
+    12,
+    14,
+    18,
+    0,
+    7,
+    3,
+    2,
+    16,
+    1,
+    4,
+    10,
+    17,
+    19,
+    9,
+    11,
+    8
+  ],
+  "final_above_25cm": [
+    {
+      "entity": 13,
+      "height_m": 0.35107043044814806,
+      "previously_placed": false
+    }
+  ],
+  "raised_after_18": [
+    13
+  ],
+  "last_leg_peak_tilt_deg": 0.19456479047720343,
+  "final_60s_base_xy_span_m": [
+    3.325122144452936,
+    3.29764540860461
+  ],
+  "stage_order": [
+    "release",
+    "approach pickup stance",
+    "lift",
+    "place relative to neighbor"
+  ]
+}

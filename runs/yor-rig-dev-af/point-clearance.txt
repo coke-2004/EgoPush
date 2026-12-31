@@ -1,0 +1,21 @@
+15300 1347 360 [0.0334 0.4515 0.1281] SurfaceBrakingController.brake_for_deposits
+bottom 62 bottom_xy [[0.03502849 0.46011588 0.25986248]]
+15300 1348 364 [0.0282 0.4515 0.2228] SurfaceBrakingController.brake_for_deposits
+bottom 61 bottom_xy [[0.03502646 0.46009582 0.2598898 ]]
+15300 1349 348 [-0.0373  0.4515  0.1396] SurfaceBrakingController.brake_for_deposits
+bottom 62 bottom_xy [[-0.03290645  0.46012531  0.25984963]]
+15300 1350 368 [-0.1229  0.4514  0.0219] SurfaceBrakingController.brake_for_deposits
+bottom 63 bottom_xy [[-0.08383407  0.46002528  0.2599859 ]]
+15300 1351 383 [-0.228   0.4513  0.016 ] SurfaceBrakingController.brake_for_deposits
+bottom 65 bottom_xy [[-0.12625525  0.459953    0.26008436]]
+15301 4028 339 [-0.2912  0.4515  0.1802] SurfaceBrakingController.brake_for_deposits
+bottom 63 bottom_xy [[-0.2876609   0.4601191   0.25985809]]
+15301 4029 339 [-0.2912  0.4515  0.1802] SurfaceBrakingController.brake_for_deposits
+bottom 63 bottom_xy [[-0.28766009  0.46011812  0.25985942]]
+15301 4030 294 [-0.2996  0.4515  0.1225] SurfaceBrakingController.brake_for_deposits
+bottom 62 bottom_xy [[-0.31314914  0.46013314  0.25983897]]
+15301 4031 116 [-0.2995  0.4513  0.0286] SurfaceBrakingController.brake_for_deposits
+bottom 36 bottom_xy [[-0.24514415  0.46003806  0.25996848]]
+15301 4032 42 [-0.2991  0.4511  0.0331] SurfaceBrakingController.brake_for_deposits
+bottom 17 bottom_xy [[-0.23645933  0.45975378  0.26035575]]
+[]

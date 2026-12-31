@@ -1,0 +1,90 @@
+[
+  {
+    "z": {
+      "seed": 15000,
+      "passed": false,
+      "failure": "no clear approach: approach stock box",
+      "placed": 19,
+      "distinct": 19,
+      "sim_seconds": 1617.1799999755826,
+      "position_max_cm": 100.40730514742455,
+      "yaw_max_deg": 10.53086715480697
+    },
+    "aa": {
+      "seed": 15000,
+      "passed": false,
+      "failure": "could not reacquire cube faces in local grasp zone",
+      "placed": 11,
+      "distinct": 11,
+      "sim_seconds": 1104.0599999877163,
+      "position_max_cm": 134.88352241896683,
+      "yaw_max_deg": 44.3562209252519
+    }
+  },
+  {
+    "z": {
+      "seed": 15001,
+      "passed": true,
+      "failure": "",
+      "placed": 20,
+      "distinct": 20,
+      "sim_seconds": 1339.6999999821442,
+      "position_max_cm": 6.947885385078875,
+      "yaw_max_deg": 5.940652055739321
+    },
+    "aa": {
+      "seed": 15001,
+      "passed": true,
+      "failure": "",
+      "placed": 20,
+      "distinct": 20,
+      "sim_seconds": 1339.6999999821442,
+      "position_max_cm": 6.947885385078875,
+      "yaw_max_deg": 5.940652055739321
+    }
+  },
+  {
+    "z": {
+      "seed": 15002,
+      "passed": false,
+      "failure": "no clear approach: place relative to neighbor",
+      "placed": 3,
+      "distinct": 3,
+      "sim_seconds": 357.6900000009798,
+      "position_max_cm": 178.92295811734687,
+      "yaw_max_deg": 44.30830615648955
+    },
+    "aa": {
+      "seed": 15002,
+      "passed": true,
+      "failure": "",
+      "placed": 20,
+      "distinct": 20,
+      "sim_seconds": 1624.1499999754178,
+      "position_max_cm": 5.331445061416736,
+      "yaw_max_deg": 6.850066887512895
+    }
+  },
+  {
+    "z": {
+      "seed": 15010,
+      "passed": false,
+      "failure": "no clear approach: approach stock box",
+      "placed": 3,
+      "distinct": 3,
+      "sim_seconds": 541.2700000010244,
+      "position_max_cm": 203.2941037698397,
+      "yaw_max_deg": 43.57617217634527
+    },
+    "aa": {
+      "seed": 15010,
+      "passed": false,
+      "failure": "no clear approach: approach stock box",
+      "placed": 3,
+      "distinct": 3,
+      "sim_seconds": 541.2700000010244,
+      "position_max_cm": 203.2941037698397,
+      "yaw_max_deg": 43.57617217634527
+    }
+  }
+]

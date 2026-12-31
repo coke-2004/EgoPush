@@ -1,0 +1,337 @@
+{
+  "summary": {
+    "ao": {
+      "passed": 14,
+      "median_minutes": 27.003333332925187,
+      "range_minutes": [
+        18.5788333331244,
+        29.321499999537036
+      ],
+      "passed_within_30": 14
+    },
+    "rby1": {
+      "passed": 17,
+      "median_minutes": 30.170999999516948,
+      "range_minutes": [
+        27.343999999583797,
+        31.772833332812404
+      ],
+      "passed_within_30": 6
+    },
+    "discordant_seeds": {
+      "ao": [
+        15604,
+        15615
+      ],
+      "rby1": [
+        15600,
+        15606,
+        15608,
+        15616,
+        15619
+      ]
+    }
+  },
+  "rows": [
+    {
+      "seed": 15600,
+      "ao": {
+        "passed": false,
+        "distinct": 3,
+        "minutes": 7.263500000022547,
+        "failure": "no clear approach: approach stock box"
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 30.315833332846857,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15601,
+      "ao": {
+        "passed": false,
+        "distinct": 19,
+        "minutes": 29.07766666620947,
+        "failure": "stock box not visible: fitted cube at accepted slot"
+      },
+      "rby1": {
+        "passed": false,
+        "distinct": 20,
+        "minutes": 36.27799999937254,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15602,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 24.763666666311483,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 30.9679999994981,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15603,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 28.479499999556946,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 30.09599999951872,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15604,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 28.153333332897994,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": false,
+        "distinct": 9,
+        "minutes": 13.879499999902189,
+        "failure": "could not reacquire cube faces in local grasp zone"
+      }
+    },
+    {
+      "seed": 15605,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 29.321499999537036,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 27.981499999568722,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15606,
+      "ao": {
+        "passed": false,
+        "distinct": 17,
+        "minutes": 27.95199999956942,
+        "failure": "approach pickup stance timeout 17, error=[0.11 0.23]"
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 28.078666666233094,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15607,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 29.134333332874796,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 28.58499999955445,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15608,
+      "ao": {
+        "passed": false,
+        "distinct": 18,
+        "minutes": 103.74433333917719,
+        "failure": "stock box not visible at the observed approach stance"
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 31.65816666614845,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15609,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 18.5788333331244,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 27.343999999583797,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15610,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 26.298666666275185,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 29.104333332875505,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15611,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 24.364666666320918,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 30.170999999516948,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15612,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 27.70799999957519,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 28.991666666211504,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15613,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 28.6111666662205,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 31.46083333281978,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15614,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 23.268999999680158,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 31.561999999484055,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15615,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 25.355999999630807,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": false,
+        "distinct": 9,
+        "minutes": 15.783499999857165,
+        "failure": "could not reacquire cube faces in local grasp zone"
+      }
+    },
+    {
+      "seed": 15616,
+      "ao": {
+        "passed": false,
+        "distinct": 4,
+        "minutes": 9.481166666672863,
+        "failure": "grasp not confirmed after visual reacquisition at 4"
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 30.058166666186285,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15617,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 24.225833332990867,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 30.511333332842234,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15618,
+      "ao": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 27.774499999573617,
+        "failure": ""
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 31.772833332812404,
+        "failure": ""
+      }
+    },
+    {
+      "seed": 15619,
+      "ao": {
+        "passed": false,
+        "distinct": 19,
+        "minutes": 26.690666666265916,
+        "failure": "no clear approach: approach stock box"
+      },
+      "rby1": {
+        "passed": true,
+        "distinct": 20,
+        "minutes": 30.529166666175147,
+        "failure": ""
+      }
+    }
+  ]
+}

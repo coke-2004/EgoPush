@@ -1,0 +1,378 @@
+[
+  {
+    "entity": 18,
+    "seed": 16504,
+    "frame": 3294,
+    "body_xy": [
+      -0.486,
+      -0.464
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 7503,
+        "below_20cm": 281
+      },
+      "rig_right": {
+        "to_lid": 6154,
+        "below_20cm": 469
+      },
+      "clearance_right": {
+        "to_lid": 7708,
+        "below_20cm": 7511
+      },
+      "clearance_back": {
+        "to_lid": 12256,
+        "below_20cm": 9996
+      }
+    }
+  },
+  {
+    "entity": 18,
+    "seed": 16504,
+    "frame": 3295,
+    "body_xy": [
+      -0.411,
+      -0.434
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 4278,
+        "below_20cm": 0
+      },
+      "rig_right": {
+        "to_lid": 5483,
+        "below_20cm": 189
+      },
+      "clearance_right": {
+        "to_lid": 16195,
+        "below_20cm": 13993
+      },
+      "clearance_back": {
+        "to_lid": 9623,
+        "below_20cm": 8950
+      }
+    }
+  },
+  {
+    "entity": 18,
+    "seed": 16504,
+    "frame": 3296,
+    "body_xy": [
+      -0.346,
+      -0.403
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 1451,
+        "below_20cm": 0
+      },
+      "rig_right": {
+        "to_lid": 4014,
+        "below_20cm": 35
+      },
+      "clearance_right": {
+        "to_lid": 23010,
+        "below_20cm": 16142
+      },
+      "clearance_back": {
+        "to_lid": 6238,
+        "below_20cm": 6238
+      }
+    }
+  },
+  {
+    "entity": 18,
+    "seed": 16504,
+    "frame": 3297,
+    "body_xy": [
+      -0.297,
+      -0.374
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 225,
+        "below_20cm": 0
+      },
+      "rig_right": {
+        "to_lid": 2531,
+        "below_20cm": 0
+      },
+      "clearance_right": {
+        "to_lid": 27246,
+        "below_20cm": 13876
+      },
+      "clearance_back": {
+        "to_lid": 2121,
+        "below_20cm": 2121
+      }
+    }
+  },
+  {
+    "entity": 18,
+    "seed": 16504,
+    "frame": 3298,
+    "body_xy": [
+      -0.261,
+      -0.351
+    ],
+    "views": {
+      "rig_right": {
+        "to_lid": 1618,
+        "below_20cm": 0
+      },
+      "clearance_right": {
+        "to_lid": 25181,
+        "below_20cm": 8158
+      },
+      "clearance_back": {
+        "to_lid": 520,
+        "below_20cm": 520
+      }
+    }
+  },
+  {
+    "entity": 18,
+    "seed": 16504,
+    "frame": 3299,
+    "body_xy": [
+      -0.237,
+      -0.344
+    ],
+    "views": {
+      "rig_right": {
+        "to_lid": 1374,
+        "below_20cm": 0
+      },
+      "clearance_right": {
+        "to_lid": 18990,
+        "below_20cm": 3862
+      }
+    }
+  },
+  {
+    "entity": 18,
+    "seed": 16504,
+    "frame": 3300,
+    "body_xy": [
+      -0.186,
+      -0.347
+    ],
+    "views": {
+      "rig_right": {
+        "to_lid": 1466,
+        "below_20cm": 0
+      },
+      "clearance_right": {
+        "to_lid": 19778,
+        "below_20cm": 707
+      }
+    }
+  },
+  {
+    "entity": 18,
+    "seed": 16504,
+    "frame": 3301,
+    "body_xy": [
+      -0.134,
+      -0.366
+    ],
+    "views": {
+      "rig_right": {
+        "to_lid": 2249,
+        "below_20cm": 0
+      },
+      "clearance_right": {
+        "to_lid": 28702,
+        "below_20cm": 754
+      }
+    }
+  },
+  {
+    "entity": 12,
+    "seed": 16504,
+    "frame": 3332,
+    "body_xy": [
+      -0.317,
+      0.217
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 566,
+        "below_20cm": 0
+      },
+      "clearance_back": {
+        "to_lid": 18645,
+        "below_20cm": 4442
+      }
+    }
+  },
+  {
+    "entity": 12,
+    "seed": 16504,
+    "frame": 3333,
+    "body_xy": [
+      -0.307,
+      0.23
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 353,
+        "below_20cm": 0
+      },
+      "clearance_left": {
+        "to_lid": 136,
+        "below_20cm": 136
+      },
+      "clearance_back": {
+        "to_lid": 20835,
+        "below_20cm": 6841
+      }
+    }
+  },
+  {
+    "entity": 12,
+    "seed": 16504,
+    "frame": 3334,
+    "body_xy": [
+      -0.298,
+      0.247
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 203,
+        "below_20cm": 0
+      },
+      "clearance_left": {
+        "to_lid": 2059,
+        "below_20cm": 1441
+      },
+      "clearance_back": {
+        "to_lid": 23240,
+        "below_20cm": 9508
+      }
+    }
+  },
+  {
+    "entity": 12,
+    "seed": 16504,
+    "frame": 3335,
+    "body_xy": [
+      -0.29,
+      0.261
+    ],
+    "views": {
+      "rig_back": {
+        "to_lid": 116,
+        "below_20cm": 0
+      },
+      "clearance_left": {
+        "to_lid": 7139,
+        "below_20cm": 3605
+      },
+      "clearance_back": {
+        "to_lid": 22788,
+        "below_20cm": 11623
+      }
+    }
+  },
+  {
+    "entity": 12,
+    "seed": 16504,
+    "frame": 3336,
+    "body_xy": [
+      -0.283,
+      0.274
+    ],
+    "views": {
+      "rig_left": {
+        "to_lid": 6,
+        "below_20cm": 0
+      },
+      "rig_back": {
+        "to_lid": 49,
+        "below_20cm": 0
+      },
+      "clearance_left": {
+        "to_lid": 13555,
+        "below_20cm": 5815
+      },
+      "clearance_back": {
+        "to_lid": 19217,
+        "below_20cm": 13078
+      }
+    }
+  },
+  {
+    "entity": 12,
+    "seed": 16504,
+    "frame": 3337,
+    "body_xy": [
+      -0.273,
+      0.288
+    ],
+    "views": {
+      "rig_left": {
+        "to_lid": 98,
+        "below_20cm": 0
+      },
+      "rig_back": {
+        "to_lid": 3,
+        "below_20cm": 0
+      },
+      "clearance_left": {
+        "to_lid": 21010,
+        "below_20cm": 8091
+      },
+      "clearance_back": {
+        "to_lid": 14809,
+        "below_20cm": 12362
+      }
+    }
+  },
+  {
+    "entity": 12,
+    "seed": 16504,
+    "frame": 3338,
+    "body_xy": [
+      -0.259,
+      0.302
+    ],
+    "views": {
+      "rig_left": {
+        "to_lid": 291,
+        "below_20cm": 0
+      },
+      "clearance_left": {
+        "to_lid": 28201,
+        "below_20cm": 9623
+      },
+      "clearance_back": {
+        "to_lid": 9713,
+        "below_20cm": 9521
+      }
+    }
+  },
+  {
+    "entity": 12,
+    "seed": 16504,
+    "frame": 3339,
+    "body_xy": [
+      -0.251,
+      0.313
+    ],
+    "views": {
+      "rig_left": {
+        "to_lid": 527,
+        "below_20cm": 0
+      },
+      "clearance_left": {
+        "to_lid": 31697,
+        "below_20cm": 10200
+      },
+      "clearance_back": {
+        "to_lid": 6482,
+        "below_20cm": 6482
+      }
+    }
+  }
+]

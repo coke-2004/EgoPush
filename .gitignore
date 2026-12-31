@@ -12,3 +12,7 @@ experiments/**/trace.npz
 *.bundle
 runs/
 *.partial.mp4
+
+# Large historical artifacts are distributed in the complete research ZIP.
+experiments/yor*/**/controller.tar.gz
+experiments/yor*/**/replay.mp4

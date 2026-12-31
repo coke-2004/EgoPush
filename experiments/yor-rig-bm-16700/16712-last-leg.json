@@ -1,0 +1,35 @@
+{
+  "deposits": [
+    2,
+    18,
+    9,
+    1,
+    17,
+    16,
+    3,
+    4,
+    12
+  ],
+  "raised_above_25cm": [
+    6
+  ],
+  "final_above_25cm": [],
+  "stage_order": [
+    "release",
+    "approach pickup stance",
+    "approach stock box",
+    "lift",
+    "place relative to neighbor",
+    "release",
+    "regrasp and replace",
+    "lift",
+    "release",
+    "regrasp and replace",
+    "lift",
+    "release",
+    "regrasp and replace",
+    "lift",
+    "release",
+    "regrasp and replace"
+  ]
+}

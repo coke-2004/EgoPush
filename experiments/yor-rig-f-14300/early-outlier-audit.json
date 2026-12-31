@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 14306,
+    "box": 16,
+    "deposit": 11,
+    "final_position_error_cm": 4.6,
+    "accept_yaw": 14.7,
+    "final_yaw": 14.7,
+    "later_displacement_cm": 0.0,
+    "first_change": null
+  },
+  {
+    "seed": 14306,
+    "box": 17,
+    "deposit": 10,
+    "final_position_error_cm": 20.0,
+    "accept_yaw": 2.2,
+    "final_yaw": 5.4,
+    "later_displacement_cm": 23.5,
+    "first_change": "release"
+  },
+  {
+    "seed": 14307,
+    "box": 3,
+    "deposit": 1,
+    "final_position_error_cm": 9.2,
+    "accept_yaw": 3.8,
+    "final_yaw": 21.6,
+    "later_displacement_cm": 8.8,
+    "first_change": "approach pickup stance"
+  }
+]

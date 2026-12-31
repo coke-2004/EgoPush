@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 15500,
+    "passed": false,
+    "placed": 17,
+    "distinct": 17,
+    "sim_seconds": 3139.5399999395836,
+    "failure": "stock box not visible at confirmed neighborhood position",
+    "rejections": 4,
+    "source_changes": [
+      "observed pickup route blocked; selected stock 16",
+      "observed pickup route blocked; selected stock 9",
+      "observed pickup route blocked; selected stock 0",
+      "observed pickup route blocked; selected stock 14",
+      "observed pickup route blocked; selected stock 2",
+      "observed pickup route blocked; selected stock 1",
+      "observed pickup route blocked; selected stock 4"
+    ]
+  },
+  {
+    "seed": 15511,
+    "passed": false,
+    "placed": 13,
+    "distinct": 13,
+    "sim_seconds": 1072.3199999884669,
+    "failure": "crowded pickup target not confirmed by neighboring boxes",
+    "rejections": 2,
+    "source_changes": [
+      "observed pickup route blocked; selected stock 3",
+      "observed pickup route blocked; selected stock 7",
+      "observed pickup route blocked; selected stock 2"
+    ]
+  },
+  {
+    "seed": 15503,
+    "passed": true,
+    "placed": 20,
+    "distinct": 20,
+    "sim_seconds": 1781.9799999716856,
+    "failure": "",
+    "rejections": 0,
+    "source_changes": [
+      "observed pickup route blocked; selected stock 13",
+      "observed pickup route blocked; selected stock 18"
+    ]
+  }
+]

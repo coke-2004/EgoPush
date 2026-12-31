@@ -1,0 +1,14 @@
+{
+  "seed": 15500,
+  "deposits": [
+    11
+  ],
+  "raised_at_end": [
+    {
+      "box": 5,
+      "height_m": 0.36432118681390774,
+      "previously_deposited": false
+    }
+  ],
+  "failure": "no clear approach: place relative to neighbor"
+}

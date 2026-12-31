@@ -1,0 +1,11 @@
+{
+  "completed": 20,
+  "passed": 11,
+  "trace_scores_verified": 20,
+  "within_30": 11,
+  "success_minutes": {
+    "median": 27.804666666239573,
+    "minimum": 23.357999999678054,
+    "maximum": 29.088333332875884
+  }
+}

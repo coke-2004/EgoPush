@@ -1,0 +1,480 @@
+[
+  {
+    "frame": 1698,
+    "base_z": 0.0976325972547565,
+    "base_tilt_deg": 0.006369334860006179,
+    "held_box19_z": 0.3590453329898707,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1699,
+    "base_z": 0.0975968130372534,
+    "base_tilt_deg": 0.0056981402610953216,
+    "held_box19_z": 0.35900642091370555,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1700,
+    "base_z": 0.0976418342714695,
+    "base_tilt_deg": 0.005897164266963531,
+    "held_box19_z": 0.3589287216677576,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1701,
+    "base_z": 0.09763807922671455,
+    "base_tilt_deg": 0.007777408567951725,
+    "held_box19_z": 0.35884270412344027,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1702,
+    "base_z": 0.09763574039908038,
+    "base_tilt_deg": 0.004254357592661739,
+    "held_box19_z": 0.35880786041351054,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1703,
+    "base_z": 0.097631224807518,
+    "base_tilt_deg": 0.006237716421825746,
+    "held_box19_z": 0.35879724352803577,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1704,
+    "base_z": 0.09761110774409686,
+    "base_tilt_deg": 0.013450294450683818,
+    "held_box19_z": 0.35870832794380386,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1705,
+    "base_z": 0.09763726007500743,
+    "base_tilt_deg": 0.00787381390302867,
+    "held_box19_z": 0.3586809428657617,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1706,
+    "base_z": 0.09762578527709904,
+    "base_tilt_deg": 0.006764646984378762,
+    "held_box19_z": 0.3587424061121144,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1707,
+    "base_z": 0.09777142594916287,
+    "base_tilt_deg": 0.06839911644612061,
+    "held_box19_z": 0.3581523660661368,
+    "contacts": [
+      [
+        "",
+        "box2"
+      ],
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "upper_rail_y_1_collision",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": [
+      [
+        "clearance_back_mount",
+        "box2"
+      ]
+    ]
+  },
+  {
+    "frame": 1708,
+    "base_z": 0.10164339698390595,
+    "base_tilt_deg": 2.248502648568814,
+    "held_box19_z": 0.34621649302184937,
+    "contacts": [
+      [
+        "",
+        "box2"
+      ],
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ],
+      [
+        "motor_plate__1_1_collision",
+        "box2"
+      ]
+    ],
+    "box2_contact_parts": [
+      [
+        "clearance_back_mount",
+        "box2"
+      ],
+      [
+        "motor_plate__1_1_collision",
+        "box2"
+      ]
+    ]
+  },
+  {
+    "frame": 1709,
+    "base_z": 0.10958583777965909,
+    "base_tilt_deg": 6.394879240107197,
+    "held_box19_z": 0.3232232748142317,
+    "contacts": [
+      [
+        "",
+        "box2"
+      ],
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": [
+      [
+        "clearance_back_mount",
+        "box2"
+      ]
+    ]
+  },
+  {
+    "frame": 1710,
+    "base_z": 0.11876818248593288,
+    "base_tilt_deg": 11.463351128919223,
+    "held_box19_z": 0.2931466683200776,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1711,
+    "base_z": 0.13234217001593204,
+    "base_tilt_deg": 20.162718316224442,
+    "held_box19_z": 0.2354905797438146,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1712,
+    "base_z": 0.18506559674130632,
+    "base_tilt_deg": 37.79234650577538,
+    "held_box19_z": 0.17815289159274203,
+    "contacts": [
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1713,
+    "base_z": 0.2372999113198517,
+    "base_tilt_deg": 58.205591922278906,
+    "held_box19_z": 0.12890653961400877,
+    "contacts": [],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1714,
+    "base_z": 0.27246659572906234,
+    "base_tilt_deg": 79.12006377306223,
+    "held_box19_z": 0.1340366507500248,
+    "contacts": [
+      [
+        "",
+        "box19"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1715,
+    "base_z": 0.33899283494831306,
+    "base_tilt_deg": 89.24111491823935,
+    "held_box19_z": 0.15037277967229043,
+    "contacts": [
+      [
+        "",
+        "box19"
+      ],
+      [
+        "box19",
+        "right_finger_a_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1716,
+    "base_z": 0.2735010505342651,
+    "base_tilt_deg": 80.00779454745684,
+    "held_box19_z": 0.1371758683539534,
+    "contacts": [
+      [
+        "",
+        "box19"
+      ],
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ],
+      [
+        "box19",
+        "right_finger_a_collision"
+      ],
+      [
+        "box19",
+        "right_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1717,
+    "base_z": 0.2589484352855259,
+    "base_tilt_deg": 76.61432925050639,
+    "held_box19_z": 0.13061112889628435,
+    "contacts": [
+      [
+        "",
+        "box19"
+      ],
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1718,
+    "base_z": 0.2589394681054073,
+    "base_tilt_deg": 76.57324100214474,
+    "held_box19_z": 0.13044464490996496,
+    "contacts": [
+      [
+        "",
+        "box19"
+      ],
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1719,
+    "base_z": 0.25894223483411044,
+    "base_tilt_deg": 76.57422685805419,
+    "held_box19_z": 0.13040156309230855,
+    "contacts": [
+      [
+        "",
+        "box19"
+      ],
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1720,
+    "base_z": 0.25894248104005696,
+    "base_tilt_deg": 76.57419741506432,
+    "held_box19_z": 0.13039575480540194,
+    "contacts": [
+      [
+        "",
+        "box19"
+      ],
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  },
+  {
+    "frame": 1765,
+    "base_z": 0.25894024842466906,
+    "base_tilt_deg": 76.57834675838643,
+    "held_box19_z": 0.13031516083296174,
+    "contacts": [
+      [
+        "",
+        "box19"
+      ],
+      [
+        "box19",
+        "left_gripper_housing_0_collision"
+      ]
+    ],
+    "box2_contact_parts": []
+  }
+]

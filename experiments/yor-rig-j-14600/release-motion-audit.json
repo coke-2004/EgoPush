@@ -1,0 +1,65 @@
+[
+  {
+    "seed": 14603,
+    "box": 11,
+    "start": 641,
+    "end": 647,
+    "yaw_change_deg": -6.46,
+    "shift_cm": 2.25,
+    "previously_deposited": false
+  },
+  {
+    "seed": 14603,
+    "box": 16,
+    "start": 981,
+    "end": 985,
+    "yaw_change_deg": 20.71,
+    "shift_cm": 15.58,
+    "previously_deposited": true
+  },
+  {
+    "seed": 14603,
+    "box": 11,
+    "start": 1250,
+    "end": 1255,
+    "yaw_change_deg": -1.91,
+    "shift_cm": 0.81,
+    "previously_deposited": false
+  },
+  {
+    "seed": 14603,
+    "box": 11,
+    "start": 1295,
+    "end": 1301,
+    "yaw_change_deg": -1.75,
+    "shift_cm": 0.76,
+    "previously_deposited": false
+  },
+  {
+    "seed": 14603,
+    "box": 11,
+    "start": 1341,
+    "end": 1347,
+    "yaw_change_deg": 0.1,
+    "shift_cm": 0.54,
+    "previously_deposited": false
+  },
+  {
+    "seed": 14604,
+    "box": 14,
+    "start": 1822,
+    "end": 1828,
+    "yaw_change_deg": -6.22,
+    "shift_cm": 2.29,
+    "previously_deposited": false
+  },
+  {
+    "seed": 14604,
+    "box": 14,
+    "start": 1891,
+    "end": 1896,
+    "yaw_change_deg": -4.16,
+    "shift_cm": 6.63,
+    "previously_deposited": false
+  }
+]

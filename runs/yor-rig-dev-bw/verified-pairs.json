@@ -1,0 +1,162 @@
+[
+  {
+    "seed": 16902,
+    "trace_score_verified": true,
+    "passed": true,
+    "distinct": 20,
+    "placed": 20,
+    "failure": "",
+    "sim_minutes": 22.79149999969145,
+    "score_identical_to_baseline": true,
+    "deposits": [
+      11,
+      19,
+      15,
+      6,
+      7,
+      10,
+      14,
+      13,
+      4,
+      16,
+      8,
+      17,
+      18,
+      1,
+      12,
+      0,
+      2,
+      9,
+      3,
+      5
+    ],
+    "common_log_lines": 95,
+    "first_new_line": null,
+    "confirmed_updates": 0,
+    "early_slot_events": []
+  },
+  {
+    "seed": 16914,
+    "trace_score_verified": true,
+    "passed": false,
+    "distinct": 17,
+    "placed": 17,
+    "failure": "no clear approach: approach stock box",
+    "sim_minutes": 26.50016666627042,
+    "score_identical_to_baseline": false,
+    "deposits": [
+      2,
+      10,
+      3,
+      16,
+      11,
+      19,
+      0,
+      15,
+      13,
+      8,
+      6,
+      9,
+      4,
+      5,
+      14,
+      12,
+      7
+    ],
+    "common_log_lines": 48,
+    "first_new_line": "attempting reachable slot before loaded heading recovery 15",
+    "confirmed_updates": 0,
+    "early_slot_events": [
+      {
+        "transfer": 9,
+        "slot": 15,
+        "arrived": true,
+        "accepted_entity": 13
+      },
+      {
+        "transfer": 12,
+        "slot": 12,
+        "arrived": true,
+        "accepted_entity": 9
+      },
+      {
+        "transfer": 16,
+        "slot": 17,
+        "arrived": true,
+        "accepted_entity": 12
+      }
+    ]
+  },
+  {
+    "seed": 16912,
+    "trace_score_verified": true,
+    "passed": false,
+    "distinct": 19,
+    "placed": 19,
+    "failure": "no clear approach: place relative to neighbor",
+    "sim_minutes": 27.82233333290582,
+    "score_identical_to_baseline": false,
+    "deposits": [
+      7,
+      2,
+      3,
+      9,
+      12,
+      11,
+      14,
+      6,
+      13,
+      5,
+      16,
+      19,
+      1,
+      8,
+      10,
+      4,
+      0,
+      18,
+      17
+    ],
+    "common_log_lines": 2,
+    "first_new_line": "attempting reachable slot before loaded heading recovery 13",
+    "confirmed_updates": 0,
+    "early_slot_events": [
+      {
+        "transfer": 1,
+        "slot": 13,
+        "arrived": true,
+        "accepted_entity": 7
+      },
+      {
+        "transfer": 14,
+        "slot": 15,
+        "arrived": true,
+        "accepted_entity": 8
+      },
+      {
+        "transfer": 16,
+        "slot": 16,
+        "arrived": true,
+        "accepted_entity": 4
+      },
+      {
+        "transfer": 17,
+        "slot": 17,
+        "arrived": true,
+        "accepted_entity": 0
+      },
+      {
+        "transfer": 18,
+        "slot": 18,
+        "arrived": true,
+        "accepted_entity": 18
+      },
+      {
+        "transfer": 19,
+        "slot": 19,
+        "arrived": true,
+        "accepted_entity": 17
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 16903,
+    "failure": "crowded pickup target not confirmed by neighboring boxes",
+    "passed": false,
+    "distinct": 17,
+    "sim_seconds": 2022.8199999659905,
+    "yaw_max_deg": 24.1645765946874,
+    "position_max_cm": 276.1399079186463,
+    "rear_lid_brake_logged": 1
+  },
+  {
+    "seed": 16817,
+    "failure": "no clear approach: approach stock box",
+    "passed": false,
+    "distinct": 2,
+    "sim_seconds": 752.1199999960385,
+    "yaw_max_deg": 43.487458576084634,
+    "position_max_cm": 171.93774962037384,
+    "rear_lid_brake_logged": 1
+  },
+  {
+    "seed": 16902,
+    "failure": "",
+    "passed": true,
+    "distinct": 20,
+    "sim_seconds": 1344.3399999820344,
+    "yaw_max_deg": 6.76387064929321,
+    "position_max_cm": 4.580702708239539,
+    "rear_lid_brake_logged": 1
+  }
+]

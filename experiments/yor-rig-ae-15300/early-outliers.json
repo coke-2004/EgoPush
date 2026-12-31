@@ -1,0 +1,30 @@
+[
+  {
+    "seed": 15300,
+    "box": 15,
+    "transfer": 1,
+    "terminal_cm": 35.86705953194495,
+    "terminal_deg": 17.999963443177307,
+    "postaccept_final_displacement_cm": 43.12,
+    "postaccept_final_turn_deg": 19.33,
+    "first_motion_frame": 1351,
+    "stage": "approach pickup stance",
+    "contacts": [
+      "sophia_chassis"
+    ]
+  },
+  {
+    "seed": 15301,
+    "box": 7,
+    "transfer": 1,
+    "terminal_cm": 14.60805297646729,
+    "terminal_deg": 30.370305641908715,
+    "postaccept_final_displacement_cm": 17.29,
+    "postaccept_final_turn_deg": 31.13,
+    "first_motion_frame": 4032,
+    "stage": "approach pickup stance",
+    "contacts": [
+      "sophia_chassis"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "completed": 20,
+  "passed": 14,
+  "within_30": 13,
+  "success_minutes": {
+    "median": 26.77358333293062,
+    "minimum": 23.79183333300113,
+    "maximum": 30.861833332833946
+  }
+}

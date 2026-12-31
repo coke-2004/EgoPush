@@ -1,0 +1,41 @@
+[
+  {
+    "seed": 16719,
+    "trace_score_verified": true,
+    "passed": true,
+    "distinct": 20,
+    "placed": 20,
+    "failure": "",
+    "sim_minutes": 28.245666666229145,
+    "score_identical_to_baseline": false,
+    "common_log_lines": 63,
+    "first_new_line": "shortened stalled pickup pivot 0.025",
+    "shortened_pivots": 1
+  },
+  {
+    "seed": 16709,
+    "trace_score_verified": true,
+    "passed": true,
+    "distinct": 20,
+    "placed": 20,
+    "failure": "",
+    "sim_minutes": 30.864333332833887,
+    "score_identical_to_baseline": false,
+    "common_log_lines": 88,
+    "first_new_line": "shortened stalled pickup pivot 0.025",
+    "shortened_pivots": 1
+  },
+  {
+    "seed": 16704,
+    "trace_score_verified": true,
+    "passed": true,
+    "distinct": 20,
+    "placed": 20,
+    "failure": "",
+    "sim_minutes": 23.07633333301805,
+    "score_identical_to_baseline": true,
+    "common_log_lines": 88,
+    "first_new_line": null,
+    "shortened_pivots": 0
+  }
+]

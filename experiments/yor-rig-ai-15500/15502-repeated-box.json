@@ -1,0 +1,624 @@
+{
+  "seed": 15502,
+  "entity": 3,
+  "first_transfer": 1,
+  "repeated_transfer": 12,
+  "accepted_frame": 308,
+  "raised_again_frame": 2443,
+  "max_xy_displacement_before_repeat_lift_cm": 132.28,
+  "first_4cm_displacement": {
+    "frame": 851,
+    "placed": 4,
+    "stage": "approach pickup stance"
+  },
+  "contacts_near_first_displacement": [
+    {
+      "frame": 848,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 848,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 848,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 848,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 848,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 848,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 848,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 848,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 849,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 849,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 849,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 849,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 849,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 849,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 849,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 849,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 850,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 850,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 850,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 850,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 850,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 850,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 850,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 850,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 851,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 851,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 851,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 851,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 851,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 851,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 851,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 851,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 852,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 852,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 852,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 852,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 852,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 853,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 853,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 853,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 853,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 853,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 853,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 854,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 854,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 854,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 854,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 854,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 855,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 855,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 855,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 855,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 856,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 856,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 856,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 856,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 857,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 857,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 857,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 857,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 858,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 858,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 858,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 858,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 859,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 859,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 859,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 859,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 860,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 860,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 860,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 860,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 861,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 861,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "lower_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 861,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    },
+    {
+      "frame": 861,
+      "other_body": "sophia_chassis",
+      "geom": [
+        "upper_rail_x__1_collision",
+        "box3"
+      ]
+    }
+  ]
+}

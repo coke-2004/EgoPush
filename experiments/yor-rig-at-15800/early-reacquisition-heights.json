@@ -1,0 +1,30 @@
+[
+  {
+    "seed": 15800,
+    "distinct": 17,
+    "terminal_stage": "approach pickup stance",
+    "post_last_accept_peak_cube_height_m": 0.12989224458173357,
+    "end_peak_cube_height_m": 0.12989224458172216
+  },
+  {
+    "seed": 15801,
+    "distinct": 18,
+    "terminal_stage": "approach pickup stance",
+    "post_last_accept_peak_cube_height_m": 0.12989224458173818,
+    "end_peak_cube_height_m": 0.12989224458170473
+  },
+  {
+    "seed": 15803,
+    "distinct": 10,
+    "terminal_stage": "approach pickup stance",
+    "post_last_accept_peak_cube_height_m": 0.13030858765499553,
+    "end_peak_cube_height_m": 0.12989224458171725
+  },
+  {
+    "seed": 15806,
+    "distinct": 17,
+    "terminal_stage": "approach pickup stance",
+    "post_last_accept_peak_cube_height_m": 0.1298922445817385,
+    "end_peak_cube_height_m": 0.12989224458169651
+  }
+]
